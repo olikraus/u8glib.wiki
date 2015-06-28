@@ -225,54 +225,31 @@ u8g.drawFrame(10,12,30,20);
 
 
 ## drawHLine
-  * **C++/Arduino:** ``
-```
-void U8GLIB::drawHLine(u8g_uint_t x, u8g_uint_t y, u8g_uint_t w)
-```
-  * **C:** ``
-```
-void u8g_DrawHLine(u8g_t *u8g, uint8_t x, uint8_t y, u8g_uint_t w)
-```
+  * **C++/Arduino:** `void U8GLIB::drawHLine(u8g_uint_t x, u8g_uint_t y, u8g_uint_t w)`
+  * **C:** `void u8g_DrawHLine(u8g_t *u8g, uint8_t x, uint8_t y, u8g_uint_t w)`
   * **Description:** Draw a horizontal line, starting at x/y position (left edge). The width of the line is `w` pixels. Parts of the line can be outside of the display boundaries.This procedure uses the current color index to draw the line. For a monochrome display, the color index 0 will usually clear a pixel and the color index 1 will set a pixel.
-
   * **Arguments:**
     * `u8g` : Pointer to the `u8g` structure (C interface only).
     * `x`:  X-position.
     * `y`:  Y-position.
     * `w`:  Width of the horizontal line.
-
   * **Returns:**
-
   * **Use:** Inside picture loop.
-
   * **Note:**
-
   * **Example:**
-
   * **See also:** [setColorIndex](userreference#setcolorindex), [drawVLine](userreference#drawvline)
 
 ## drawLine
-  * **C++/Arduino:** ``
-```
-void U8GLIB::drawLine(u8g_uint_t x1, u8g_uint_t y1, u8g_uint_t x2, u8g_uint_t y2)
-```
-  * **C:** ``
-```
-void u8g_DrawLine(u8g_t *u8g, u8g_uint_t x1, u8g_uint_t y1, u8g_uint_t x2, u8g_uint_t y2)
-```
+  * **C++/Arduino:** `void U8GLIB::drawLine(u8g_uint_t x1, u8g_uint_t y1, u8g_uint_t x2, u8g_uint_t y2)`
+  * **C:** `void u8g_DrawLine(u8g_t *u8g, u8g_uint_t x1, u8g_uint_t y1, u8g_uint_t x2, u8g_uint_t y2)`
   * **Description:** Draw a line from (x1, y1) to (x2, y2). There are no restrictions on the start end end position.This procedure uses the current color index to draw the line. For a monochrome display, the color index 0 will usually clear a pixel and the color index 1 will set a pixel.
-
   * **Arguments:**
     * `u8g` : Pointer to the `u8g` structure (C interface only).
     * `x1`, `y1`: Start position.
     * `x2`, `y2`: End position.
-
   * **Returns:**
-
   * **Use:** Inside picture loop.
-
   * **Note:** Available in v1.03.
-
   * **Example:**
 ```
   u8g.drawLine(7, 10, 40, 55);
@@ -283,27 +260,16 @@ void u8g_DrawLine(u8g_t *u8g, u8g_uint_t x1, u8g_uint_t y1, u8g_uint_t x2, u8g_u
 
 
 ## drawPixel
-  * **C++/Arduino:** ``
-```
-void U8GLIB::drawPixel(uint8_t x, uint8_t y)
-```
-  * **C:** ``
-```
-void u8g_DrawPixel(u8g_t *u8g, uint8_t x, uint8_t y)
-```
+  * **C++/Arduino:** `void U8GLIB::drawPixel(uint8_t x, uint8_t y)`
+  * **C:** `void u8g_DrawPixel(u8g_t *u8g, uint8_t x, uint8_t y)`
   * **Description:** Draw a pixel at the specified x/y position. Position (0,0) is at the upper left corner of the display. The position may be outside the display boundaries.This procedure uses the current color index to draw the pixel. For a monochrome display, the color index 0 will usually clear a pixel and the color index 1 will set a pixel.
-
   * **Arguments:**
     * `u8g` : Pointer to the `u8g` structure (C interface only).
     * `x`:  X-position.
     * `y`:  Y-position.
-
   * **Returns:**
-
   * **Use:** Inside picture loop.
-
   * **Note:**
-
   * **Example:**
 ```
 U8GLIB u8g(...)
@@ -316,18 +282,17 @@ u8g.drawPixel(14,23);
 
 ## drawRBox
 ## drawRFrame
-  * **C++/Arduino:** ``
+  * **C++/Arduino:** 
 ```
 void U8GLIB::drawRBox(u8g_uint_t x, u8g_uint_t y, u8g_uint_t w, u8g_uint_t h, u8g_uint_t r)
 void U8GLIB::drawRFrame(u8g_uint_t x, u8g_uint_t y, u8g_uint_t w, u8g_uint_t h, u8g_uint_t r)
 ```
-  * **C:** ``
+  * **C:** 
 ```
 void u8g_DrawRBox(u8g_t *u8g, u8g_uint_t x, u8g_uint_t y, u8g_uint_t w, u8g_uint_t h, u8g_uint_t r)
 void u8g_DrawRFrame(u8g_t *u8g, u8g_uint_t x, u8g_uint_t y, u8g_uint_t w, u8g_uint_t h, u8g_uint_t r)
 ```
   * **Description:** Draw a box/frame with round edges, starting at x/y position (upper left edge). The box/frame has width `w` and height `h`. Parts of the box can be outside of the display boundaries.Edges have radius `r`. It is required that `w >= 2*(r+1)` and `h >= 2*(r+1)`. This condition is not checked. Behavior is undefined if `w` or `h` is smaller than `2*(r+1)`.This procedure uses the current color index to draw the box. For a monochrome display, the color index 0 will usually clear a pixel and the color index 1 will set a pixel.
-
   * **Arguments:**
     * `u8g` : Pointer to the `u8g` structure (C interface only).
     * `x`:  X-position of upper left edge.
@@ -335,15 +300,10 @@ void u8g_DrawRFrame(u8g_t *u8g, u8g_uint_t x, u8g_uint_t y, u8g_uint_t w, u8g_ui
     * `w`:  Width of the box.
     * `h`:  Height of the box.
     * `r`:  Radius for the four edges.
-
   * **Returns:**
-
   * **Use:** Inside picture loop.
-
   * **Note:** Available with v1.09
-
   * **Note:**
-
   * **See also:** [setColorIndex](userreference#setcolorindex), [drawFrame](userreference#drawframe) [drawBox](userreference#drawbox)
 
 
@@ -355,7 +315,7 @@ void u8g_DrawRFrame(u8g_t *u8g, u8g_uint_t x, u8g_uint_t y, u8g_uint_t w, u8g_ui
 ## drawStr90P
 ## drawStr180P
 ## drawStr270P
-  * **C++/Arduino:** ``
+  * **C++/Arduino:** 
 ```
 u8g_uint_t U8GLIB::drawStr(u8g_uint_t x, u8g_uint_t y, const char *s)
 u8g_uint_t U8GLIB::drawStr90(u8g_uint_t x, u8g_uint_t y, const char *s)
@@ -366,7 +326,7 @@ u8g_uint_t U8GLIB::drawStr90P(u8g_uint_t x, u8g_uint_t y, const u8g_pgm_uint8_t 
 u8g_uint_t U8GLIB::drawStr180P(u8g_uint_t x, u8g_uint_t y, const u8g_pgm_uint8_t *s)
 u8g_uint_t U8GLIB::drawStr270P(u8g_uint_t x, u8g_uint_t y, const u8g_pgm_uint8_t *s)
 ```
-  * **C:** ``
+  * **C:** 
 ```
 u8g_uint_t u8g_DrawStr(u8g_t *u8g, u8g_uint_t x, u8g_uint_t y, const char *s);
 u8g_uint_t u8g_DrawStr90(u8g_t *u8g, u8g_uint_t x, u8g_uint_t y, const char *s);
@@ -378,19 +338,14 @@ u8g_uint_t u8g_DrawStr180P(u8g_t *u8g, u8g_uint_t x, u8g_uint_t y, const u8g_pgm
 u8g_uint_t u8g_DrawStr270P(u8g_t *u8g, u8g_uint_t x, u8g_uint_t y, const u8g_pgm_uint8_t *s);
 ```
   * **Description:** Draws a string at the specified x/y position. The x/y position is the lower left corner of the first character of the string.It is required to assign a font with the [setFont](userreference#setfont) procedure before the first call to this procedure.This procedure also uses the current color index to draw the characters. For a monochrome display, the color index 0 will usually clear a pixel and the color index 1 will set a pixel.The (x,y) arguments are influenced by the reference point calculation mode (`setFontPosBaseline`).'P' variant: `s` is assumed to point to a string in PROGMEM area.'90', '180', '270' variants: Rotate string output by 90, 180 or 270 degree.
-
   * **Arguments:**
     * `u8g` : Pointer to the `u8g` structure (C interface only).
     * `x`:  X-position.
     * `y`:  Y-position.
     * `s`: A pointer to a C-string (terminated with `\0`).
-
   * **Returns:**The width of the string `s` in pixel.
-
   * **Use:** Inside picture loop.
-
   * **Note:**The C++ Arduino environment also offers the more powerful [print](userreference#print) procedure.
-
   * **Example:**
 ```
 U8GLIB u8g(...)
@@ -399,6 +354,7 @@ u8g.setFont(u8g_font_osb18);
 u8g.drawStr(0, 20, "ABC");
 ```
 ![descpic/text_abc.png](descpic/text_abc.png)
+
     * The reference point (0,20) for the origin of the text string usually is one pixel below the lower left edge of the first character.
     * The height of the uppercase letters is shown in the font overview bitmap (in this example 18, see [here](fontgroupoldstandard#18)).
     * In some cases the size of the uppercase letters is also part of the font name.
