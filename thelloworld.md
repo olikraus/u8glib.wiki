@@ -11,7 +11,7 @@
 
 Once the display is physically connected to an Arduino Board three steps are required to bring some graphics  on the display:
 
-  1. Call an U8glib constructor (selected from [here](device.md))
+  1. Call an U8glib constructor (selected from [here](device))
   1. Add the "picture loop"
   1. Write a graphics "draw" procedure
 
@@ -19,7 +19,7 @@ Once the display is physically connected to an Arduino Board three steps are req
 
 ### U8glib Constructor
 
-There is not only a single constructor for U8glib. Instead please select a specific constructor for display or display controller (see [here](device.md)). In some cases a display, which is not listed, might also work if just the controller matches.
+There is not only a single constructor for U8glib. Instead please select a specific constructor for display or display controller (see [here](device)). In some cases a display, which is not listed, might also work if just the controller matches.
 For example
 ```
 U8GLIB_DOGM128(sck, mosi, cs, a0 [, reset])
@@ -27,7 +27,7 @@ U8GLIB_DOGM128(sck, mosi, cs, a0 [, reset])
 might also work for other displays than the dogm128 display, if the controller (ST7565) matches.
 
 The controller also needs to know, how the display is connected to the Arduino pins.
-The corresponding pin numbers must be applied as arguments to the constructor. See also the [tutorial](tdisplaysetup.md) about the setup of the display hardware.
+The corresponding pin numbers must be applied as arguments to the constructor. See also the [tutorial](tdisplaysetup) about the setup of the display hardware.
 
 U8glib offers to control the reset line of the display. If the reset input of the display is wired to a pin of the Arduino board, then this pin-number can be set here. U8glib then will take care on the proper reset of the device.
 
@@ -48,7 +48,7 @@ void loop(void) {
 ```
 The full picture of the graphics device is drawn by looping through the picture loop. The body of the picture loop contains a list of graphic commands. It usually makes sense to place the graphics commands into their own procedure (in this example: `draw()`).
 
-More information on the picture loop is described [here](tpictureloop.md).
+More information on the picture loop is described [here](tpictureloop).
 
 ### Graphics Output
 
@@ -64,12 +64,12 @@ void draw(void) {
 
 #### Graphic Commands
 
-There are a lot of graphics commands. All of them are listed in the [User Reference Page](userreference.md) of U8glib.
+There are a lot of graphics commands. All of them are listed in the [User Reference Page](userreference) of U8glib.
 
 ```
   u8g.setFont(u8g_font_unifont);
 ```
-The first command in this little example selects a font. All fonts start with `u8g_font_`. Fonts can be selected by their [size](fontsize.md) or by their [origin](fontgroup.md).
+The first command in this little example selects a font. All fonts start with `u8g_font_`. Fonts can be selected by their [size](fontsize) or by their [origin](fontgroup).
 
 ```
   u8g.drawStr( 0, 20, "Hello World!");
@@ -78,7 +78,7 @@ The second command writes a string to the display. The first two arguments defin
 
 #### General Restriction
 
-There are some restrictions on this `draw()` procedure (picture loop). This restrictions are explained in more detail [here](tpictureloop.md). From a programming perspective this means for the `draw()` procedure (picture loop):
+There are some restrictions on this `draw()` procedure (picture loop). This restrictions are explained in more detail [here](tpictureloop). From a programming perspective this means for the `draw()` procedure (picture loop):
   * Do not modify global variables from inside the `draw()` procedure.
   * Do not declare `static` variables inside the `draw()` procedure.
   * Assume a cleared and empty screen at the beginning of the `draw()` procedure.
@@ -129,13 +129,13 @@ void loop(void) {
 
 ## Conclusion
 
-  * Use the correct constructor to setup the display (see [here](device.md)).
-  * Place graphics commands inside the [picture loop](tpictureloop.md).
+  * Use the correct constructor to setup the display (see [here](device)).
+  * Place graphics commands inside the [picture loop](tpictureloop).
   * Group your graphics commands into a procedure (e.g. `draw()`).
   * Please note the restrictions for the picture loop.
 
 # Links
 
-  * [Tutorial: How to connect a display](tdisplaysetup.md)
-  * [List of devices, supported by U8glib](device.md)
-  * [U8glib Wiki](u8glib.md)
+  * [Tutorial: How to connect a display](tdisplaysetup)
+  * [List of devices, supported by U8glib](device)
+  * [U8glib Wiki](u8glib)

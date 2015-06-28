@@ -136,4 +136,4 @@ Menus and other interactive graphics should be implemented with two different pr
 
 # Links
 
-  * [U8glib Wiki](u8glib.md)
+  * [U8glib Wiki](u8glib)

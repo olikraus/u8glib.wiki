@@ -64,15 +64,15 @@ The example above uses
 ```
   u8g_InitSPI(&u8g, &u8g_dev_st7565_dogm132_sw_spi, PN(1, 5), PN(1, 3), PN(1, 2), PN(1, 1), U8G_PIN_NONE);
 ```
-All devices with `_sw_spi` or `_hw_spi` can be used as second argument. Please look at the [device wiki page](device.md) for a list of available devices.
+All devices with `_sw_spi` or `_hw_spi` can be used as second argument. Please look at the [device wiki page](device) for a list of available devices.
 
-The prototyp for [u8g\_InitSPI](userreference#InitSPI_,_InitHWSPI_,_Init8Bit.md) is
+The prototyp for [u8g\_InitSPI](userreference#initspi_,_inithwspi_,_init8bit) is
 ```
 uint8_t u8g_InitSPI(u8g_t *u8g, u8g_dev_t *dev, uint8_t sck, uint8_t mosi, uint8_t cs, uint8_t a0, uint8_t reset);
 ```
 Arguments are:
   * `u8g`: Address of a u8g object
-  * `dev`: Address of a display [device](device.md)
+  * `dev`: Address of a display [device](device)
   * `sck`: Clock line
   * `mosi`: Data line from controller to display
   * `cs`: Chip select line of the display
@@ -97,6 +97,6 @@ Notes:
 
 # Links
 
-  * [Tutorial: Hello World](thelloworld.md)
-  * [List of devices, supported by U8glib](device.md)
-  * [U8glib Wiki](u8glib.md)
+  * [Tutorial: Hello World](thelloworld)
+  * [List of devices, supported by U8glib](device)
+  * [U8glib Wiki](u8glib)

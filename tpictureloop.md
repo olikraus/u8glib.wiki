@@ -121,4 +121,4 @@ The good news is, that there is no flickering, because the display memory is nev
   * Although the screen is rendered several times with the same content, the refresh rate is fully acceptable. Frame-rates of more than 20 are possible on an ATMEGA system.
 
 # Links
-  * [U8glib Wiki](u8glib.md)
+  * [U8glib Wiki](u8glib)

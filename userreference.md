@@ -27,7 +27,7 @@ uint8_t u8g_Begin(u8g_t *u8g)
 
   * Example:
 
-  * See also: [U8GLIB](userreference#U8GLIB.md)
+  * See also: [U8GLIB](userreference#u8glib)
 
 
 
@@ -55,7 +55,7 @@ void u8g_DisableCursor(u8g_t *u8g)
 
   * Example:
 
-  * See also: [enableCursor](userreference#enableCursor.md), [setCursorColor](userreference#setCursorColor.md), [setCursorFont](userreference#setCursorFont.md), [setCursorPos](userreference#setCursorPos.md), [setCursorStyle](userreference#setCursorStyle.md)
+  * See also: [enableCursor](userreference#enablecursor), [setCursorColor](userreference#setcursorcolor), [setCursorFont](userreference#setcursorfont), [setCursorPos](userreference#setcursorpos), [setCursorStyle](userreference#setcursorstyle)
 
 
 ## drawBitmap
@@ -125,7 +125,7 @@ void loop(void) {
 ```
 > > ![http://wiki.u8glib.googlecode.com/hg/descpic/bitmap.png](http://wiki.u8glib.googlecode.com/hg/descpic/bitmap.png)
 
-  * See also: [setColorIndex](userreference#setColorIndex.md) [drawXBM](userreference#drawXBM.md)
+  * See also: [setColorIndex](userreference#setcolorindex) [drawXBM](userreference#drawxbm)
 
 ## drawBox
   * C++ Prototype
@@ -162,7 +162,7 @@ u8g.drawBox(10,12,20,30);
 ```
 > > ![http://wiki.u8glib.googlecode.com/hg/descpic/box.png](http://wiki.u8glib.googlecode.com/hg/descpic/box.png)
 
-  * See also: [setColorIndex](userreference#setColorIndex.md), [drawFrame](userreference#drawFrame.md)
+  * See also: [setColorIndex](userreference#setcolorindex), [drawFrame](userreference#drawframe)
 
 ## drawCircle
   * C++ Prototype
@@ -212,7 +212,7 @@ void u8g_DrawCircle(u8g_t *u8g, u8g_uint_t x0, u8g_uint_t y0, u8g_uint_t rad, ui
 
 > ![http://wiki.u8glib.googlecode.com/hg/descpic/circle_ur.png](http://wiki.u8glib.googlecode.com/hg/descpic/circle_ur.png)
 
-  * See also: [drawDisc](userreference#drawDisc.md)
+  * See also: [drawDisc](userreference#drawdisc)
 
 ## drawDisc
   * C++ Prototype
@@ -247,9 +247,9 @@ void u8g_DrawDisc(u8g_t *u8g, u8g_uint_t x0, u8g_uint_t y0, u8g_uint_t rad, uint
 
   * Note: Available with v1.02
 
-  * Example: See [drawCircle](userreference#drawCircle.md)
+  * Example: See [drawCircle](userreference#drawcircle)
 
-  * See also: [drawCircle](userreference#drawCircle.md)
+  * See also: [drawCircle](userreference#drawcircle)
 
 ## drawEllipse
   * C++ Prototype
@@ -284,7 +284,7 @@ void u8g_DrawEllipse(u8g_t *u8g, u8g_uint_t x0, u8g_uint_t y0, u8g_uint_t rx, u8
 
   * Note: Available with v1.14
 
-  * See also: [drawCircle](userreference#drawCircle.md)
+  * See also: [drawCircle](userreference#drawcircle)
 
 ## drawFilledEllipse
   * C++ Prototype
@@ -319,7 +319,7 @@ void u8g_DrawFilledEllipse(u8g_t *u8g, u8g_uint_t x0, u8g_uint_t y0, u8g_uint_t 
 
   * Note: Available with v1.14
 
-  * See also: [drawCircle](userreference#drawCircle.md)
+  * See also: [drawCircle](userreference#drawcircle)
 
 ## drawFrame
   * C++ Prototype
@@ -356,7 +356,7 @@ u8g.drawFrame(10,12,30,20);
 ```
 > > ![http://wiki.u8glib.googlecode.com/hg/descpic/frame.png](http://wiki.u8glib.googlecode.com/hg/descpic/frame.png)
 
-  * See also: [setColorIndex](userreference#setColorIndex.md), [drawBox](userreference#drawBox.md)
+  * See also: [setColorIndex](userreference#setcolorindex), [drawBox](userreference#drawbox)
 
 
 ## drawHLine
@@ -387,7 +387,7 @@ void u8g_DrawHLine(u8g_t *u8g, uint8_t x, uint8_t y, u8g_uint_t w)
 
   * Example:
 
-  * See also: [setColorIndex](userreference#setColorIndex.md), [drawVLine](userreference#drawVLine.md)
+  * See also: [setColorIndex](userreference#setcolorindex), [drawVLine](userreference#drawvline)
 
 ## drawLine
   * C++ Prototype
@@ -420,7 +420,7 @@ void u8g_DrawLine(u8g_t *u8g, u8g_uint_t x1, u8g_uint_t y1, u8g_uint_t x2, u8g_u
 ```
 > > ![http://wiki.u8glib.googlecode.com/hg/descpic/line.png](http://wiki.u8glib.googlecode.com/hg/descpic/line.png)
 
-  * See also: [setColorIndex](userreference#setColorIndex.md), [drawVLine](userreference#drawVLine.md) [drawHLine](userreference#drawHLine.md)
+  * See also: [setColorIndex](userreference#setcolorindex), [drawVLine](userreference#drawvline) [drawHLine](userreference#drawhline)
 
 
 ## drawPixel
@@ -456,7 +456,7 @@ u8g.drawPixel(14,23);
 ```
 > > ![http://wiki.u8glib.googlecode.com/hg/descpic/pixel.png](http://wiki.u8glib.googlecode.com/hg/descpic/pixel.png)
 
-  * See also: [setColorIndex](userreference#setColorIndex.md)
+  * See also: [setColorIndex](userreference#setcolorindex)
 
 ## drawRBox
 ## drawRFrame
@@ -492,7 +492,7 @@ void u8g_DrawRFrame(u8g_t *u8g, u8g_uint_t x, u8g_uint_t y, u8g_uint_t w, u8g_ui
 
   * Note:
 
-  * See also: [setColorIndex](userreference#setColorIndex.md), [drawFrame](userreference#drawFrame.md) [drawBox](userreference#drawBox.md)
+  * See also: [setColorIndex](userreference#setcolorindex), [drawFrame](userreference#drawframe) [drawBox](userreference#drawbox)
 
 
 ## drawStr
@@ -527,7 +527,7 @@ u8g_uint_t u8g_DrawStr270P(u8g_t *u8g, u8g_uint_t x, u8g_uint_t y, const u8g_pgm
 ```
   * Description
 > > Draws a string at the specified x/y position. The x/y position is the lower left corner of the first character of the string.
-> > It is required to assign a font with the [setFont](userreference#setFont.md) procedure before the first call to this procedure.
+> > It is required to assign a font with the [setFont](userreference#setfont) procedure before the first call to this procedure.
 > > This procedure also uses the current color index to draw the characters. For a monochrome display, the color index 0 will usually clear a pixel and the color index 1 will set a pixel.
 > > The (x,y) arguments are influenced by the reference point calculation mode (`setFontPosBaseline`).
 > > 'P' variant: `s` is assumed to point to a string in PROGMEM area.
@@ -546,7 +546,7 @@ u8g_uint_t u8g_DrawStr270P(u8g_t *u8g, u8g_uint_t x, u8g_uint_t y, const u8g_pgm
 > > Inside picture loop.
 
   * Note:
-> > The C++ Arduino environment also offers the more powerful [print](userreference#print.md) procedure.
+> > The C++ Arduino environment also offers the more powerful [print](userreference#print) procedure.
 
   * Example:
 ```
@@ -557,10 +557,10 @@ u8g.drawStr(0, 20, "ABC");
 ```
 > > ![http://wiki.u8glib.googlecode.com/hg/descpic/text_abc.png](http://wiki.u8glib.googlecode.com/hg/descpic/text_abc.png)
     * The reference point (0,20) for the origin of the text string usually is one pixel below the lower left edge of the first character.
-    * The height of the uppercase letters is shown in the font overview bitmap (in this example 18, see [here](fontgroupoldstandard#18.md)).
+    * The height of the uppercase letters is shown in the font overview bitmap (in this example 18, see [here](fontgroupoldstandard#18)).
     * In some cases the size of the uppercase letters is also part of the font name.
 
-  * See also: [setColorIndex](userreference#setColorIndex.md), [setFont](userreference#setFont.md) [setFontPosBaseline](userreference#setFontPosBaseline.md) [print](userreference#print.md)
+  * See also: [setColorIndex](userreference#setcolorindex), [setFont](userreference#setfont) [setFontPosBaseline](userreference#setfontposbaseline) [print](userreference#print)
 
 ## drawTriangle
   * C++ Prototype
@@ -601,7 +601,7 @@ u8g.drawTriangle(14,55, 45,33, 9,43);
 ```
 > > ![http://wiki.u8glib.googlecode.com/hg/descpic/triangle.png](http://wiki.u8glib.googlecode.com/hg/descpic/triangle.png)
 
-  * See also: [setColorIndex](userreference#setColorIndex.md)
+  * See also: [setColorIndex](userreference#setcolorindex)
 
 ## drawVLine
   * C++ Prototype
@@ -631,7 +631,7 @@ void u8g_DrawVLine(u8g_t *u8g, uint8_t x, uint8_t y, u8g_uint_t h)
 
   * Example:
 
-  * See also: [setColorIndex](userreference#setColorIndex.md), [drawHLine](userreference#drawHLine.md)
+  * See also: [setColorIndex](userreference#setcolorindex), [drawHLine](userreference#drawhline)
 
 ## drawXBM
 ## drawXBMP
@@ -646,7 +646,7 @@ void u8g_DrawXBM(u8g_t *u8g, u8g_uint_t x, u8g_uint_t y, u8g_uint_t w, u8g_uint_
 void u8g_DrawXBMP(u8g_t *u8g, u8g_uint_t x, u8g_uint_t y, u8g_uint_t w, u8g_uint_t h, const u8g_pgm_uint8_t *bitmap)
 ```
   * Description
-> > Draw a [XBM Bitmap](http://en.wikipedia.org/wiki/X_BitMap). Position (x,y) is the upper left corner of the bitmap. XBM contains monochrome, 1-bit bitmaps. This procedure only draws pixel values 1. The current color index is used for drawing (see [setColorIndex](userreference#setColorIndex.md)). Pixel with value 0 are not drawn (transparent).
+> > Draw a [XBM Bitmap](http://en.wikipedia.org/wiki/X_BitMap). Position (x,y) is the upper left corner of the bitmap. XBM contains monochrome, 1-bit bitmaps. This procedure only draws pixel values 1. The current color index is used for drawing (see [setColorIndex](userreference#setcolorindex)). Pixel with value 0 are not drawn (transparent).
 
 
 > Many tools can save a bitmap as XBM. The result will look like this example:
@@ -691,7 +691,7 @@ u8g.drawXBMP( 0, 0, u8g_logo_width, u8g_logo_height, u8g_logo_bits);
   * Example:
 > > ![http://wiki.u8glib.googlecode.com/hg/descpic/xbm.png](http://wiki.u8glib.googlecode.com/hg/descpic/xbm.png)
 
-  * See also: [setColorIndex](userreference#setColorIndex.md), [drawBitmap](userreference#drawBitmap.md)
+  * See also: [setColorIndex](userreference#setcolorindex), [drawBitmap](userreference#drawbitmap)
 
 ## enableCursor
   * C++ Prototype
@@ -717,7 +717,7 @@ void u8g_EnableCursor(u8g_t *u8g)
 
   * Example:
 
-  * See also: [disableCursor](userreference#disableCursor.md), [setCursorColor](userreference#setCursorColor.md), [setCursorFont](userreference#setCursorFont.md), [setCursorPos](userreference#setCursorPos.md), [setCursorStyle](userreference#setCursorStyle.md)
+  * See also: [disableCursor](userreference#disablecursor), [setCursorColor](userreference#setcursorcolor), [setCursorFont](userreference#setcursorfont), [setCursorPos](userreference#setcursorpos), [setCursorStyle](userreference#setcursorstyle)
 
 
 ## firstPage
@@ -743,7 +743,7 @@ void u8g_FirstPage(u8g_t *u8g)
 
   * Example:
 
-  * See also: [nextPage](userreference#nextPage.md)
+  * See also: [nextPage](userreference#nextpage)
 
 ## getColorIndex
   * C++ Prototype
@@ -771,7 +771,7 @@ uint8_t u8g_GetColorIndex(u8g_t *u8g)
 
   * Example:
 
-  * See also: [drawPixel](userreference#drawPixel.md) [setColorIndex](userreference#SetColorIndex.md)
+  * See also: [drawPixel](userreference#drawpixel) [setColorIndex](userreference#setcolorindex)
 
 
 ## getFontAscent
@@ -784,7 +784,7 @@ u8g_int_t U8GLIB::getFontAscent(void)
 u8g_int_t u8g_GetFontAscentu8g_t *u8g)
 ```
   * Description
-> > Returns the reference height of the glyphs above the baseline (ascent). This value depends on the current reference height (see [setFontRefHeightAll](userreference#setFontRefHeightAll.md)).
+> > Returns the reference height of the glyphs above the baseline (ascent). This value depends on the current reference height (see [setFontRefHeightAll](userreference#setfontrefheightall)).
 
   * Arguments:
     * `u8g` : Pointer to the `u8g` structure (C interface only).
@@ -810,7 +810,7 @@ u8g_int_t u8g_GetFontAscentu8g_t *u8g)
 
 > The dotted line shows the baseline of the string. The string itself is above the baseline. The reference point for the string (5, 20) is exactly on the baseline. The ascent is the number of pixels of the highest glyph above baseline. To calculate the y position which is above the largest glyph, use `baseline_y_pos-u8g_GetFontAscent(u8g)-1`.
 
-  * See also: [setFont](userreference#setFont.md) [getFontDescent](userreference#getFontDescent.md) [setFontRefHeightAll](userreference#setFontRefHeightAll.md)
+  * See also: [setFont](userreference#setfont) [getFontDescent](userreference#getfontdescent) [setFontRefHeightAll](userreference#setfontrefheightall)
 
 ## getFontDescent
   * C++ Prototype
@@ -848,7 +848,7 @@ u8g_int_t u8g_GetFontDescent(u8g_t *u8g)
 
 > The dotted line shows the baseline of the string. The string itself is above the baseline. The reference point for the string (5, 20) is exactly on the baseline. The ascent is the number of pixels of the highest glyph above baseline. To calculate the y position which is below the glyph with the highest descent, use `baseline_y_pos-u8g_GetFontDescent(u8g)`.
 
-  * See also: [setFont](userreference#setFont.md) [getFontAscent](userreference#getFontAscent.md)
+  * See also: [setFont](userreference#setfont) [getFontAscent](userreference#getfontascent)
 
 ## getFontLineSpacing
   * C++ Prototype
@@ -873,7 +873,7 @@ u8g_int_t u8g_getFontLineSpacing(u8g_t *u8g)
 
   * Note:
 
-  * See also: [setFont](userreference#setFont.md) [getFontAscent](userreference#getFontAscent.md) [getFontDescent](userreference#getFontDescent.md) [setFontRefHeightAll](userreference#setFontRefHeightAll.md) [setLineSpacingFactor](userreference#setLineSpacingFactor.md)
+  * See also: [setFont](userreference#setfont) [getFontAscent](userreference#getfontascent) [getFontDescent](userreference#getfontdescent) [setFontRefHeightAll](userreference#setfontrefheightall) [setLineSpacingFactor](userreference#setlinespacingfactor)
 
 
 ## getHeight
@@ -901,7 +901,7 @@ u8g_uint_t u8g_GetHeight(u8g_t *u8g)
 
   * Example:
 
-  * See also: [getWidth](userreference#getWidth.md)
+  * See also: [getWidth](userreference#getwidth)
 
 ## getMode
   * C++ Prototype
@@ -964,7 +964,7 @@ u8g_uint_t u8g_GetWidth(u8g_t *u8g)
 > > This procedure will return 128 for an attached display with the dimensions 128x64.
 > > ![http://wiki.u8glib.googlecode.com/hg/descpic/display.png](http://wiki.u8glib.googlecode.com/hg/descpic/display.png)
 
-  * See also: [getHeight](userreference#getHeight.md)
+  * See also: [getHeight](userreference#getheight)
 
 ## getStrWidth
   * C++ Prototype
@@ -992,9 +992,9 @@ u8g_uint_t u8g_GetStrWidthP(u8g_t *u8g, const u8g_pgm_uint8_t *s)
 
   * Note:
 
-  * Example: See [Tutorial Font and String Handling](tstring.md)
+  * Example: See [Tutorial Font and String Handling](tstring)
 
-  * See also: [setFont](userreference#setFont.md)
+  * See also: [setFont](userreference#setfont)
 
 ## `InitSPI`, `InitHWSPI`, `Init8Bit` `InitComFn`
   * C Prototype
@@ -1007,7 +1007,7 @@ uint8_t u8g_InitComFn(u8g_t *u8g, u8g_dev_t *dev, u8g_com_fnptr com_fn);
 ```
   * Description
 > > For the C-Interface only: Create a new interface to a graphics display. This procedure must be called before calling any other C-procedure.
-> > The `dev` argument describes the type of the display. See [here](device.md) for a complete list of available devices. `u8g_InitComFn` will be the default
+> > The `dev` argument describes the type of the display. See [here](device) for a complete list of available devices. `u8g_InitComFn` will be the default
 > > init precedure for the ARM plattfrom. It requires a specific low level procedure for the ARM controller. An examples for this procedure is
 > > [here](http://code.google.com/p/u8glib/source/browse/sys/arm/lpc1114/common/u8g_arm.c) for the LPC1114 (end of u8g\_arm.c). A more detailed description
 > > of the communication procedure can be found here: [INSTALL](http://code.google.com/p/u8glib/source/browse/tools/release/arm/INSTALL)
@@ -1027,7 +1027,7 @@ uint8_t u8g_InitComFn(u8g_t *u8g, u8g_dev_t *dev, u8g_com_fnptr com_fn);
 
   * Example:
 
-  * See also: [List of supported devices](device.md), [U8GLIB C++ Constructor](userreference#U8GLIB.md)
+  * See also: [List of supported devices](device), [U8GLIB C++ Constructor](userreference#u8glib)
 
 
 ## nextPage
@@ -1055,7 +1055,7 @@ uint8_t u8g_NextPage(u8g_t *u8g)
 
   * Example:
 
-  * See also: [firstPage](userreference#firstPage.md) [Picture Loop](tpictureloop.md)
+  * See also: [firstPage](userreference#firstpage) [Picture Loop](tpictureloop)
 
 ## print
   * C++ Prototype
@@ -1067,7 +1067,7 @@ U8GLIB::print(...)
   * Description
 > > A call to the print procedure of the `Print` base class. See the documentation on the Arduino web page: http://arduino.cc/en/Serial/Print.
 > > `print()` behaves similar to `drawStr`. All font settings also apply to this procedure. All strings and values passed to the `print` procedure
-> > are written to the "print position". The "print position" can be set via [setPrintPos](userreference#setPrintPos.md).
+> > are written to the "print position". The "print position" can be set via [setPrintPos](userreference#setprintpos).
 
   * Arguments: See http://arduino.cc/en/Serial/Print
 
@@ -1080,7 +1080,7 @@ U8GLIB::print(...)
 
   * Example:
 
-  * See also: [setPrintPos](userreference#setPrintPos.md) [drawStr](userreference#drawStr.md)
+  * See also: [setPrintPos](userreference#setprintpos) [drawStr](userreference#drawstr)
 
 
 ## setColorIndex
@@ -1119,7 +1119,7 @@ u8g.drawPixel(28, 14);          // clear pixel at (28, 14)
 ```
 > > ![http://wiki.u8glib.googlecode.com/hg/descpic/clear_pixel.png](http://wiki.u8glib.googlecode.com/hg/descpic/clear_pixel.png)
 
-  * See also: [drawPixel](userreference#drawPixel.md) [getColorIndex](userreference#getColorIndex.md) [setDefaultBackgroundColor](userreference#setDefaultBackgroundColor.md)
+  * See also: [drawPixel](userreference#drawpixel) [getColorIndex](userreference#getcolorindex) [setDefaultBackgroundColor](userreference#setdefaultbackgroundcolor)
 
 ## setContrast
   * C++ Prototype
@@ -1147,7 +1147,7 @@ uint8_t u8g_SetContrast(u8g_t *u8g, uint8_t contast)
 
   * Example:
 
-  * See also: [Device Table](device.md)
+  * See also: [Device Table](device)
 
 
 ## setCursorColor
@@ -1176,7 +1176,7 @@ void u8g_SetCursorColor(u8g_t *u8g, uint8_t fg, uint8_t bg)
 
   * Example:
 
-  * See also: [enableCursor](userreference#enableCursor.md)
+  * See also: [enableCursor](userreference#enablecursor)
 
 ## setCursorFont
   * C++ Prototype
@@ -1213,7 +1213,7 @@ void u8g_SetCursorFont(u8g_t *u8g, const u8g_pgm_uint8_t *font)
 
   * Example:
 
-  * See also: [setCursorStyle](userreference#setCursorStyle.md), [enableCursor](userreference#enableCursor.md)
+  * See also: [setCursorStyle](userreference#setcursorstyle), [enableCursor](userreference#enablecursor)
 
 ## setCursorPos
   * C++ Prototype
@@ -1241,7 +1241,7 @@ void u8g_SetCursorPos(u8g_t *u8g, uint8_t x, uint8_t y)
 
   * Example:
 
-  * See also: [enableCursor](userreference#enableCursor.md)
+  * See also: [enableCursor](userreference#enablecursor)
 
 
 ## setCursorStyle
@@ -1273,7 +1273,7 @@ void u8g_SetCursorStyle(u8g_t *u8g, uint8_t encoding)
 
   * Example:
 
-  * See also: [setCursorFont](userreference#setCursorFont.md), [enableCursor](userreference#enableCursor.md)
+  * See also: [setCursorFont](userreference#setcursorfont), [enableCursor](userreference#enablecursor)
 
 ## setDefaultBackgroundColor
 ## setDefaultForegroundColor
@@ -1307,7 +1307,7 @@ void u8g_SetDefaultMidColor(u8g_t *u8g)
 
   * Example:
 
-  * See also: [setColorIndex](userreference#setColorIndex.md)
+  * See also: [setColorIndex](userreference#setcolorindex)
 
 ## setFont
   * C++ Prototype
@@ -1319,7 +1319,7 @@ void U8GLIB::setFont(const u8g_fntpgm_uint8_t *font)
 void u8g_SetFont(u8g_t *u8g, const u8g_pgm_uint8_t *font)
 ```
   * Description
-> > Set the current font and reset the font reference position to "Baseline" ([setFontPosBaseline](userreference#setFontPosBaseline.md)). This font will be used for any further font and draw procedures. U8glib has a lot of built-in fonts which can be used as argument. See [here](fontgroup.md) for an overview.
+> > Set the current font and reset the font reference position to "Baseline" ([setFontPosBaseline](userreference#setfontposbaseline)). This font will be used for any further font and draw procedures. U8glib has a lot of built-in fonts which can be used as argument. See [here](fontgroup) for an overview.
 
   * Arguments:
     * `u8g` : Pointer to the `u8g` structure (C interface only).
@@ -1335,7 +1335,7 @@ void u8g_SetFont(u8g_t *u8g, const u8g_pgm_uint8_t *font)
 
   * Example:
 
-  * See also: [drawStr](userreference#drawStr.md) [setFontPosBaseline](userreference#setFontPosBaseline.md)
+  * See also: [drawStr](userreference#drawstr) [setFontPosBaseline](userreference#setfontposbaseline)
 
 ## setFontLineSpacingFactor
   * C++ Prototype
@@ -1363,7 +1363,7 @@ void u8g_SetFontLineSpacingFactor(u8g_t *u8g,uint8_t factor)
 
   * Note:
 
-  * See also: [getFontLineSpacing](userreference#getFontLineSpacing.md)
+  * See also: [getFontLineSpacing](userreference#getfontlinespacing)
 
 
 ## setFontPosBaseline
@@ -1415,7 +1415,7 @@ u8g.drawStr(0, 20, "ABC");
 ```
 > > ![http://wiki.u8glib.googlecode.com/hg/descpic/abc_top.png](http://wiki.u8glib.googlecode.com/hg/descpic/abc_top.png)
 
-  * See also: [drawStr](userreference#drawStr.md) [getFontAscent](userreference#getFontAscent.md) [getFontDescent](userreference#getFontDescent.md)
+  * See also: [drawStr](userreference#drawstr) [getFontAscent](userreference#getfontascent) [getFontDescent](userreference#getfontdescent)
 
 ## setFontRefHeightAll
 ## setFontRefHeightExtendedText
@@ -1463,7 +1463,7 @@ void u8g_SetFontRefHeightText(u8g_t *u8g)
 > ![http://wiki.u8glib.googlecode.com/hg/descpic/height_all.png](http://wiki.u8glib.googlecode.com/hg/descpic/height_all.png)
 
 
-  * See also: [setFontPosBaseline](userreference#setFontPosBaseline.md) [getFontAscent](userreference#getFontAscent.md)
+  * See also: [setFontPosBaseline](userreference#setfontposbaseline) [getFontAscent](userreference#getfontascent)
 
 ## setHardwareBackup
   * C++ Prototype
@@ -1524,7 +1524,7 @@ void U8GLIB::setPrintPos(u8g_uint_t x, u8g_uint_t y)
   * C Prototype
 
   * Description
-> > Assignes the (x,y) position for the next call of the [print](userreference#print.md) procedure.
+> > Assignes the (x,y) position for the next call of the [print](userreference#print) procedure.
 
   * Arguments:
     * `x`:  X-position.
@@ -1537,7 +1537,7 @@ void U8GLIB::setPrintPos(u8g_uint_t x, u8g_uint_t y)
 
   * Example:
 
-  * See also: [print](userreference#print.md)
+  * See also: [print](userreference#print)
 
 ## setRGB
   * C++ Prototype
@@ -1567,7 +1567,7 @@ void U8GLIB::setRGB(uint8_t r, uint8_t g, uint8_t b)
 
   * Example:
 
-  * See also: [setColorIndex](userreference#setColorIndex.md)
+  * See also: [setColorIndex](userreference#setcolorindex)
 
 
 ## `setRot90`
@@ -1603,7 +1603,7 @@ void u8g_SetRot270(u8g_t *u8g)
 
 > ![http://wiki.u8glib.googlecode.com/hg/descpic/rot0.png](http://wiki.u8glib.googlecode.com/hg/descpic/rot0.png)    ![http://wiki.u8glib.googlecode.com/hg/descpic/rot90.png](http://wiki.u8glib.googlecode.com/hg/descpic/rot90.png)
 
-  * See also: [undoRotation](userreference#undoRotation.md)
+  * See also: [undoRotation](userreference#undorotation)
 
 ## `setScale2x2`
   * C++ Prototype
@@ -1645,7 +1645,7 @@ void draw(void) {
 ```
 > > ![http://wiki.u8glib.googlecode.com/hg/descpic/scale2x2.png](http://wiki.u8glib.googlecode.com/hg/descpic/scale2x2.png)
 
-  * See also: [undoScale](userreference#undoScale.md)
+  * See also: [undoScale](userreference#undoscale)
 
 ## sleepOn
 ## sleepOff
@@ -1700,7 +1700,7 @@ void u8g_UndoRotation(u8g_t *u8g)
 
   * Example:
 
-  * See also: [setRot90](userreference#setRot90.md)
+  * See also: [setRot90](userreference#setrot90)
 
 ## `undoScale`
   * C++ Prototype
@@ -1723,7 +1723,7 @@ void u8g_UndoScale(u8g_t *u8g)
 
   * Example:
 
-  * See also: [setScale2x2](userreference#setScale2x2.md)
+  * See also: [setScale2x2](userreference#setscale2x2)
 
 
 ## U8GLIB
@@ -1735,8 +1735,8 @@ void U8GLIB::U8GLIB(u8g_dev_t *dev, uint8_t d0, uint8_t d1, uint8_t d2, uint8_t 
         uint8_t en, uint8_t cs1, uint8_t cs2, uint8_t di, uint8_t rw, uint8_t reset) 
 ```
   * Description
-> > Create a new interface to a graphics display. The `dev` argument describes the type of the display. See [here](device.md) for a complete list of available devices.
-> > Usually this constructor is not called directly. Instead there are drived classes for each available device. See also the last column of the [device list](device.md)
+> > Create a new interface to a graphics display. The `dev` argument describes the type of the display. See [here](device) for a complete list of available devices.
+> > Usually this constructor is not called directly. Instead there are drived classes for each available device. See also the last column of the [device list](device)
 > > for a complete list of available constructor calls.
 
   * Arguments:
@@ -1753,4 +1753,4 @@ void U8GLIB::U8GLIB(u8g_dev_t *dev, uint8_t d0, uint8_t d1, uint8_t d2, uint8_t 
 
   * Example:
 
-  * See also: [List of supported devices](device.md)
+  * See also: [List of supported devices](device)

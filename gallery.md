@@ -139,7 +139,7 @@ With the help of the great breakout board from http://www.alexanderhiam.com/proj
 
 ![http://wiki.u8glib.googlecode.com/hg/otherpic/flipdisc.jpg](http://wiki.u8glib.googlecode.com/hg/otherpic/flipdisc.jpg)
 
-See also [Flip-Disc Device](flipdisc.md)
+See also [Flip-Disc Device](flipdisc)
 
 # DOGXL160 E-Bike Controller
 

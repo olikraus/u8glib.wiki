@@ -8,8 +8,8 @@
 ## Ascent, Descent and Line Spacing
 
 The height of a font is defined by the ascent and descent:
-  * Ascent (Pixel above the baseline): [getFontAscent()](userreference#getFontAscent.md)
-  * Descent (Pixel below the baseline): [getFontDescent()](userreference#getFontDescent.md)
+  * Ascent (Pixel above the baseline): [getFontAscent()](userreference#getfontascent)
+  * Descent (Pixel below the baseline): [getFontDescent()](userreference#getfontdescent)
 
 The following picture has been rendered with the following code:
 ```
@@ -30,7 +30,7 @@ There are three calculation methods, where the "extended text" calculation is th
 
 These three methods are discussed in the next section.
 
-The line spacing ([getFontLineSpacing](userreference#getFontLineSpacing.md)) is derived from ascent and descent values:
+The line spacing ([getFontLineSpacing](userreference#getfontlinespacing)) is derived from ascent and descent values:
 ```
 line_spacing = ((ascent - descent)*factor) / 64
 ```
@@ -39,11 +39,11 @@ The `factor` allows to strech the line. A factor of 128 means double line spacin
 |:-------|:---|:---|:----|
 | line height | single | 1.2x | double |
 
-The line spacing factor can be set with [setFontLineSpacingFactor](userreference#setFontLineSpacingFactor.md).
+The line spacing factor can be set with [setFontLineSpacingFactor](userreference#setfontlinespacingfactor).
 
 ## What is the height of a font?
 
-The height of a font obviously depends somehow on the font. I have added a wiki page which gives an [overview on the existing fonts](fontsize.md), based on their size. I decided to use the size of the captial A as a reference size.
+The height of a font obviously depends somehow on the font. I have added a wiki page which gives an [overview on the existing fonts](fontsize), based on their size. I decided to use the size of the captial A as a reference size.
 
 However, for the usual tasks in a graphics library, the height of the capital A often is useless, because there are other, more bigger glyphs. It might be better to use the size of '(' or another big character inside the font.
 
@@ -126,5 +126,5 @@ u8g.drawFrame(3-1, 10, w+2, h+2) ;
 
 # Links
 
-  * [Next Tutorial: Interactive Menu](tmenu.md)
-  * [U8glib Wiki](u8glib.md)
+  * [Next Tutorial: Interactive Menu](tmenu)
+  * [U8glib Wiki](u8glib)

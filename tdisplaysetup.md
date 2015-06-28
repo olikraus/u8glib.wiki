@@ -39,7 +39,7 @@ This will tell U8glib, that the clock line is at pin 13, the data line at pin 11
 
 ## Select U8glib constructor
 
-There are a lot of different graphics displays available. While the interface is often similar, there are big differences in the command set and memory architecture. As a consequence there is not a single U8glib constructor. Instead, please select some fitting constructor from [here](device.md).
+There are a lot of different graphics displays available. While the interface is often similar, there are big differences in the command set and memory architecture. As a consequence there is not a single U8glib constructor. Instead, please select some fitting constructor from [here](device).
 
 The constructor above
 ```
@@ -78,7 +78,7 @@ Notes:
 
 # Links
 
-  * [Instructions for the AVR variant of this library](avr.md)
-  * [Tutorial: Hello World](thelloworld.md)
-  * [List of devices, supported by U8glib](device.md)
-  * [U8glib Wiki](u8glib.md)
+  * [Instructions for the AVR variant of this library](avr)
+  * [Tutorial: Hello World](thelloworld)
+  * [List of devices, supported by U8glib](device)
+  * [U8glib Wiki](u8glib)
