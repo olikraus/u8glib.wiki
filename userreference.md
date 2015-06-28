@@ -359,19 +359,12 @@ u8g.drawStr(0, 20, "ABC");
   The height of the uppercase letters is shown in the font overview bitmap (in this example 18, see [here](fontgroupoldstandard#18)).
    In some cases the size of the uppercase letters is also part of the font name.
 
-  * **See also:** [setColorIndex](userreference#setcolorindex), [setFont](userreference#setfont) [setFontPosBaseline](userreference#setfontposbaseline) [print](userreference#print)
+  * **See also:** [setColorIndex](userreference#setcolorindex), [setFont](userreference#setfont), [setFontPosBaseline](userreference#setfontposbaseline), [print](userreference#print)
 
 ## drawTriangle
-  * **C++/Arduino:** ``
-```
-void U8GLIB::drawTriangle(uint16_t x0, uint16_t y0, uint16_t x1, uint16_t y1, uint16_t x2, uint16_t y2)
-```
-  * **C:** ``
-```
-void u8g_DrawTriangle(u8g_t *u8g, uint16_t x0, uint16_t y0, uint16_t x1, uint16_t y1, uint16_t x2, uint16_t y2)
-```
+  * **C++/Arduino:** `void U8GLIB::drawTriangle(uint16_t x0, uint16_t y0, uint16_t x1, uint16_t y1, uint16_t x2, uint16_t y2)`
+  * **C:** `void u8g_DrawTriangle(u8g_t *u8g, uint16_t x0, uint16_t y0, uint16_t x1, uint16_t y1, uint16_t x2, uint16_t y2)`
   * **Description:** Draw a triangle (filled polygon). Arguments are 16 bit and the polygon is clipped to the size of the display. Multiple polygons are drawn so that they exactly match without overlap:The left side of a polygon is drawn, the right side is not draw. The upper side is only draw if it is flat. In theexample picture below, the pixel at (9,43) is drawn by the polygon procedures, but pixels (14,9) and (45,32) are not drawn.
-
   * **Arguments:**
     * `u8g` : Pointer to the `u8g` structure (C interface only).
     * `x0`:  X-position point 0.
@@ -380,13 +373,9 @@ void u8g_DrawTriangle(u8g_t *u8g, uint16_t x0, uint16_t y0, uint16_t x1, uint16_
     * `y1`:  Y-position point 1.
     * `x2`:  X-position point 2.
     * `y2`:  Y-position point 2.
-
   * **Returns:**
-
   * **Use:** Inside picture loop.
-
   * **Note:** Available with v1.15
-
   * **Example:**
 ```
 U8GLIB u8g(...)
@@ -399,30 +388,18 @@ u8g.drawTriangle(14,55, 45,33, 9,43);
   * **See also:** [setColorIndex](userreference#setcolorindex)
 
 ## drawVLine
-  * **C++/Arduino:** ``
-```
-void U8GLIB::drawVLine(u8g_uint_t x, u8g_uint_t y, u8g_uint_t h)
-```
-  * **C:** ``
-```
-void u8g_DrawVLine(u8g_t *u8g, uint8_t x, uint8_t y, u8g_uint_t h)
-```
+  * **C++/Arduino:** `void U8GLIB::drawVLine(u8g_uint_t x, u8g_uint_t y, u8g_uint_t h)`
+  * **C:** `void u8g_DrawVLine(u8g_t *u8g, uint8_t x, uint8_t y, u8g_uint_t h)`
   * **Description:** Draw a vertical line, starting at x/y position (upper edge). The height of the line is `h` pixels. Parts of the line can be outside of the display boundaries.This procedure uses the current color index to draw the line. For a monochrome display, the color index 0 will usually clear a pixel and the color index 1 will set a pixel.
-
   * **Arguments:**
     * `u8g` : Pointer to the `u8g` structure (C interface only).
     * `x`:  X-position.
     * `y`:  Y-position.
     * `h`:  Height of the horizontal line.
-
   * **Returns:**
-
   * **Use:** Inside picture loop.
-
   * **Note:**
-
   * **Example:**
-
   * **See also:** [setColorIndex](userreference#setcolorindex), [drawHLine](userreference#drawhline)
 
 ## drawXBM
@@ -437,10 +414,7 @@ void U8GLIB::drawXBMP(u8g_uint_t x, u8g_uint_t y, u8g_uint_t w, u8g_uint_t h, co
 void u8g_DrawXBM(u8g_t *u8g, u8g_uint_t x, u8g_uint_t y, u8g_uint_t w, u8g_uint_t h, const uint8_t *bitmap)
 void u8g_DrawXBMP(u8g_t *u8g, u8g_uint_t x, u8g_uint_t y, u8g_uint_t w, u8g_uint_t h, const u8g_pgm_uint8_t *bitmap)
 ```
-  * **Description:** Draw a [XBM Bitmap](http://en.wikipedia.org/wiki/X_BitMap). Position (x,y) is the upper left corner of the bitmap. XBM contains monochrome, 1-bit bitmaps. This procedure only draws pixel values 1. The current color index is used for drawing (see [setColorIndex](userreference#setcolorindex)). Pixel with value 0 are not drawn (transparent).
-
-
-> Many tools can save a bitmap as XBM. The result will look like this **Example:**
+  * **Description:** Draw a [XBM Bitmap](http://en.wikipedia.org/wiki/X_BitMap). Position (x,y) is the upper left corner of the bitmap. XBM contains monochrome, 1-bit bitmaps. This procedure only draws pixel values 1. The current color index is used for drawing (see [setColorIndex](userreference#setcolorindex)). Pixel with value 0 are not drawn (transparent). Many tools can save a bitmap as XBM. The result will look like this **Example:**
 ```
 #define u8g_logo_width 38
 #define u8g_logo_height 24
@@ -449,21 +423,18 @@ static unsigned char u8g_logo_bits[] = {
 ...
    0xff, 0x3f, 0xff, 0xff, 0xff, 0xff, 0x3f, 0xff, 0xff, 0xff, 0xff, 0x3f };
 ```
-> This could can be copied directly into your code. Use `drawXBM` to draw this bitmap at (0,0):
+ This could can be copied directly into your code. Use `drawXBM` to draw this bitmap at (0,0):
 ```
 u8g.drawXBM( 0, 0, u8g_logo_width, u8g_logo_height, u8g_logo_bits);
 ```
-
-> In most cases it is better to place the bitmap into AVR PROGMEM area. Add the `U8G_PROGMEM` after the array definition before the init sequence:
+ In most cases it is better to place the bitmap into AVR PROGMEM area. Add the `U8G_PROGMEM` after the array definition before the init sequence:
 ```
 static unsigned char u8g_logo_bits[] U8G_PROGMEM = {
 ```
-> With this modification call the `drawXBMP` variant:
+ With this modification call the `drawXBMP` variant:
 ```
 u8g.drawXBMP( 0, 0, u8g_logo_width, u8g_logo_height, u8g_logo_bits);
 ```
-
-
   * **Arguments:**
     * `u8g` : Pointer to the `u8g` structure (C interface only).
     * `x`:  X-position.
@@ -471,112 +442,58 @@ u8g.drawXBMP( 0, 0, u8g_logo_width, u8g_logo_height, u8g_logo_bits);
     * `w`:  Width of the bitmap.
     * `h`:  Height of the bitmap.
     * `bitmap`:  Pointer to the start of the bitmap.
-
   * **Returns:**
-
   * **Use:** Inside picture loop.
-
   * **Note:**
-
   * **Example:**
   ![descpic/xbm.png](descpic/xbm.png)
-
   * **See also:** [setColorIndex](userreference#setcolorindex), [drawBitmap](userreference#drawbitmap)
 
 ## enableCursor
-  * **C++/Arduino:** ``
-```
-void U8GLIB::enableCursor(void)
-```
-  * **C:** ``
-```
-void u8g_EnableCursor(u8g_t *u8g)
-```
+  * **C++/Arduino:** `void U8GLIB::enableCursor(void)`
+  * **C:** `void u8g_EnableCursor(u8g_t *u8g)`
   * **Description:** Enable the cursor at the specified position.
-
   * **Arguments:**
     * `u8g` : Pointer to the `u8g` structure (C interface only).
-
   * **Returns:**
-
   * **Use:** Outside picture loop.
-
   * **Note:**
-
   * **Example:**
-
   * **See also:** [disableCursor](userreference#disablecursor), [setCursorColor](userreference#setcursorcolor), [setCursorFont](userreference#setcursorfont), [setCursorPos](userreference#setcursorpos), [setCursorStyle](userreference#setcursorstyle)
 
 
 ## firstPage
-  * **C++/Arduino:** ``
-```
-void U8GLIB::firstPage(void)
-```
-  * **C:** ``
-```
-void u8g_FirstPage(u8g_t *u8g)
-```
+  * **C++/Arduino:** `void U8GLIB::firstPage(void)`
+  * **C:** `void u8g_FirstPage(u8g_t *u8g)`
   * **Description:** A call to this procedure, marks the beginning of the picture loop.
-
   * **Arguments:**
-
   * **Returns:**
-
   * **Use:** This procedure call starts the picture loop; it cannot be used inside the picture loop.  Picture loops cannot be nested.
-
   * **Note:**
-
   * **Example:**
-
   * **See also:** [nextPage](userreference#nextpage)
 
 ## getColorIndex
-  * **C++/Arduino:** ``
-```
-uint8_t U8GLIB::getColorIndex(void)
-```
-  * **C:** ``
-```
-uint8_t u8g_GetColorIndex(u8g_t *u8g)
-```
+  * **C++/Arduino:** `uint8_t U8GLIB::getColorIndex(void)`
+  * **C:** `uint8_t u8g_GetColorIndex(u8g_t *u8g)`
   * **Description:** The current "color index" is used by all "draw" procedures to set a pixel value on the display.This procedure returns the current value, which has been set as current color index.
-
   * **Arguments:**
     * `u8g` : Pointer to the `u8g` structure (C interface only).
-
   * **Returns:**Value, which is used by the "draw" procedures as a pixel value.
-
   * **Use:** Inside and outside picture loop.
-
   * **Note:**
-
   * **Example:**
-
   * **See also:** [drawPixel](userreference#drawpixel) [setColorIndex](userreference#setcolorindex)
 
-
 ## getFontAscent
-  * **C++/Arduino:** ``
-```
-u8g_int_t U8GLIB::getFontAscent(void)
-```
-  * **C:** ``
-```
-u8g_int_t u8g_GetFontAscentu8g_t *u8g)
-```
+  * **C++/Arduino:** `u8g_int_t U8GLIB::getFontAscent(void)`
+  * **C:** `u8g_int_t u8g_GetFontAscentu8g_t *u8g)`
   * **Description:** Returns the reference height of the glyphs above the baseline (ascent). This value depends on the current reference height (see [setFontRefHeightAll](userreference#setfontrefheightall)).
-
   * **Arguments:**
     * `u8g` : Pointer to the `u8g` structure (C interface only).
-
   * **Returns:**The ascent of the current font.
-
   * **Use:** Inside and outside picture loop.
-
   * **Note:**
-
-
   * **Example:**For `u8g_font_10x20` the ascent is 13.
 ```
   u8g_SetFont(u8g, u8g_font_10x20);
@@ -586,7 +503,7 @@ u8g_int_t u8g_GetFontAscentu8g_t *u8g)
 ![descpic/ascent.png](descpic/ascent.png)
 
 
-> The dotted line shows the baseline of the string. The string itself is above the baseline. The reference point for the string (5, 20) is exactly on the baseline. The ascent is the number of pixels of the highest glyph above baseline. To calculate the y position which is above the largest glyph, use `baseline_y_pos-u8g_GetFontAscent(u8g)-1`.
+ The dotted line shows the baseline of the string. The string itself is above the baseline. The reference point for the string (5, 20) is exactly on the baseline. The ascent is the number of pixels of the highest glyph above baseline. To calculate the y position which is above the largest glyph, use `baseline_y_pos-u8g_GetFontAscent(u8g)-1`.
 
   * **See also:** [setFont](userreference#setfont) [getFontDescent](userreference#getfontdescent) [setFontRefHeightAll](userreference#setfontrefheightall)
 
