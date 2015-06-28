@@ -238,14 +238,8 @@ u8g.drawBox(10,12,20,30);
   * See also: [drawCircle](userreference#drawcircle)
 
 ## drawFrame
-  * **C++/Arduino:** ``
-```
-void U8GLIB::drawFrame(u8g_uint_t x, u8g_uint_t y, u8g_uint_t w, u8g_uint_t h)
-```
-  * **C:** ``
-```
-void u8g_DrawFrame(u8g_t *u8g, u8g_uint_t x, u8g_uint_t y, u8g_uint_t w, u8g_uint_t h)
-```
+  * **C++/Arduino:** `void U8GLIB::drawFrame(u8g_uint_t x, u8g_uint_t y, u8g_uint_t w, u8g_uint_t h)`
+  * **C:** `void u8g_DrawFrame(u8g_t *u8g, u8g_uint_t x, u8g_uint_t y, u8g_uint_t w, u8g_uint_t h)`
   * **Description:** Draw a frame, starting at x/y position (upper left edge). The frame has width `w` and height `h`. Parts of the frame can be outside of the display boundaries.This procedure uses the current color index to draw the lines of the frame. For a monochrome display, the color index 0 will usually clear a pixel and the color index 1 will set a pixel.
 
   * Arguments:
