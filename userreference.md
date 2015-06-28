@@ -355,9 +355,9 @@ u8g.drawStr(0, 20, "ABC");
 ```
 ![descpic/text_abc.png](descpic/text_abc.png)
 
-    * The reference point (0,20) for the origin of the text string usually is one pixel below the lower left edge of the first character.
-    * The height of the uppercase letters is shown in the font overview bitmap (in this example 18, see [here](fontgroupoldstandard#18)).
-    * In some cases the size of the uppercase letters is also part of the font name.
+   * The reference point (0,20) for the origin of the text string usually is one pixel below the lower left edge of the first character.
+   * The height of the uppercase letters is shown in the font overview bitmap (in this example 18, see [here](fontgroupoldstandard#18)).
+   * In some cases the size of the uppercase letters is also part of the font name.
 
   * **See also:** [setColorIndex](userreference#setcolorindex), [setFont](userreference#setfont) [setFontPosBaseline](userreference#setfontposbaseline) [print](userreference#print)
 
