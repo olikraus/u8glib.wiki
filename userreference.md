@@ -3,33 +3,22 @@
 # User Reference Manual
 
 ## begin
-  * C++ Prototype
+  * **C++ Prototype**
 ```
 uint8_t U8GLIB::begin(void)
 ```
-  * C Prototype
+  * **C Prototype**
 ```
 uint8_t u8g_Begin(u8g_t *u8g)
 ```
-  * Description
-> > Reset display and put it into default state.
-
-  * Arguments:
+  * **Description:** Reset display and put it into default state.
+  * **Arguments:**
     * `u8g` : Pointer to the `u8g` structure (C interface only).
-
-  * Returns:
-> > 0, if the init procedure fails.
-
-  * Use:
-> > Outside picture loop.
-
-  * Note: Available with v1.11.
-
-  * Example:
-
-  * See also: [U8GLIB](userreference#u8glib)
-
-
+  * **Returns:** 0, if the init procedure fails.
+  * **Use:** Outside picture loop.
+  * **Note:** Available with v1.11.
+  * **Example:**
+  * **See also:** [U8GLIB](userreference#u8glib)
 
 ## disableCursor
   * C++ Prototype
