@@ -22,32 +22,32 @@ GNU Font Embedding Exception: http://www.gnu.org/licenses/gpl-faq.html#FontExcep
 
 # Font Details
 
-![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_unifont.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_unifont.png)
+![fontpic/u8g_font_unifont.png](fontpic/u8g_font_unifont.png)
 
-![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_unifontr.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_unifontr.png)
+![fontpic/u8g_font_unifontr.png](fontpic/u8g_font_unifontr.png)
 
-![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_unifont_2_3.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_unifont_2_3.png)
+![fontpic/u8g_font_unifont_2_3.png](fontpic/u8g_font_unifont_2_3.png)
 
-![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_unifont_4_5.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_unifont_4_5.png)
+![fontpic/u8g_font_unifont_4_5.png](fontpic/u8g_font_unifont_4_5.png)
 
-![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_unifont_0_8.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_unifont_0_8.png)
+![fontpic/u8g_font_unifont_0_8.png](fontpic/u8g_font_unifont_0_8.png)
 
-![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_unifont_8_9.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_unifont_8_9.png)
+![fontpic/u8g_font_unifont_8_9.png](fontpic/u8g_font_unifont_8_9.png)
 
-![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_unifont_12_13.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_unifont_12_13.png)
+![fontpic/u8g_font_unifont_12_13.png](fontpic/u8g_font_unifont_12_13.png)
 
-![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_unifont_18_19.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_unifont_18_19.png)
+![fontpic/u8g_font_unifont_18_19.png](fontpic/u8g_font_unifont_18_19.png)
 
-![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_unifont_67_75.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_unifont_67_75.png)
+![fontpic/u8g_font_unifont_67_75.png](fontpic/u8g_font_unifont_67_75.png)
 
-![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_unifont_75r.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_unifont_75r.png)
+![fontpic/u8g_font_unifont_75r.png](fontpic/u8g_font_unifont_75r.png)
 
-![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_unifont_72_73.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_unifont_72_73.png)
+![fontpic/u8g_font_unifont_72_73.png](fontpic/u8g_font_unifont_72_73.png)
 
-![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_unifont_76.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_unifont_76.png)
+![fontpic/u8g_font_unifont_76.png](fontpic/u8g_font_unifont_76.png)
 
-![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_unifont_77.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_unifont_77.png)
+![fontpic/u8g_font_unifont_77.png](fontpic/u8g_font_unifont_77.png)
 
-![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_unifont_78_79.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_unifont_78_79.png)
+![fontpic/u8g_font_unifont_78_79.png](fontpic/u8g_font_unifont_78_79.png)
 
-![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_unifont_86.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_unifont_86.png)
+![fontpic/u8g_font_unifont_86.png](fontpic/u8g_font_unifont_86.png)

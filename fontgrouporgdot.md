@@ -33,17 +33,17 @@ Font copyright statement: "© www.orgdot.com"
 # Font Details
 
 ## tpss
-![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_tpss.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_tpss.png)
-![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_tpssr.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_tpssr.png)
+![fontpic/u8g_font_tpss.png](fontpic/u8g_font_tpss.png)
+![fontpic/u8g_font_tpssr.png](fontpic/u8g_font_tpssr.png)
 
 ## tpssb
-![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_tpssb.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_tpssb.png)
-![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_tpssbr.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_tpssbr.png)
+![fontpic/u8g_font_tpssb.png](fontpic/u8g_font_tpssb.png)
+![fontpic/u8g_font_tpssbr.png](fontpic/u8g_font_tpssbr.png)
 
 ## orgv01
-![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_orgv01.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_orgv01.png)
-![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_orgv01r.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_orgv01r.png)
+![fontpic/u8g_font_orgv01.png](fontpic/u8g_font_orgv01.png)
+![fontpic/u8g_font_orgv01r.png](fontpic/u8g_font_orgv01r.png)
 
 ## fixed\_v0
-![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_fixed_v0.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_fixed_v0.png)
-![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_fixed_v0r.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_fixed_v0r.png)
+![fontpic/u8g_font_fixed_v0.png](fontpic/u8g_font_fixed_v0.png)
+![fontpic/u8g_font_fixed_v0r.png](fontpic/u8g_font_fixed_v0r.png)

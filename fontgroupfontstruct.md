@@ -17,9 +17,9 @@ licensed under a Creative Commons Attribution Share Alike license
 
 ## Font Details
 
-![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_baby.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_baby.png)
-![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_babyr.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_babyr.png)
-![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_babyn.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_babyn.png)
+![fontpic/u8g_font_baby.png](fontpic/u8g_font_baby.png)
+![fontpic/u8g_font_babyr.png](fontpic/u8g_font_babyr.png)
+![fontpic/u8g_font_babyn.png](fontpic/u8g_font_babyn.png)
 
 # Blipfest 07
 
@@ -36,9 +36,9 @@ under a Creative Commons Attribution Share Alike license
 
 ## Font Details
 
-![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_blipfest_07.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_blipfest_07.png)
-![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_blipfest_07r.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_blipfest_07r.png)
-![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_blipfest_07n.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_blipfest_07n.png)
+![fontpic/u8g_font_blipfest_07.png](fontpic/u8g_font_blipfest_07.png)
+![fontpic/u8g_font_blipfest_07r.png](fontpic/u8g_font_blipfest_07r.png)
+![fontpic/u8g_font_blipfest_07n.png](fontpic/u8g_font_blipfest_07n.png)
 
 # Chikita
 
@@ -59,9 +59,9 @@ Chiu, which is licensed under a Creative Commons Attribution Share Alike license
 
 ## Font Details
 
-![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_chikita.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_chikita.png)
-![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_chikitar.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_chikitar.png)
-![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_chikitan.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_chikitan.png)
+![fontpic/u8g_font_chikita.png](fontpic/u8g_font_chikita.png)
+![fontpic/u8g_font_chikitar.png](fontpic/u8g_font_chikitar.png)
+![fontpic/u8g_font_chikitan.png](fontpic/u8g_font_chikitan.png)
 
 
 # Lucasfont Alternate
@@ -83,9 +83,9 @@ Lauke, which is licensed under a Creative Commons Attribution license
 
 ## Font Details
 
-![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_lucasfont_alternate.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_lucasfont_alternate.png)
-![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_lucasfont_alternater.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_lucasfont_alternater.png)
-![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_lucasfont_alternaten.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_lucasfont_alternaten.png)
+![fontpic/u8g_font_lucasfont_alternate.png](fontpic/u8g_font_lucasfont_alternate.png)
+![fontpic/u8g_font_lucasfont_alternater.png](fontpic/u8g_font_lucasfont_alternater.png)
+![fontpic/u8g_font_lucasfont_alternaten.png](fontpic/u8g_font_lucasfont_alternaten.png)
 
 # P01type
 
@@ -102,9 +102,9 @@ under a Creative Commons Attribution license
 
 ## Font Details
 
-![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_p01type.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_p01type.png)
-![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_p01typer.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_p01typer.png)
-![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_p01typen.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_p01typen.png)
+![fontpic/u8g_font_p01type.png](fontpic/u8g_font_p01type.png)
+![fontpic/u8g_font_p01typer.png](fontpic/u8g_font_p01typer.png)
+![fontpic/u8g_font_p01typen.png](fontpic/u8g_font_p01typen.png)
 
 
 # Pixelle (Micro)
@@ -122,9 +122,9 @@ under a Creative Commons Attribution Share Alike license
 
 ## Font Details
 
-![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_pixelle_micro.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_pixelle_micro.png)
-![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_pixelle_micror.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_pixelle_micror.png)
-![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_pixelle_micron.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_pixelle_micron.png)
+![fontpic/u8g_font_pixelle_micro.png](fontpic/u8g_font_pixelle_micro.png)
+![fontpic/u8g_font_pixelle_micror.png](fontpic/u8g_font_pixelle_micror.png)
+![fontpic/u8g_font_pixelle_micron.png](fontpic/u8g_font_pixelle_micron.png)
 
 
 # Robot de Niro
@@ -142,9 +142,9 @@ under a Creative Commons Attribution Share Alike license
 
 ## Font Details
 
-![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_robot_de_niro.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_robot_de_niro.png)
-![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_robot_de_niror.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_robot_de_niror.png)
-![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_robot_de_niron.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_robot_de_niron.png)
+![fontpic/u8g_font_robot_de_niro.png](fontpic/u8g_font_robot_de_niro.png)
+![fontpic/u8g_font_robot_de_niror.png](fontpic/u8g_font_robot_de_niror.png)
+![fontpic/u8g_font_robot_de_niron.png](fontpic/u8g_font_robot_de_niron.png)
 
 
 # Trixel Square
@@ -162,6 +162,6 @@ under a Creative Commons Attribution Share Alike license
 
 ## Font Details
 
-![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_trixel_square.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_trixel_square.png)
-![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_trixel_squarer.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_trixel_squarer.png)
-![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_trixel_squaren.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_trixel_squaren.png)
+![fontpic/u8g_font_trixel_square.png](fontpic/u8g_font_trixel_square.png)
+![fontpic/u8g_font_trixel_squarer.png](fontpic/u8g_font_trixel_squarer.png)
+![fontpic/u8g_font_trixel_squaren.png](fontpic/u8g_font_trixel_squaren.png)

@@ -14,7 +14,7 @@ Public domain.
 ## Font Details
 
 ## 10
-![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_freedoomr10r.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_freedoomr10r.png)
+![fontpic/u8g_font_freedoomr10r.png](fontpic/u8g_font_freedoomr10r.png)
 
 # freedoomr25n
 
@@ -30,4 +30,4 @@ Feel free to do whatever you want with it... this font is Free in all human and 
 ## Font Details
 
 ## 25
-![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_freedoomr25n.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_freedoomr25n.png)
+![fontpic/u8g_font_freedoomr25n.png](fontpic/u8g_font_freedoomr25n.png)

@@ -32,7 +32,7 @@ void draw(void)
 ```
 This will produce the following picture:
 
-![http://wiki.u8glib.googlecode.com/hg/descpic/pl_full.png](http://wiki.u8glib.googlecode.com/hg/descpic/pl_full.png)
+![descpic/pl_full.png](descpic/pl_full.png)
 
 Notes:
   * The pixel at (28, 14) is first set by `DrawBox` and later cleared by `DrawPixel`.
@@ -73,16 +73,16 @@ There is still the third restriction: RAM is usually very limited in an embedded
 
 During steps 1 to 4 we get the following picture on the display:
 
-![http://wiki.u8glib.googlecode.com/hg/descpic/pl_lower.png](http://wiki.u8glib.googlecode.com/hg/descpic/pl_lower.png)
+![descpic/pl_lower.png](descpic/pl_lower.png)
 
 
 Steps 5 to 7 will create the lower part:
 
-![http://wiki.u8glib.googlecode.com/hg/descpic/pl_upper.png](http://wiki.u8glib.googlecode.com/hg/descpic/pl_upper.png)
+![descpic/pl_upper.png](descpic/pl_upper.png)
 
 Both half pictures together will appear as a full picture on the display:
 
-![http://wiki.u8glib.googlecode.com/hg/descpic/pl_full.png](http://wiki.u8glib.googlecode.com/hg/descpic/pl_full.png)
+![descpic/pl_full.png](descpic/pl_full.png)
 
 ### Implementation
 

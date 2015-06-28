@@ -36,126 +36,126 @@ Font Copyright Statement: "Copyright (c) 1984, 1987 Adobe Systems Incorporated. 
 
 ## courB
 
-![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_courB08.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_courB08.png)![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_courB08r.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_courB08r.png)
+![fontpic/u8g_font_courB08.png](fontpic/u8g_font_courB08.png)![fontpic/u8g_font_courB08r.png](fontpic/u8g_font_courB08r.png)
 
-![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_courB10.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_courB10.png)![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_courB10r.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_courB10r.png)
+![fontpic/u8g_font_courB10.png](fontpic/u8g_font_courB10.png)![fontpic/u8g_font_courB10r.png](fontpic/u8g_font_courB10r.png)
 
-![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_courB12.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_courB12.png)![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_courB12r.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_courB12r.png)
+![fontpic/u8g_font_courB12.png](fontpic/u8g_font_courB12.png)![fontpic/u8g_font_courB12r.png](fontpic/u8g_font_courB12r.png)
 
-![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_courB14.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_courB14.png)![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_courB14r.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_courB14r.png)
+![fontpic/u8g_font_courB14.png](fontpic/u8g_font_courB14.png)![fontpic/u8g_font_courB14r.png](fontpic/u8g_font_courB14r.png)
 
-![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_courB18.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_courB18.png)![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_courB18r.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_courB18r.png)
+![fontpic/u8g_font_courB18.png](fontpic/u8g_font_courB18.png)![fontpic/u8g_font_courB18r.png](fontpic/u8g_font_courB18r.png)
 
-![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_courB24.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_courB24.png)![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_courB24r.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_courB24r.png)![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_courB24n.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_courB24n.png)
+![fontpic/u8g_font_courB24.png](fontpic/u8g_font_courB24.png)![fontpic/u8g_font_courB24r.png](fontpic/u8g_font_courB24r.png)![fontpic/u8g_font_courB24n.png](fontpic/u8g_font_courB24n.png)
 
 ## courR
 
-![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_courR08.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_courR08.png)![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_courR08r.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_courR08r.png)
+![fontpic/u8g_font_courR08.png](fontpic/u8g_font_courR08.png)![fontpic/u8g_font_courR08r.png](fontpic/u8g_font_courR08r.png)
 
-![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_courR10.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_courR10.png)![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_courR10r.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_courR10r.png)
+![fontpic/u8g_font_courR10.png](fontpic/u8g_font_courR10.png)![fontpic/u8g_font_courR10r.png](fontpic/u8g_font_courR10r.png)
 
-![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_courR12.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_courR12.png)![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_courR12r.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_courR12r.png)
+![fontpic/u8g_font_courR12.png](fontpic/u8g_font_courR12.png)![fontpic/u8g_font_courR12r.png](fontpic/u8g_font_courR12r.png)
 
-![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_courR14.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_courR14.png)![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_courR14r.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_courR14r.png)
+![fontpic/u8g_font_courR14.png](fontpic/u8g_font_courR14.png)![fontpic/u8g_font_courR14r.png](fontpic/u8g_font_courR14r.png)
 
-![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_courR18.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_courR18.png)![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_courR18r.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_courR18r.png)
+![fontpic/u8g_font_courR18.png](fontpic/u8g_font_courR18.png)![fontpic/u8g_font_courR18r.png](fontpic/u8g_font_courR18r.png)
 
-![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_courR24.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_courR24.png)![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_courR24r.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_courR24r.png)![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_courR24n.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_courR24n.png)
+![fontpic/u8g_font_courR24.png](fontpic/u8g_font_courR24.png)![fontpic/u8g_font_courR24r.png](fontpic/u8g_font_courR24r.png)![fontpic/u8g_font_courR24n.png](fontpic/u8g_font_courR24n.png)
 
 ## helvB
 
-![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_helvB08.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_helvB08.png)![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_helvB08r.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_helvB08r.png)![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_helvB08n.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_helvB08n.png)
+![fontpic/u8g_font_helvB08.png](fontpic/u8g_font_helvB08.png)![fontpic/u8g_font_helvB08r.png](fontpic/u8g_font_helvB08r.png)![fontpic/u8g_font_helvB08n.png](fontpic/u8g_font_helvB08n.png)
 
-![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_helvB10.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_helvB10.png)![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_helvB10r.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_helvB10r.png)![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_helvB10n.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_helvB10n.png)
+![fontpic/u8g_font_helvB10.png](fontpic/u8g_font_helvB10.png)![fontpic/u8g_font_helvB10r.png](fontpic/u8g_font_helvB10r.png)![fontpic/u8g_font_helvB10n.png](fontpic/u8g_font_helvB10n.png)
 
-![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_helvB12.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_helvB12.png)![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_helvB12r.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_helvB12r.png)![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_helvB12n.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_helvB12n.png)
+![fontpic/u8g_font_helvB12.png](fontpic/u8g_font_helvB12.png)![fontpic/u8g_font_helvB12r.png](fontpic/u8g_font_helvB12r.png)![fontpic/u8g_font_helvB12n.png](fontpic/u8g_font_helvB12n.png)
 
-![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_helvB14.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_helvB14.png)![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_helvB14r.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_helvB14r.png)![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_helvB14n.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_helvB14n.png)
+![fontpic/u8g_font_helvB14.png](fontpic/u8g_font_helvB14.png)![fontpic/u8g_font_helvB14r.png](fontpic/u8g_font_helvB14r.png)![fontpic/u8g_font_helvB14n.png](fontpic/u8g_font_helvB14n.png)
 
-![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_helvB18.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_helvB18.png)![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_helvB18r.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_helvB18r.png)![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_helvB18n.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_helvB18n.png)
+![fontpic/u8g_font_helvB18.png](fontpic/u8g_font_helvB18.png)![fontpic/u8g_font_helvB18r.png](fontpic/u8g_font_helvB18r.png)![fontpic/u8g_font_helvB18n.png](fontpic/u8g_font_helvB18n.png)
 
-![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_helvB24.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_helvB24.png)![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_helvB24r.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_helvB24r.png)![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_helvB24n.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_helvB24n.png)
+![fontpic/u8g_font_helvB24.png](fontpic/u8g_font_helvB24.png)![fontpic/u8g_font_helvB24r.png](fontpic/u8g_font_helvB24r.png)![fontpic/u8g_font_helvB24n.png](fontpic/u8g_font_helvB24n.png)
 
 ## helvR
 
-![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_helvR08.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_helvR08.png)![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_helvR08r.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_helvR08r.png)![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_helvR08n.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_helvR08n.png)
+![fontpic/u8g_font_helvR08.png](fontpic/u8g_font_helvR08.png)![fontpic/u8g_font_helvR08r.png](fontpic/u8g_font_helvR08r.png)![fontpic/u8g_font_helvR08n.png](fontpic/u8g_font_helvR08n.png)
 
-![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_helvR10.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_helvR10.png)![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_helvR10r.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_helvR10r.png)![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_helvR10n.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_helvR10n.png)
+![fontpic/u8g_font_helvR10.png](fontpic/u8g_font_helvR10.png)![fontpic/u8g_font_helvR10r.png](fontpic/u8g_font_helvR10r.png)![fontpic/u8g_font_helvR10n.png](fontpic/u8g_font_helvR10n.png)
 
-![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_helvR12.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_helvR12.png)![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_helvR12r.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_helvR12r.png)![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_helvR12n.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_helvR12n.png)
+![fontpic/u8g_font_helvR12.png](fontpic/u8g_font_helvR12.png)![fontpic/u8g_font_helvR12r.png](fontpic/u8g_font_helvR12r.png)![fontpic/u8g_font_helvR12n.png](fontpic/u8g_font_helvR12n.png)
 
-![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_helvR14.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_helvR14.png)![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_helvR14r.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_helvR14r.png)![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_helvR14n.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_helvR14n.png)
+![fontpic/u8g_font_helvR14.png](fontpic/u8g_font_helvR14.png)![fontpic/u8g_font_helvR14r.png](fontpic/u8g_font_helvR14r.png)![fontpic/u8g_font_helvR14n.png](fontpic/u8g_font_helvR14n.png)
 
-![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_helvR18.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_helvR18.png)![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_helvR18r.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_helvR18r.png)![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_helvR18n.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_helvR18n.png)
+![fontpic/u8g_font_helvR18.png](fontpic/u8g_font_helvR18.png)![fontpic/u8g_font_helvR18r.png](fontpic/u8g_font_helvR18r.png)![fontpic/u8g_font_helvR18n.png](fontpic/u8g_font_helvR18n.png)
 
-![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_helvR24.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_helvR24.png)![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_helvR24r.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_helvR24r.png)![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_helvR24n.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_helvR24n.png)
+![fontpic/u8g_font_helvR24.png](fontpic/u8g_font_helvR24.png)![fontpic/u8g_font_helvR24r.png](fontpic/u8g_font_helvR24r.png)![fontpic/u8g_font_helvR24n.png](fontpic/u8g_font_helvR24n.png)
 
 ## ncenB
 
-![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_ncenB08.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_ncenB08.png)![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_ncenB08r.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_ncenB08r.png)
+![fontpic/u8g_font_ncenB08.png](fontpic/u8g_font_ncenB08.png)![fontpic/u8g_font_ncenB08r.png](fontpic/u8g_font_ncenB08r.png)
 
-![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_ncenB10.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_ncenB10.png)![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_ncenB10r.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_ncenB10r.png)
+![fontpic/u8g_font_ncenB10.png](fontpic/u8g_font_ncenB10.png)![fontpic/u8g_font_ncenB10r.png](fontpic/u8g_font_ncenB10r.png)
 
-![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_ncenB12.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_ncenB12.png)![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_ncenB12r.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_ncenB12r.png)
+![fontpic/u8g_font_ncenB12.png](fontpic/u8g_font_ncenB12.png)![fontpic/u8g_font_ncenB12r.png](fontpic/u8g_font_ncenB12r.png)
 
-![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_ncenB14.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_ncenB14.png)![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_ncenB14r.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_ncenB14r.png)
+![fontpic/u8g_font_ncenB14.png](fontpic/u8g_font_ncenB14.png)![fontpic/u8g_font_ncenB14r.png](fontpic/u8g_font_ncenB14r.png)
 
-![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_ncenB18.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_ncenB18.png)![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_ncenB18r.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_ncenB18r.png)
+![fontpic/u8g_font_ncenB18.png](fontpic/u8g_font_ncenB18.png)![fontpic/u8g_font_ncenB18r.png](fontpic/u8g_font_ncenB18r.png)
 
-![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_ncenB24.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_ncenB24.png)![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_ncenB24r.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_ncenB24r.png)![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_ncenB24n.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_ncenB24n.png)
+![fontpic/u8g_font_ncenB24.png](fontpic/u8g_font_ncenB24.png)![fontpic/u8g_font_ncenB24r.png](fontpic/u8g_font_ncenB24r.png)![fontpic/u8g_font_ncenB24n.png](fontpic/u8g_font_ncenB24n.png)
 
 ## ncenR
 
-![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_ncenR08.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_ncenR08.png)![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_ncenR08r.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_ncenR08r.png)
+![fontpic/u8g_font_ncenR08.png](fontpic/u8g_font_ncenR08.png)![fontpic/u8g_font_ncenR08r.png](fontpic/u8g_font_ncenR08r.png)
 
-![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_ncenR10.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_ncenR10.png)![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_ncenR10r.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_ncenR10r.png)
+![fontpic/u8g_font_ncenR10.png](fontpic/u8g_font_ncenR10.png)![fontpic/u8g_font_ncenR10r.png](fontpic/u8g_font_ncenR10r.png)
 
-![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_ncenR12.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_ncenR12.png)![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_ncenR12r.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_ncenR12r.png)
+![fontpic/u8g_font_ncenR12.png](fontpic/u8g_font_ncenR12.png)![fontpic/u8g_font_ncenR12r.png](fontpic/u8g_font_ncenR12r.png)
 
-![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_ncenR14.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_ncenR14.png)![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_ncenR14r.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_ncenR14r.png)
+![fontpic/u8g_font_ncenR14.png](fontpic/u8g_font_ncenR14.png)![fontpic/u8g_font_ncenR14r.png](fontpic/u8g_font_ncenR14r.png)
 
-![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_ncenR18.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_ncenR18.png)![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_ncenR18r.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_ncenR18r.png)
+![fontpic/u8g_font_ncenR18.png](fontpic/u8g_font_ncenR18.png)![fontpic/u8g_font_ncenR18r.png](fontpic/u8g_font_ncenR18r.png)
 
-![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_ncenR24.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_ncenR24.png)![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_ncenR24r.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_ncenR24r.png)![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_ncenR24n.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_ncenR24n.png)
+![fontpic/u8g_font_ncenR24.png](fontpic/u8g_font_ncenR24.png)![fontpic/u8g_font_ncenR24r.png](fontpic/u8g_font_ncenR24r.png)![fontpic/u8g_font_ncenR24n.png](fontpic/u8g_font_ncenR24n.png)
 
 ## timB
 
-![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_timB08.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_timB08.png)![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_timB08r.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_timB08r.png)
+![fontpic/u8g_font_timB08.png](fontpic/u8g_font_timB08.png)![fontpic/u8g_font_timB08r.png](fontpic/u8g_font_timB08r.png)
 
-![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_timB10.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_timB10.png)![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_timB10r.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_timB10r.png)
+![fontpic/u8g_font_timB10.png](fontpic/u8g_font_timB10.png)![fontpic/u8g_font_timB10r.png](fontpic/u8g_font_timB10r.png)
 
-![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_timB12.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_timB12.png)![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_timB12r.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_timB12r.png)
+![fontpic/u8g_font_timB12.png](fontpic/u8g_font_timB12.png)![fontpic/u8g_font_timB12r.png](fontpic/u8g_font_timB12r.png)
 
-![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_timB14.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_timB14.png)![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_timB14r.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_timB14r.png)
+![fontpic/u8g_font_timB14.png](fontpic/u8g_font_timB14.png)![fontpic/u8g_font_timB14r.png](fontpic/u8g_font_timB14r.png)
 
-![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_timB18.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_timB18.png)![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_timB18r.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_timB18r.png)
+![fontpic/u8g_font_timB18.png](fontpic/u8g_font_timB18.png)![fontpic/u8g_font_timB18r.png](fontpic/u8g_font_timB18r.png)
 
-![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_timB24.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_timB24.png)![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_timB24r.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_timB24r.png)![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_timB24n.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_timB24n.png)
+![fontpic/u8g_font_timB24.png](fontpic/u8g_font_timB24.png)![fontpic/u8g_font_timB24r.png](fontpic/u8g_font_timB24r.png)![fontpic/u8g_font_timB24n.png](fontpic/u8g_font_timB24n.png)
 
 ## timR
 
-![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_timR08.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_timR08.png)![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_timR08r.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_timR08r.png)
+![fontpic/u8g_font_timR08.png](fontpic/u8g_font_timR08.png)![fontpic/u8g_font_timR08r.png](fontpic/u8g_font_timR08r.png)
 
-![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_timR10.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_timR10.png)![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_timR10r.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_timR10r.png)
+![fontpic/u8g_font_timR10.png](fontpic/u8g_font_timR10.png)![fontpic/u8g_font_timR10r.png](fontpic/u8g_font_timR10r.png)
 
-![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_timR12.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_timR12.png)![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_timR12r.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_timR12r.png)
+![fontpic/u8g_font_timR12.png](fontpic/u8g_font_timR12.png)![fontpic/u8g_font_timR12r.png](fontpic/u8g_font_timR12r.png)
 
-![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_timR14.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_timR14.png)![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_timR14r.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_timR14r.png)
+![fontpic/u8g_font_timR14.png](fontpic/u8g_font_timR14.png)![fontpic/u8g_font_timR14r.png](fontpic/u8g_font_timR14r.png)
 
-![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_timR18.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_timR18.png)![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_timR18r.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_timR18r.png)
+![fontpic/u8g_font_timR18.png](fontpic/u8g_font_timR18.png)![fontpic/u8g_font_timR18r.png](fontpic/u8g_font_timR18r.png)
 
-![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_timR24.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_timR24.png)![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_timR24r.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_timR24r.png)![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_timR24n.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_timR24n.png)
+![fontpic/u8g_font_timR24.png](fontpic/u8g_font_timR24.png)![fontpic/u8g_font_timR24r.png](fontpic/u8g_font_timR24r.png)![fontpic/u8g_font_timR24n.png](fontpic/u8g_font_timR24n.png)
 
 ## symb
 
-![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_symb08.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_symb08.png)![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_symb08r.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_symb08r.png)
+![fontpic/u8g_font_symb08.png](fontpic/u8g_font_symb08.png)![fontpic/u8g_font_symb08r.png](fontpic/u8g_font_symb08r.png)
 
-![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_symb10.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_symb10.png)![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_symb10r.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_symb10r.png)
+![fontpic/u8g_font_symb10.png](fontpic/u8g_font_symb10.png)![fontpic/u8g_font_symb10r.png](fontpic/u8g_font_symb10r.png)
 
-![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_symb12.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_symb12.png)![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_symb12r.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_symb12r.png)
+![fontpic/u8g_font_symb12.png](fontpic/u8g_font_symb12.png)![fontpic/u8g_font_symb12r.png](fontpic/u8g_font_symb12r.png)
 
-![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_symb14.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_symb14.png)![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_symb14r.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_symb14r.png)
+![fontpic/u8g_font_symb14.png](fontpic/u8g_font_symb14.png)![fontpic/u8g_font_symb14r.png](fontpic/u8g_font_symb14r.png)
 
-![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_symb18.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_symb18.png)![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_symb18r.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_symb18r.png)
+![fontpic/u8g_font_symb18.png](fontpic/u8g_font_symb18.png)![fontpic/u8g_font_symb18r.png](fontpic/u8g_font_symb18r.png)
 
-![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_symb24.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_symb24.png)![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_symb24r.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_symb24r.png)
+![fontpic/u8g_font_symb24.png](fontpic/u8g_font_symb24.png)![fontpic/u8g_font_symb24r.png](fontpic/u8g_font_symb24r.png)

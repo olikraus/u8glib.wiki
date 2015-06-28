@@ -34,29 +34,29 @@ THE SOFTWARE.
 # Font Details
 
 ## 6
-![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_profont10.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_profont10.png)
-![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_profont10r.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_profont10r.png)
+![fontpic/u8g_font_profont10.png](fontpic/u8g_font_profont10.png)
+![fontpic/u8g_font_profont10r.png](fontpic/u8g_font_profont10r.png)
 
 ## 7
-![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_profont11.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_profont11.png)
-![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_profont11r.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_profont11r.png)
+![fontpic/u8g_font_profont11.png](fontpic/u8g_font_profont11.png)
+![fontpic/u8g_font_profont11r.png](fontpic/u8g_font_profont11r.png)
 
 ## 8
-![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_profont12.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_profont12.png)
-![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_profont12r.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_profont12r.png)
+![fontpic/u8g_font_profont12.png](fontpic/u8g_font_profont12.png)
+![fontpic/u8g_font_profont12r.png](fontpic/u8g_font_profont12r.png)
 
 ## 9
-![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_profont15.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_profont15.png)
-![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_profont15r.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_profont15r.png)
+![fontpic/u8g_font_profont15.png](fontpic/u8g_font_profont15.png)
+![fontpic/u8g_font_profont15r.png](fontpic/u8g_font_profont15r.png)
 
 ## 11
-![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_profont17.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_profont17.png)
-![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_profont17r.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_profont17r.png)
+![fontpic/u8g_font_profont17.png](fontpic/u8g_font_profont17.png)
+![fontpic/u8g_font_profont17r.png](fontpic/u8g_font_profont17r.png)
 
 ## 14
-![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_profont22.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_profont22.png)
-![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_profont22r.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_profont22r.png)
+![fontpic/u8g_font_profont22.png](fontpic/u8g_font_profont22.png)
+![fontpic/u8g_font_profont22r.png](fontpic/u8g_font_profont22r.png)
 
 ## 19
-![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_profont29.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_profont29.png)
-![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_profont29r.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_profont29r.png)
+![fontpic/u8g_font_profont29.png](fontpic/u8g_font_profont29.png)
+![fontpic/u8g_font_profont29r.png](fontpic/u8g_font_profont29r.png)

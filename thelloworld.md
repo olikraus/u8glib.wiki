@@ -5,7 +5,7 @@
   * How to setup U8glib for a display?
   * How to put a simple message on the display with U8glib?
 
-> ![http://wiki.u8glib.googlecode.com/hg/descpic/hello_world.png](http://wiki.u8glib.googlecode.com/hg/descpic/hello_world.png)
+> ![descpic/hello_world.png](descpic/hello_world.png)
 
 ## Theory
 

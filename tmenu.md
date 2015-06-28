@@ -12,7 +12,7 @@ Note: There is also full menu library for U8glib: [M2tklib](http://code.google.c
 
 As an example, this tutorial will demonstrate how to build a selection menu with four entries. The menu will have one cursor bar, which allows to select one of the four lines. The following picture shows the cursor bar over the last entry:
 
-![http://wiki.u8glib.googlecode.com/hg/descpic/menu.png](http://wiki.u8glib.googlecode.com/hg/descpic/menu.png)
+![descpic/menu.png](descpic/menu.png)
 
 With versoin 1.03 this example is also part of the Arduino release. The full Arduino source is available [here](http://code.google.com/p/u8glib/source/browse/sys/arduino/Menu/Menu.pde).
 

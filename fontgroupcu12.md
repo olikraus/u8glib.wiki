@@ -37,8 +37,8 @@ SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 # Font Details
 
-![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_cu12.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_cu12.png)
+![fontpic/u8g_font_cu12.png](fontpic/u8g_font_cu12.png)
 
-![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_cu12_67_75.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_cu12_67_75.png)
+![fontpic/u8g_font_cu12_67_75.png](fontpic/u8g_font_cu12_67_75.png)
 
-![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_cu12_75r.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_cu12_75r.png)
+![fontpic/u8g_font_cu12_75r.png](fontpic/u8g_font_cu12_75r.png)

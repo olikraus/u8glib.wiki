@@ -15,11 +15,11 @@ Font Copyright Statement: "19992003 / yuji oshimo?o / 04@dsg4.com / www.04.jp.o
 # Font Details
 
 ## 03
-![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_04b_03r.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_04b_03r.png)
+![fontpic/u8g_font_04b_03r.png](fontpic/u8g_font_04b_03r.png)
 
 ## 03b
-![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_04b_03br.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_04b_03br.png)
+![fontpic/u8g_font_04b_03br.png](fontpic/u8g_font_04b_03br.png)
 
 ## 24
-![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_04b_24.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_04b_24.png)
-![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_04b_24r.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_04b_24r.png)
+![fontpic/u8g_font_04b_24.png](fontpic/u8g_font_04b_24.png)
+![fontpic/u8g_font_04b_24r.png](fontpic/u8g_font_04b_24r.png)

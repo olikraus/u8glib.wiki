@@ -14,7 +14,7 @@ Currently U8glib supports parallel (6800) and serial (SPI) interfaces. If both a
 Some graphics boards only use 3.3 volt. The digital ports of such a graphics board must not be connected directly to the Arduino Board. Use a level translation (e.g. 74HC4050) between Arduino Board and graphics display.
 
 As an example, here is a simplified picture from the dogm128 project:
-![http://wiki.dogm128.googlecode.com/hg/dogm_block.jpg](http://wiki.dogm128.googlecode.com/hg/dogm_block.jpg)
+![dogm_block.jpg](dogm_block.jpg)
 
 ## Example: SPI Interface
 
@@ -53,7 +53,7 @@ will setup the NHD-27-12864 OLED display with a SSD1325 controller (monochrome m
 
 Here is a more complete setup on a breadboard (thanks to fritzing for the picture) with the NHD-27-12864 OLED.
 
-![http://wiki.u8glib.googlecode.com/hg/otherpic/nhd_Steckplatine.png](http://wiki.u8glib.googlecode.com/hg/otherpic/nhd_Steckplatine.png)
+![otherpic/nhd_Steckplatine.png](otherpic/nhd_Steckplatine.png)
 
 Notes:
   * 3.3 volt is taken from the Arduino Board
@@ -64,7 +64,7 @@ Notes:
 
 Here is an example of the DOGM128 display, taken from the dogm128 lib:
 
-![http://wiki.dogm128.googlecode.com/hg/dogm_sch_100.jpg](http://wiki.dogm128.googlecode.com/hg/dogm_sch_100.jpg)
+![dogm_sch_100.jpg](dogm_sch_100.jpg)
 
 Notes:
   * 3.3 volt are taken from a line regulator

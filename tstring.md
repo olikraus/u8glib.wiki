@@ -16,7 +16,7 @@ The following picture has been rendered with the following code:
 u8g.setFont(u8g_font_gdr25);
 u8g.drawStr(5, 40, "(ABg)");  
 ```
-> ![http://wiki.u8glib.googlecode.com/hg/descpic/linespacing_ex_text.png](http://wiki.u8glib.googlecode.com/hg/descpic/linespacing_ex_text.png)
+> ![descpic/linespacing_ex_text.png](descpic/linespacing_ex_text.png)
 
 The ascent of `u8g_font_gdr25` is 31, descent is -9 and the single (factor = 64) line spacing is 40.
 
@@ -53,19 +53,19 @@ At the moment, u8glib offers three reference heights. The user can choose the he
 
 The size of the capital A is used as a reference height. Ascent is the height of the capital A or the number 1. The descent value is the number of pixel of the lower letter g below baseline.
 
-![http://wiki.u8glib.googlecode.com/hg/descpic/height_text.png](http://wiki.u8glib.googlecode.com/hg/descpic/height_text.png)
+![descpic/height_text.png](descpic/height_text.png)
 
 ### void u8glib::setFontRefHeightExtendedText(void)
 
 The size of the glyph "(" is used as a reference height. Ascent are the number of pixel of "(" above baseline. The descent value is the lower value of the descent of "g" or "(". This is also the default.
 
-![http://wiki.u8glib.googlecode.com/hg/descpic/height_ex_text.png](http://wiki.u8glib.googlecode.com/hg/descpic/height_ex_text.png)
+![descpic/height_ex_text.png](descpic/height_ex_text.png)
 
 ### void u8glib::setFontRefHeightAll(void)
 
 This will select the highest ascent and lowest descent values of any glyph of the font.
 
-![http://wiki.u8glib.googlecode.com/hg/descpic/height_all.png](http://wiki.u8glib.googlecode.com/hg/descpic/height_all.png)
+![descpic/height_all.png](descpic/height_all.png)
 
 ## How to align and position a text string?
 
@@ -82,7 +82,7 @@ u8g.setFont(u8g_font_gdr25);
 u8g.setFontPosTop();
 u8g.drawStr(5, 20, "(ABC)");  
 ```
-![http://wiki.u8glib.googlecode.com/hg/descpic/top_height_ex_text.png](http://wiki.u8glib.googlecode.com/hg/descpic/top_height_ex_text.png)
+![descpic/top_height_ex_text.png](descpic/top_height_ex_text.png)
 
 
 
@@ -95,7 +95,7 @@ u8g_uint_t U8GLIB::getStrWidth(const char *s)
 calculates and returns the width of a string.
 The returned value is the space which should be reserved for the string. It includes some space at the left and right side of the text:
 
-![http://wiki.u8glib.googlecode.com/hg/descpic/str_width.png](http://wiki.u8glib.googlecode.com/hg/descpic/str_width.png)
+![descpic/str_width.png](descpic/str_width.png)
 
 ## How to draw a frame around a text?
 
@@ -120,7 +120,7 @@ u8g.drawStr(3, 10, "(AgI)");
 u8g.drawFrame(3-1, 10, w+2, h+2) ;
 ```
 
-![http://wiki.u8glib.googlecode.com/hg/descpic/str_bbx_top2.png](http://wiki.u8glib.googlecode.com/hg/descpic/str_bbx_top2.png)
+![descpic/str_bbx_top2.png](descpic/str_bbx_top2.png)
 
 
 

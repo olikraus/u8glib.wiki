@@ -9,7 +9,7 @@ I decided to build a small microcontroller board based on the NXP LPC1114FN28:
   * LPC1114FN28 (DIP28) Microcontroller
   * Simple USB to UART converter (lower left in the following picture)
 
-![http://wiki.u8glib.googlecode.com/hg/otherpic/lpc1114_um230xb.jpg](http://wiki.u8glib.googlecode.com/hg/otherpic/lpc1114_um230xb.jpg)
+![otherpic/lpc1114_um230xb.jpg](otherpic/lpc1114_um230xb.jpg)
 
 The board as two buttons: Reset button at the upper right and the programming button at the lower edge of the board. The programming button connects pin PIO0\_1 to GND when pressed. Otherwise a pull up resistor will apply 3.3V to the pin.
 

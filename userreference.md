@@ -123,7 +123,7 @@ void loop(void) {
   delay(1000);
 }
 ```
-> > ![http://wiki.u8glib.googlecode.com/hg/descpic/bitmap.png](http://wiki.u8glib.googlecode.com/hg/descpic/bitmap.png)
+> > ![descpic/bitmap.png](descpic/bitmap.png)
 
   * See also: [setColorIndex](userreference#setcolorindex) [drawXBM](userreference#drawxbm)
 
@@ -160,7 +160,7 @@ U8GLIB u8g(...)
 ...
 u8g.drawBox(10,12,20,30);
 ```
-> > ![http://wiki.u8glib.googlecode.com/hg/descpic/box.png](http://wiki.u8glib.googlecode.com/hg/descpic/box.png)
+> > ![descpic/box.png](descpic/box.png)
 
   * See also: [setColorIndex](userreference#setcolorindex), [drawFrame](userreference#drawframe)
 
@@ -204,13 +204,13 @@ void u8g_DrawCircle(u8g_t *u8g, u8g_uint_t x0, u8g_uint_t y0, u8g_uint_t rad, ui
 ```
 
 
-> ![http://wiki.u8glib.googlecode.com/hg/descpic/circle.png](http://wiki.u8glib.googlecode.com/hg/descpic/circle.png)
+> ![descpic/circle.png](descpic/circle.png)
 
 ```
   u8g.drawCircle(20, 20, 14, U8G_DRAW_UPPER_RIGHT);
 ```
 
-> ![http://wiki.u8glib.googlecode.com/hg/descpic/circle_ur.png](http://wiki.u8glib.googlecode.com/hg/descpic/circle_ur.png)
+> ![descpic/circle_ur.png](descpic/circle_ur.png)
 
   * See also: [drawDisc](userreference#drawdisc)
 
@@ -354,7 +354,7 @@ U8GLIB u8g(...)
 ...
 u8g.drawFrame(10,12,30,20);
 ```
-> > ![http://wiki.u8glib.googlecode.com/hg/descpic/frame.png](http://wiki.u8glib.googlecode.com/hg/descpic/frame.png)
+> > ![descpic/frame.png](descpic/frame.png)
 
   * See also: [setColorIndex](userreference#setcolorindex), [drawBox](userreference#drawbox)
 
@@ -418,7 +418,7 @@ void u8g_DrawLine(u8g_t *u8g, u8g_uint_t x1, u8g_uint_t y1, u8g_uint_t x2, u8g_u
 ```
   u8g.drawLine(7, 10, 40, 55);
 ```
-> > ![http://wiki.u8glib.googlecode.com/hg/descpic/line.png](http://wiki.u8glib.googlecode.com/hg/descpic/line.png)
+> > ![descpic/line.png](descpic/line.png)
 
   * See also: [setColorIndex](userreference#setcolorindex), [drawVLine](userreference#drawvline) [drawHLine](userreference#drawhline)
 
@@ -454,7 +454,7 @@ U8GLIB u8g(...)
 ...
 u8g.drawPixel(14,23);
 ```
-> > ![http://wiki.u8glib.googlecode.com/hg/descpic/pixel.png](http://wiki.u8glib.googlecode.com/hg/descpic/pixel.png)
+> > ![descpic/pixel.png](descpic/pixel.png)
 
   * See also: [setColorIndex](userreference#setcolorindex)
 
@@ -555,7 +555,7 @@ U8GLIB u8g(...)
 u8g.setFont(u8g_font_osb18);
 u8g.drawStr(0, 20, "ABC");
 ```
-> > ![http://wiki.u8glib.googlecode.com/hg/descpic/text_abc.png](http://wiki.u8glib.googlecode.com/hg/descpic/text_abc.png)
+> > ![descpic/text_abc.png](descpic/text_abc.png)
     * The reference point (0,20) for the origin of the text string usually is one pixel below the lower left edge of the first character.
     * The height of the uppercase letters is shown in the font overview bitmap (in this example 18, see [here](fontgroupoldstandard#18)).
     * In some cases the size of the uppercase letters is also part of the font name.
@@ -599,7 +599,7 @@ U8GLIB u8g(...)
 u8g.drawTriangle(14,9, 45,32, 9,42);
 u8g.drawTriangle(14,55, 45,33, 9,43);
 ```
-> > ![http://wiki.u8glib.googlecode.com/hg/descpic/triangle.png](http://wiki.u8glib.googlecode.com/hg/descpic/triangle.png)
+> > ![descpic/triangle.png](descpic/triangle.png)
 
   * See also: [setColorIndex](userreference#setcolorindex)
 
@@ -689,7 +689,7 @@ u8g.drawXBMP( 0, 0, u8g_logo_width, u8g_logo_height, u8g_logo_bits);
   * Note:
 
   * Example:
-> > ![http://wiki.u8glib.googlecode.com/hg/descpic/xbm.png](http://wiki.u8glib.googlecode.com/hg/descpic/xbm.png)
+> > ![descpic/xbm.png](descpic/xbm.png)
 
   * See also: [setColorIndex](userreference#setcolorindex), [drawBitmap](userreference#drawbitmap)
 
@@ -805,7 +805,7 @@ u8g_int_t u8g_GetFontAscentu8g_t *u8g)
   u8g_DrawStr(u8g, 5, 20, "ABCdefg");  
   a = u8g_GetFontAscent(u8g);
 ```
-> > ![http://wiki.u8glib.googlecode.com/hg/descpic/ascent.png](http://wiki.u8glib.googlecode.com/hg/descpic/ascent.png)
+> > ![descpic/ascent.png](descpic/ascent.png)
 
 
 > The dotted line shows the baseline of the string. The string itself is above the baseline. The reference point for the string (5, 20) is exactly on the baseline. The ascent is the number of pixels of the highest glyph above baseline. To calculate the y position which is above the largest glyph, use `baseline_y_pos-u8g_GetFontAscent(u8g)-1`.
@@ -843,7 +843,7 @@ u8g_int_t u8g_GetFontDescent(u8g_t *u8g)
   u8g_DrawStr(u8g, 5, 20, "ABCdefg");  
   d = u8g_GetFontDescent(u8g);
 ```
-> > ![http://wiki.u8glib.googlecode.com/hg/descpic/descent.png](http://wiki.u8glib.googlecode.com/hg/descpic/descent.png)
+> > ![descpic/descent.png](descpic/descent.png)
 
 
 > The dotted line shows the baseline of the string. The string itself is above the baseline. The reference point for the string (5, 20) is exactly on the baseline. The ascent is the number of pixels of the highest glyph above baseline. To calculate the y position which is below the glyph with the highest descent, use `baseline_y_pos-u8g_GetFontDescent(u8g)`.
@@ -962,7 +962,7 @@ u8g_uint_t u8g_GetWidth(u8g_t *u8g)
 
   * Example:
 > > This procedure will return 128 for an attached display with the dimensions 128x64.
-> > ![http://wiki.u8glib.googlecode.com/hg/descpic/display.png](http://wiki.u8glib.googlecode.com/hg/descpic/display.png)
+> > ![descpic/display.png](descpic/display.png)
 
   * See also: [getHeight](userreference#getheight)
 
@@ -1117,7 +1117,7 @@ u8g.drawBox(10, 12, 20, 30);
 u8g.setColorIndex(0);
 u8g.drawPixel(28, 14);          // clear pixel at (28, 14)
 ```
-> > ![http://wiki.u8glib.googlecode.com/hg/descpic/clear_pixel.png](http://wiki.u8glib.googlecode.com/hg/descpic/clear_pixel.png)
+> > ![descpic/clear_pixel.png](descpic/clear_pixel.png)
 
   * See also: [drawPixel](userreference#drawpixel) [getColorIndex](userreference#getcolorindex) [setDefaultBackgroundColor](userreference#setdefaultbackgroundcolor)
 
@@ -1205,11 +1205,11 @@ void u8g_SetCursorFont(u8g_t *u8g, const u8g_pgm_uint8_t *font)
 
 > `u8g_font_cursor`
 
-> ![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_cursor.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_cursor.png)
+> ![fontpic/u8g_font_cursor.png](fontpic/u8g_font_cursor.png)
 
 > `u8g_font_cursorr`, reduced number of cursor shapes, uses less memory.
 
-> ![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_cursorr.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_cursorr.png)
+> ![fontpic/u8g_font_cursorr.png](fontpic/u8g_font_cursorr.png)
 
   * Example:
 
@@ -1258,7 +1258,7 @@ void u8g_SetCursorStyle(u8g_t *u8g, uint8_t encoding)
 > > In the font `u8g_font_cursor`, this would select the x cursor in the upper left edge:
 
 
-> ![http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_cursor.png](http://wiki.u8glib.googlecode.com/hg/fontpic/u8g_font_cursor.png)
+> ![fontpic/u8g_font_cursor.png](fontpic/u8g_font_cursor.png)
 
   * Arguments:
     * `u8g` : Pointer to the `u8g` structure (C interface only).
@@ -1413,7 +1413,7 @@ u8g.setFont(u8g_font_osb18);
 u8g.setFontPosTop();
 u8g.drawStr(0, 20, "ABC");
 ```
-> > ![http://wiki.u8glib.googlecode.com/hg/descpic/abc_top.png](http://wiki.u8glib.googlecode.com/hg/descpic/abc_top.png)
+> > ![descpic/abc_top.png](descpic/abc_top.png)
 
   * See also: [drawStr](userreference#drawstr) [getFontAscent](userreference#getfontascent) [getFontDescent](userreference#getfontdescent)
 
@@ -1452,15 +1452,15 @@ void u8g_SetFontRefHeightText(u8g_t *u8g)
 > > `setFontRefHeightText`: Ascent value of `u8g_font_gdr25` is 25.
 
 
-> ![http://wiki.u8glib.googlecode.com/hg/descpic/height_text.png](http://wiki.u8glib.googlecode.com/hg/descpic/height_text.png)
+> ![descpic/height_text.png](descpic/height_text.png)
 
 > `setFontRefHeightExtendedText`: Ascent value of `u8g_font_gdr25` is 31.
 
-> ![http://wiki.u8glib.googlecode.com/hg/descpic/height_ex_text.png](http://wiki.u8glib.googlecode.com/hg/descpic/height_ex_text.png)
+> ![descpic/height_ex_text.png](descpic/height_ex_text.png)
 
 > `setFontRefHeightAll`: Ascent value of `u8g_font_gdr25` is 35.
 
-> ![http://wiki.u8glib.googlecode.com/hg/descpic/height_all.png](http://wiki.u8glib.googlecode.com/hg/descpic/height_all.png)
+> ![descpic/height_all.png](descpic/height_all.png)
 
 
   * See also: [setFontPosBaseline](userreference#setfontposbaseline) [getFontAscent](userreference#getfontascent)
@@ -1601,7 +1601,7 @@ void u8g_SetRot270(u8g_t *u8g)
 > > Left: Default landscape mode. Right: Portrait mode with `setRot90`.
 
 
-> ![http://wiki.u8glib.googlecode.com/hg/descpic/rot0.png](http://wiki.u8glib.googlecode.com/hg/descpic/rot0.png)    ![http://wiki.u8glib.googlecode.com/hg/descpic/rot90.png](http://wiki.u8glib.googlecode.com/hg/descpic/rot90.png)
+> ![descpic/rot0.png](descpic/rot0.png)    ![descpic/rot90.png](descpic/rot90.png)
 
   * See also: [undoRotation](userreference#undorotation)
 
@@ -1643,7 +1643,7 @@ void draw(void) {
   u8g.undoScale();			// IMPORTANT: Switch back to normal mode
 }
 ```
-> > ![http://wiki.u8glib.googlecode.com/hg/descpic/scale2x2.png](http://wiki.u8glib.googlecode.com/hg/descpic/scale2x2.png)
+> > ![descpic/scale2x2.png](descpic/scale2x2.png)
 
   * See also: [undoScale](userreference#undoscale)
 
