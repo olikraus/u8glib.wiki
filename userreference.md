@@ -18,20 +18,13 @@
   * **C++/Arduino:** `void U8GLIB::disableCursor(void)`
   * **C:** `void u8g_DisableCursor(u8g_t *u8g)`
   * **Description:** Disable the cursor. The cursor will not be visible.
-
   * Arguments:
     * `u8g` : Pointer to the `u8g` structure (C interface only).
-
   * Returns:
-
   * Use:Outside picture loop.
-
   * Note:
-
   * Example:
-
   * See also: [enableCursor](userreference#enablecursor), [setCursorColor](userreference#setcursorcolor), [setCursorFont](userreference#setcursorfont), [setCursorPos](userreference#setcursorpos), [setCursorStyle](userreference#setcursorstyle)
-
 
 ## drawBitmap
 ## drawBitmapP
@@ -93,7 +86,9 @@ void loop(void) {
   // rebuild the picture after some delay
   delay(1000);
 }
-```![descpic/bitmap.png](descpic/bitmap.png)
+```
+
+![descpic/bitmap.png](descpic/bitmap.png)
 
   * See also: [setColorIndex](userreference#setcolorindex) [drawXBM](userreference#drawxbm)
 
@@ -101,26 +96,22 @@ void loop(void) {
   * **C++/Arduino:** `void U8GLIB::drawBox(u8g_uint_t x, u8g_uint_t y, u8g_uint_t w, u8g_uint_t h)`
   * **C:** `void u8g_DrawBox(u8g_t *u8g, u8g_uint_t x, u8g_uint_t y, u8g_uint_t w, u8g_uint_t h)`
   * **Description:** Draw a box (filled frame), starting at x/y position (upper left edge). The box has width `w` and height `h`. Parts of the box can be outside of the display boundaries.This procedure uses the current color index to draw the box. For a monochrome display, the color index 0 will usually clear a pixel and the color index 1 will set a pixel.
-
   * Arguments:
     * `u8g` : Pointer to the `u8g` structure (C interface only).
     * `x`:  X-position of upper left edge.
     * `y`:  Y-position of upper left edge.
     * `w`:  Width of the box.
     * `h`:  Height of the box.
-
   * Returns:
-
   * Use:Inside picture loop.
-
   * Note:
-
   * Example:
 ```
 U8GLIB u8g(...)
 ...
 u8g.drawBox(10,12,20,30);
-```![descpic/box.png](descpic/box.png)
+```
+![descpic/box.png](descpic/box.png)
 
   * See also: [setColorIndex](userreference#setcolorindex), [drawFrame](userreference#drawframe)
 
@@ -260,7 +251,8 @@ u8g.drawBox(10,12,20,30);
 U8GLIB u8g(...)
 ...
 u8g.drawFrame(10,12,30,20);
-```![descpic/frame.png](descpic/frame.png)
+```
+![descpic/frame.png](descpic/frame.png)
 
   * See also: [setColorIndex](userreference#setcolorindex), [drawBox](userreference#drawbox)
 
@@ -317,7 +309,8 @@ void u8g_DrawLine(u8g_t *u8g, u8g_uint_t x1, u8g_uint_t y1, u8g_uint_t x2, u8g_u
   * Example:
 ```
   u8g.drawLine(7, 10, 40, 55);
-```![descpic/line.png](descpic/line.png)
+```
+![descpic/line.png](descpic/line.png)
 
   * See also: [setColorIndex](userreference#setcolorindex), [drawVLine](userreference#drawvline) [drawHLine](userreference#drawhline)
 
@@ -349,7 +342,8 @@ void u8g_DrawPixel(u8g_t *u8g, uint8_t x, uint8_t y)
 U8GLIB u8g(...)
 ...
 u8g.drawPixel(14,23);
-```![descpic/pixel.png](descpic/pixel.png)
+```
+![descpic/pixel.png](descpic/pixel.png)
 
   * See also: [setColorIndex](userreference#setcolorindex)
 
@@ -436,7 +430,8 @@ U8GLIB u8g(...)
 ...
 u8g.setFont(u8g_font_osb18);
 u8g.drawStr(0, 20, "ABC");
-```![descpic/text_abc.png](descpic/text_abc.png)
+```
+![descpic/text_abc.png](descpic/text_abc.png)
     * The reference point (0,20) for the origin of the text string usually is one pixel below the lower left edge of the first character.
     * The height of the uppercase letters is shown in the font overview bitmap (in this example 18, see [here](fontgroupoldstandard#18)).
     * In some cases the size of the uppercase letters is also part of the font name.
@@ -475,7 +470,8 @@ U8GLIB u8g(...)
 ...
 u8g.drawTriangle(14,9, 45,32, 9,42);
 u8g.drawTriangle(14,55, 45,33, 9,43);
-```![descpic/triangle.png](descpic/triangle.png)
+```
+![descpic/triangle.png](descpic/triangle.png)
 
   * See also: [setColorIndex](userreference#setcolorindex)
 
@@ -559,7 +555,8 @@ u8g.drawXBMP( 0, 0, u8g_logo_width, u8g_logo_height, u8g_logo_bits);
 
   * Note:
 
-  * Example:![descpic/xbm.png](descpic/xbm.png)
+  * Example:
+  ![descpic/xbm.png](descpic/xbm.png)
 
   * See also: [setColorIndex](userreference#setcolorindex), [drawBitmap](userreference#drawbitmap)
 
@@ -662,7 +659,8 @@ u8g_int_t u8g_GetFontAscentu8g_t *u8g)
   u8g_SetFont(u8g, u8g_font_10x20);
   u8g_DrawStr(u8g, 5, 20, "ABCdefg");  
   a = u8g_GetFontAscent(u8g);
-```![descpic/ascent.png](descpic/ascent.png)
+```
+![descpic/ascent.png](descpic/ascent.png)
 
 
 > The dotted line shows the baseline of the string. The string itself is above the baseline. The reference point for the string (5, 20) is exactly on the baseline. The ascent is the number of pixels of the highest glyph above baseline. To calculate the y position which is above the largest glyph, use `baseline_y_pos-u8g_GetFontAscent(u8g)-1`.
@@ -695,7 +693,8 @@ u8g_int_t u8g_GetFontDescent(u8g_t *u8g)
   u8g_SetFont(u8g, u8g_font_10x20);
   u8g_DrawStr(u8g, 5, 20, "ABCdefg");  
   d = u8g_GetFontDescent(u8g);
-```![descpic/descent.png](descpic/descent.png)
+```
+![descpic/descent.png](descpic/descent.png)
 
 
 > The dotted line shows the baseline of the string. The string itself is above the baseline. The reference point for the string (5, 20) is exactly on the baseline. The ascent is the number of pixels of the highest glyph above baseline. To calculate the y position which is below the glyph with the highest descent, use `baseline_y_pos-u8g_GetFontDescent(u8g)`.
@@ -798,7 +797,8 @@ u8g_uint_t u8g_GetWidth(u8g_t *u8g)
 
   * Note:
 
-  * Example:This procedure will return 128 for an attached display with the dimensions 128x64.![descpic/display.png](descpic/display.png)
+  * Example:This procedure will return 128 for an attached display with the dimensions 128x64.
+  ![descpic/display.png](descpic/display.png)
 
   * See also: [getHeight](userreference#getheight)
 
@@ -931,7 +931,8 @@ u8g.setColorIndex(1);
 u8g.drawBox(10, 12, 20, 30);  
 u8g.setColorIndex(0);
 u8g.drawPixel(28, 14);          // clear pixel at (28, 14)
-```![descpic/clear_pixel.png](descpic/clear_pixel.png)
+```
+![descpic/clear_pixel.png](descpic/clear_pixel.png)
 
   * See also: [drawPixel](userreference#drawpixel) [getColorIndex](userreference#getcolorindex) [setDefaultBackgroundColor](userreference#setdefaultbackgroundcolor)
 
@@ -1200,7 +1201,8 @@ U8GLIB u8g(...)
 u8g.setFont(u8g_font_osb18);
 u8g.setFontPosTop();
 u8g.drawStr(0, 20, "ABC");
-```![descpic/abc_top.png](descpic/abc_top.png)
+```
+![descpic/abc_top.png](descpic/abc_top.png)
 
   * See also: [drawStr](userreference#drawstr) [getFontAscent](userreference#getfontascent) [getFontDescent](userreference#getfontdescent)
 
@@ -1406,7 +1408,8 @@ void draw(void) {
   u8g.drawHLine(0, 12+14, 40);		// All other procedures are also affected
   u8g.undoScale();			// IMPORTANT: Switch back to normal mode
 }
-```![descpic/scale2x2.png](descpic/scale2x2.png)
+```
+![descpic/scale2x2.png](descpic/scale2x2.png)
 
   * See also: [undoScale](userreference#undoscale)
 
