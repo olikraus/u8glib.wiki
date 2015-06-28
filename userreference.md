@@ -3,7 +3,7 @@
 # User Reference Manual
 
 ## begin
-  * **C++/Arduino:** `uint8_t U8GLIB::begin(void)`
+  * **C++/Arduino:** ``uint8_t U8GLIB::begin(void)`
   * **C:** `uint8_t u8g_Begin(u8g_t *u8g)`
   * **Description:** Reset display and put it into default state.
   * **Arguments:**
@@ -15,14 +15,8 @@
   * **See also:** [U8GLIB](userreference#u8glib)
 
 ## disableCursor
-  * C++ Prototype
-```
-void U8GLIB::disableCursor(void)
-```
-  * C Prototype
-```
-void u8g_DisableCursor(u8g_t *u8g)
-```
+  * **C++/Arduino:** `void U8GLIB::disableCursor(void)`
+  * **C:** `void u8g_DisableCursor(u8g_t *u8g)`
   * Description
 > > Disable the cursor. The cursor will not be visible.
 
@@ -43,12 +37,12 @@ void u8g_DisableCursor(u8g_t *u8g)
 
 ## drawBitmap
 ## drawBitmapP
-  * C++ Prototype
+  * **C++/Arduino:** ``
 ```
 void U8GLIB::drawBitmap(u8g_uint_t x, u8g_uint_t y, u8g_uint_t cnt, u8g_uint_t h, const uint8_t *bitmap) 
 void U8GLIB::drawBitmapP(u8g_uint_t x, u8g_uint_t y, u8g_uint_t cnt, u8g_uint_t h, const u8g_pgm_uint8_t *bitmap)
 ```
-  * C Prototype
+  * **C:** ``
 ```
 void u8g_DrawBitmap(u8g_t *u8g, u8g_uint_t x, u8g_uint_t y, u8g_uint_t cnt, u8g_uint_t h, const uint8_t *bitmap)
 void u8g_DrawBitmapP(u8g_t *u8g, u8g_uint_t x, u8g_uint_t y, u8g_uint_t cnt, u8g_uint_t h, const u8g_pgm_uint8_t *bitmap)
@@ -111,11 +105,11 @@ void loop(void) {
   * See also: [setColorIndex](userreference#setcolorindex) [drawXBM](userreference#drawxbm)
 
 ## drawBox
-  * C++ Prototype
+  * **C++/Arduino:** ``
 ```
 void U8GLIB::drawBox(u8g_uint_t x, u8g_uint_t y, u8g_uint_t w, u8g_uint_t h)
 ```
-  * C Prototype
+  * **C:** ``
 ```
 void u8g_DrawBox(u8g_t *u8g, u8g_uint_t x, u8g_uint_t y, u8g_uint_t w, u8g_uint_t h)
 ```
@@ -148,11 +142,11 @@ u8g.drawBox(10,12,20,30);
   * See also: [setColorIndex](userreference#setcolorindex), [drawFrame](userreference#drawframe)
 
 ## drawCircle
-  * C++ Prototype
+  * **C++/Arduino:** ``
 ```
 void U8GLIB::drawCircle(u8g_uint_t x0, u8g_uint_t y0, u8g_uint_t rad, uint8_t opt = U8G_DRAW_ALL)
 ```
-  * C Prototype
+  * **C:** ``
 ```
 void u8g_DrawCircle(u8g_t *u8g, u8g_uint_t x0, u8g_uint_t y0, u8g_uint_t rad, uint8_t opt)
 ```
@@ -198,11 +192,11 @@ void u8g_DrawCircle(u8g_t *u8g, u8g_uint_t x0, u8g_uint_t y0, u8g_uint_t rad, ui
   * See also: [drawDisc](userreference#drawdisc)
 
 ## drawDisc
-  * C++ Prototype
+  * **C++/Arduino:** ``
 ```
 void U8GLIB::drawDisc(u8g_uint_t x0, u8g_uint_t y0, u8g_uint_t rad, uint8_t opt = U8G_DRAW_ALL)
 ```
-  * C Prototype
+  * **C:** ``
 ```
 void u8g_DrawDisc(u8g_t *u8g, u8g_uint_t x0, u8g_uint_t y0, u8g_uint_t rad, uint8_t opt)
 ```
@@ -235,11 +229,11 @@ void u8g_DrawDisc(u8g_t *u8g, u8g_uint_t x0, u8g_uint_t y0, u8g_uint_t rad, uint
   * See also: [drawCircle](userreference#drawcircle)
 
 ## drawEllipse
-  * C++ Prototype
+  * **C++/Arduino:** ``
 ```
 void U8GLIB::drawEllipse(u8g_t *u8g, u8g_uint_t x0, u8g_uint_t y0, u8g_uint_t rx, u8g_uint_t ry, uint8_t opt)
 ```
-  * C Prototype
+  * **C:** ``
 ```
 void u8g_DrawEllipse(u8g_t *u8g, u8g_uint_t x0, u8g_uint_t y0, u8g_uint_t rx, u8g_uint_t ry, uint8_t opt)
 ```
@@ -270,11 +264,11 @@ void u8g_DrawEllipse(u8g_t *u8g, u8g_uint_t x0, u8g_uint_t y0, u8g_uint_t rx, u8
   * See also: [drawCircle](userreference#drawcircle)
 
 ## drawFilledEllipse
-  * C++ Prototype
+  * **C++/Arduino:** ``
 ```
 void U8GLIB::drawFilledEllipse(u8g_t *u8g, u8g_uint_t x0, u8g_uint_t y0, u8g_uint_t rx, u8g_uint_t ry, uint8_t opt)
 ```
-  * C Prototype
+  * **C:** ``
 ```
 void u8g_DrawFilledEllipse(u8g_t *u8g, u8g_uint_t x0, u8g_uint_t y0, u8g_uint_t rx, u8g_uint_t ry, uint8_t opt)
 ```
@@ -305,11 +299,11 @@ void u8g_DrawFilledEllipse(u8g_t *u8g, u8g_uint_t x0, u8g_uint_t y0, u8g_uint_t 
   * See also: [drawCircle](userreference#drawcircle)
 
 ## drawFrame
-  * C++ Prototype
+  * **C++/Arduino:** ``
 ```
 void U8GLIB::drawFrame(u8g_uint_t x, u8g_uint_t y, u8g_uint_t w, u8g_uint_t h)
 ```
-  * C Prototype
+  * **C:** ``
 ```
 void u8g_DrawFrame(u8g_t *u8g, u8g_uint_t x, u8g_uint_t y, u8g_uint_t w, u8g_uint_t h)
 ```
@@ -343,11 +337,11 @@ u8g.drawFrame(10,12,30,20);
 
 
 ## drawHLine
-  * C++ Prototype
+  * **C++/Arduino:** ``
 ```
 void U8GLIB::drawHLine(u8g_uint_t x, u8g_uint_t y, u8g_uint_t w)
 ```
-  * C Prototype
+  * **C:** ``
 ```
 void u8g_DrawHLine(u8g_t *u8g, uint8_t x, uint8_t y, u8g_uint_t w)
 ```
@@ -373,11 +367,11 @@ void u8g_DrawHLine(u8g_t *u8g, uint8_t x, uint8_t y, u8g_uint_t w)
   * See also: [setColorIndex](userreference#setcolorindex), [drawVLine](userreference#drawvline)
 
 ## drawLine
-  * C++ Prototype
+  * **C++/Arduino:** ``
 ```
 void U8GLIB::drawLine(u8g_uint_t x1, u8g_uint_t y1, u8g_uint_t x2, u8g_uint_t y2)
 ```
-  * C Prototype
+  * **C:** ``
 ```
 void u8g_DrawLine(u8g_t *u8g, u8g_uint_t x1, u8g_uint_t y1, u8g_uint_t x2, u8g_uint_t y2)
 ```
@@ -407,11 +401,11 @@ void u8g_DrawLine(u8g_t *u8g, u8g_uint_t x1, u8g_uint_t y1, u8g_uint_t x2, u8g_u
 
 
 ## drawPixel
-  * C++ Prototype
+  * **C++/Arduino:** ``
 ```
 void U8GLIB::drawPixel(uint8_t x, uint8_t y)
 ```
-  * C Prototype
+  * **C:** ``
 ```
 void u8g_DrawPixel(u8g_t *u8g, uint8_t x, uint8_t y)
 ```
@@ -443,12 +437,12 @@ u8g.drawPixel(14,23);
 
 ## drawRBox
 ## drawRFrame
-  * C++ Prototype
+  * **C++/Arduino:** ``
 ```
 void U8GLIB::drawRBox(u8g_uint_t x, u8g_uint_t y, u8g_uint_t w, u8g_uint_t h, u8g_uint_t r)
 void U8GLIB::drawRFrame(u8g_uint_t x, u8g_uint_t y, u8g_uint_t w, u8g_uint_t h, u8g_uint_t r)
 ```
-  * C Prototype
+  * **C:** ``
 ```
 void u8g_DrawRBox(u8g_t *u8g, u8g_uint_t x, u8g_uint_t y, u8g_uint_t w, u8g_uint_t h, u8g_uint_t r)
 void u8g_DrawRFrame(u8g_t *u8g, u8g_uint_t x, u8g_uint_t y, u8g_uint_t w, u8g_uint_t h, u8g_uint_t r)
@@ -486,7 +480,7 @@ void u8g_DrawRFrame(u8g_t *u8g, u8g_uint_t x, u8g_uint_t y, u8g_uint_t w, u8g_ui
 ## drawStr90P
 ## drawStr180P
 ## drawStr270P
-  * C++ Prototype
+  * **C++/Arduino:** ``
 ```
 u8g_uint_t U8GLIB::drawStr(u8g_uint_t x, u8g_uint_t y, const char *s)
 u8g_uint_t U8GLIB::drawStr90(u8g_uint_t x, u8g_uint_t y, const char *s)
@@ -497,7 +491,7 @@ u8g_uint_t U8GLIB::drawStr90P(u8g_uint_t x, u8g_uint_t y, const u8g_pgm_uint8_t 
 u8g_uint_t U8GLIB::drawStr180P(u8g_uint_t x, u8g_uint_t y, const u8g_pgm_uint8_t *s)
 u8g_uint_t U8GLIB::drawStr270P(u8g_uint_t x, u8g_uint_t y, const u8g_pgm_uint8_t *s)
 ```
-  * C Prototype
+  * **C:** ``
 ```
 u8g_uint_t u8g_DrawStr(u8g_t *u8g, u8g_uint_t x, u8g_uint_t y, const char *s);
 u8g_uint_t u8g_DrawStr90(u8g_t *u8g, u8g_uint_t x, u8g_uint_t y, const char *s);
@@ -546,11 +540,11 @@ u8g.drawStr(0, 20, "ABC");
   * See also: [setColorIndex](userreference#setcolorindex), [setFont](userreference#setfont) [setFontPosBaseline](userreference#setfontposbaseline) [print](userreference#print)
 
 ## drawTriangle
-  * C++ Prototype
+  * **C++/Arduino:** ``
 ```
 void U8GLIB::drawTriangle(uint16_t x0, uint16_t y0, uint16_t x1, uint16_t y1, uint16_t x2, uint16_t y2)
 ```
-  * C Prototype
+  * **C:** ``
 ```
 void u8g_DrawTriangle(u8g_t *u8g, uint16_t x0, uint16_t y0, uint16_t x1, uint16_t y1, uint16_t x2, uint16_t y2)
 ```
@@ -587,11 +581,11 @@ u8g.drawTriangle(14,55, 45,33, 9,43);
   * See also: [setColorIndex](userreference#setcolorindex)
 
 ## drawVLine
-  * C++ Prototype
+  * **C++/Arduino:** ``
 ```
 void U8GLIB::drawVLine(u8g_uint_t x, u8g_uint_t y, u8g_uint_t h)
 ```
-  * C Prototype
+  * **C:** ``
 ```
 void u8g_DrawVLine(u8g_t *u8g, uint8_t x, uint8_t y, u8g_uint_t h)
 ```
@@ -618,12 +612,12 @@ void u8g_DrawVLine(u8g_t *u8g, uint8_t x, uint8_t y, u8g_uint_t h)
 
 ## drawXBM
 ## drawXBMP
-  * C++ Prototype
+  * **C++/Arduino:** ``
 ```
 void U8GLIB::drawXBM(u8g_uint_t x, u8g_uint_t y, u8g_uint_t w, u8g_uint_t h, const uint8_t *bitmap)
 void U8GLIB::drawXBMP(u8g_uint_t x, u8g_uint_t y, u8g_uint_t w, u8g_uint_t h, const u8g_pgm_uint8_t *bitmap)
 ```
-  * C Prototype
+  * **C:** ``
 ```
 void u8g_DrawXBM(u8g_t *u8g, u8g_uint_t x, u8g_uint_t y, u8g_uint_t w, u8g_uint_t h, const uint8_t *bitmap)
 void u8g_DrawXBMP(u8g_t *u8g, u8g_uint_t x, u8g_uint_t y, u8g_uint_t w, u8g_uint_t h, const u8g_pgm_uint8_t *bitmap)
@@ -677,11 +671,11 @@ u8g.drawXBMP( 0, 0, u8g_logo_width, u8g_logo_height, u8g_logo_bits);
   * See also: [setColorIndex](userreference#setcolorindex), [drawBitmap](userreference#drawbitmap)
 
 ## enableCursor
-  * C++ Prototype
+  * **C++/Arduino:** ``
 ```
 void U8GLIB::enableCursor(void)
 ```
-  * C Prototype
+  * **C:** ``
 ```
 void u8g_EnableCursor(u8g_t *u8g)
 ```
@@ -704,11 +698,11 @@ void u8g_EnableCursor(u8g_t *u8g)
 
 
 ## firstPage
-  * C++ Prototype
+  * **C++/Arduino:** ``
 ```
 void U8GLIB::firstPage(void)
 ```
-  * C Prototype
+  * **C:** ``
 ```
 void u8g_FirstPage(u8g_t *u8g)
 ```
@@ -729,11 +723,11 @@ void u8g_FirstPage(u8g_t *u8g)
   * See also: [nextPage](userreference#nextpage)
 
 ## getColorIndex
-  * C++ Prototype
+  * **C++/Arduino:** ``
 ```
 uint8_t U8GLIB::getColorIndex(void)
 ```
-  * C Prototype
+  * **C:** ``
 ```
 uint8_t u8g_GetColorIndex(u8g_t *u8g)
 ```
@@ -758,11 +752,11 @@ uint8_t u8g_GetColorIndex(u8g_t *u8g)
 
 
 ## getFontAscent
-  * C++ Prototype
+  * **C++/Arduino:** ``
 ```
 u8g_int_t U8GLIB::getFontAscent(void)
 ```
-  * C Prototype
+  * **C:** ``
 ```
 u8g_int_t u8g_GetFontAscentu8g_t *u8g)
 ```
@@ -796,11 +790,11 @@ u8g_int_t u8g_GetFontAscentu8g_t *u8g)
   * See also: [setFont](userreference#setfont) [getFontDescent](userreference#getfontdescent) [setFontRefHeightAll](userreference#setfontrefheightall)
 
 ## getFontDescent
-  * C++ Prototype
+  * **C++/Arduino:** ``
 ```
 u8g_int_t U8GLIB::getFontDescent(void)
 ```
-  * C Prototype
+  * **C:** ``
 ```
 u8g_int_t u8g_GetFontDescent(u8g_t *u8g)
 ```
@@ -834,11 +828,11 @@ u8g_int_t u8g_GetFontDescent(u8g_t *u8g)
   * See also: [setFont](userreference#setfont) [getFontAscent](userreference#getfontascent)
 
 ## getFontLineSpacing
-  * C++ Prototype
+  * **C++/Arduino:** ``
 ```
 u8g_int_t U8GLIB::getFontLineSpacing(void)
 ```
-  * C Prototype
+  * **C:** ``
 ```
 u8g_int_t u8g_getFontLineSpacing(u8g_t *u8g)
 ```
@@ -860,11 +854,11 @@ u8g_int_t u8g_getFontLineSpacing(u8g_t *u8g)
 
 
 ## getHeight
-  * C++ Prototype
+  * **C++/Arduino:** ``
 ```
 u8g_uint_t U8GLIB::getHeight(void)
 ```
-  * C Prototype
+  * **C:** ``
 ```
 u8g_uint_t u8g_GetHeight(u8g_t *u8g)
 ```
@@ -887,11 +881,11 @@ u8g_uint_t u8g_GetHeight(u8g_t *u8g)
   * See also: [getWidth](userreference#getwidth)
 
 ## getMode
-  * C++ Prototype
+  * **C++/Arduino:** ``
 ```
 uint8_t U8GLIB::getMode(void)
 ```
-  * C Prototype
+  * **C:** ``
 ```
 uint8_t u8g_GetMode(u8g_t *u8g)
 ```
@@ -921,11 +915,11 @@ U8G_MODE_GET_BITS_PER_PIXEL(mode)
   * See also:
 
 ## getWidth
-  * C++ Prototype
+  * **C++/Arduino:** ``
 ```
 u8g_uint_t U8GLIB::getWidth(void)
 ```
-  * C Prototype
+  * **C:** ``
 ```
 u8g_uint_t u8g_GetWidth(u8g_t *u8g)
 ```
@@ -950,12 +944,12 @@ u8g_uint_t u8g_GetWidth(u8g_t *u8g)
   * See also: [getHeight](userreference#getheight)
 
 ## getStrWidth
-  * C++ Prototype
+  * **C++/Arduino:** ``
 ```
 u8g_uint_t U8GLIB::getStrWidth(const char *s)
 u8g_uint_t U8GLIB::getStrWidthP(const u8g_pgm_uint8_t *s)
 ```
-  * C Prototype
+  * **C:** ``
 ```
 u8g_uint_t u8g_GetStrWidth(u8g_t *u8g, const char *s)
 u8g_uint_t u8g_GetStrWidthP(u8g_t *u8g, const u8g_pgm_uint8_t *s)
@@ -980,7 +974,7 @@ u8g_uint_t u8g_GetStrWidthP(u8g_t *u8g, const u8g_pgm_uint8_t *s)
   * See also: [setFont](userreference#setfont)
 
 ## `InitSPI`, `InitHWSPI`, `Init8Bit` `InitComFn`
-  * C Prototype
+  * **C:** ``
 ```
 uint8_t u8g_InitSPI(u8g_t *u8g, u8g_dev_t *dev, uint8_t sck, uint8_t mosi, uint8_t cs, uint8_t a0, uint8_t reset);
 uint8_t u8g_InitHWSPI(u8g_t *u8g, u8g_dev_t *dev, uint8_t cs, uint8_t a0, uint8_t reset);
@@ -1014,11 +1008,11 @@ uint8_t u8g_InitComFn(u8g_t *u8g, u8g_dev_t *dev, u8g_com_fnptr com_fn);
 
 
 ## nextPage
-  * C++ Prototype
+  * **C++/Arduino:** ``
 ```
 uint8_t U8GLIB::nextPage(void)
 ```
-  * C Prototype
+  * **C:** ``
 ```
 uint8_t u8g_NextPage(u8g_t *u8g)
 ```
@@ -1041,11 +1035,11 @@ uint8_t u8g_NextPage(u8g_t *u8g)
   * See also: [firstPage](userreference#firstpage) [Picture Loop](tpictureloop)
 
 ## print
-  * C++ Prototype
+  * **C++/Arduino:** ``
 ```
 U8GLIB::print(...)
 ```
-  * C Prototype
+  * **C:** ``
 
   * Description
 > > A call to the print procedure of the `Print` base class. See the documentation on the Arduino web page: http://arduino.cc/en/Serial/Print.
@@ -1067,11 +1061,11 @@ U8GLIB::print(...)
 
 
 ## setColorIndex
-  * C++ Prototype
+  * **C++/Arduino:** ``
 ```
 void U8GLIB::setColorIndex(uint8_t color_index)
 ```
-  * C Prototype
+  * **C:** ``
 ```
 void u8g_SetColorIndex(u8g_t *u8g, uint8_t color_index)
 ```
@@ -1105,11 +1099,11 @@ u8g.drawPixel(28, 14);          // clear pixel at (28, 14)
   * See also: [drawPixel](userreference#drawpixel) [getColorIndex](userreference#getcolorindex) [setDefaultBackgroundColor](userreference#setdefaultbackgroundcolor)
 
 ## setContrast
-  * C++ Prototype
+  * **C++/Arduino:** ``
 ```
 uint8_t U8GLIB::setContrast(uint8_t contast)
 ```
-  * C Prototype
+  * **C:** ``
 ```
 uint8_t u8g_SetContrast(u8g_t *u8g, uint8_t contast)
 ```
@@ -1134,11 +1128,11 @@ uint8_t u8g_SetContrast(u8g_t *u8g, uint8_t contast)
 
 
 ## setCursorColor
-  * C++ Prototype
+  * **C++/Arduino:** ``
 ```
 void U8GLIB::setCursorColor(uint8_t fg, uint8_t bg)
 ```
-  * C Prototype
+  * **C:** ``
 ```
 void u8g_SetCursorColor(u8g_t *u8g, uint8_t fg, uint8_t bg)
 ```
@@ -1162,11 +1156,11 @@ void u8g_SetCursorColor(u8g_t *u8g, uint8_t fg, uint8_t bg)
   * See also: [enableCursor](userreference#enablecursor)
 
 ## setCursorFont
-  * C++ Prototype
+  * **C++/Arduino:** ``
 ```
 void U8GLIB::setCursorFont(const u8g_pgm_uint8_t *font)
 ```
-  * C Prototype
+  * **C:** ``
 ```
 void u8g_SetCursorFont(u8g_t *u8g, const u8g_pgm_uint8_t *font)
 ```
@@ -1199,11 +1193,11 @@ void u8g_SetCursorFont(u8g_t *u8g, const u8g_pgm_uint8_t *font)
   * See also: [setCursorStyle](userreference#setcursorstyle), [enableCursor](userreference#enablecursor)
 
 ## setCursorPos
-  * C++ Prototype
+  * **C++/Arduino:** ``
 ```
 void U8GLIB::setCursorPos(uint8_t x, uint8_t y)
 ```
-  * C Prototype
+  * **C:** ``
 ```
 void u8g_SetCursorPos(u8g_t *u8g, uint8_t x, uint8_t y)
 ```
@@ -1228,11 +1222,11 @@ void u8g_SetCursorPos(u8g_t *u8g, uint8_t x, uint8_t y)
 
 
 ## setCursorStyle
-  * C++ Prototype
+  * **C++/Arduino:** ``
 ```
 void U8GLIB::setCursorStyle(uint8_t encoding)
 ```
-  * C Prototype
+  * **C:** ``
 ```
 void u8g_SetCursorStyle(u8g_t *u8g, uint8_t encoding)
 ```
@@ -1261,13 +1255,13 @@ void u8g_SetCursorStyle(u8g_t *u8g, uint8_t encoding)
 ## setDefaultBackgroundColor
 ## setDefaultForegroundColor
 ## setDefaultMidColor
-  * C++ Prototype
+  * **C++/Arduino:** ``
 ```
 void U8GLIB::setDefaultBackgroundColor(void)
 void U8GLIB::setDefaultForegroundColor(void)
 void U8GLIB::setDefaultMidColor(void)
 ```
-  * C Prototype
+  * **C:** ``
 ```
 void u8g_SetDefaultBackgroundColor(u8g_t *u8g)
 void u8g_SetDefaultForegroundColor(u8g_t *u8g)
@@ -1293,11 +1287,11 @@ void u8g_SetDefaultMidColor(u8g_t *u8g)
   * See also: [setColorIndex](userreference#setcolorindex)
 
 ## setFont
-  * C++ Prototype
+  * **C++/Arduino:** ``
 ```
 void U8GLIB::setFont(const u8g_fntpgm_uint8_t *font)
 ```
-  * C Prototype
+  * **C:** ``
 ```
 void u8g_SetFont(u8g_t *u8g, const u8g_pgm_uint8_t *font)
 ```
@@ -1321,11 +1315,11 @@ void u8g_SetFont(u8g_t *u8g, const u8g_pgm_uint8_t *font)
   * See also: [drawStr](userreference#drawstr) [setFontPosBaseline](userreference#setfontposbaseline)
 
 ## setFontLineSpacingFactor
-  * C++ Prototype
+  * **C++/Arduino:** ``
 ```
 void U8GLIB::setFontLineSpacingFactor(uint8_t factor)
 ```
-  * C Prototype
+  * **C:** ``
 ```
 void u8g_SetFontLineSpacingFactor(u8g_t *u8g,uint8_t factor)
 ```
@@ -1353,14 +1347,14 @@ void u8g_SetFontLineSpacingFactor(u8g_t *u8g,uint8_t factor)
 ## setFontPosBottom
 ## setFontPosCenter
 ## setFontPosTop
-  * C++ Prototype
+  * **C++/Arduino:** ``
 ```
 void U8GLIB::setFontPosBaseline(void)
 void U8GLIB::setFontPosBottom(void)
 void U8GLIB::setFontPosCenter(void)
 void U8GLIB::setFontPosTop(void)
 ```
-  * C Prototype
+  * **C:** ``
 ```
 void u8g_SetFontPosBaseline(u8g_t *u8g);
 void u8g_SetFontPosBottom(u8g_t *u8g);
@@ -1403,13 +1397,13 @@ u8g.drawStr(0, 20, "ABC");
 ## setFontRefHeightAll
 ## setFontRefHeightExtendedText
 ## setFontRefHeightText
-  * C++ Prototype
+  * **C++/Arduino:** ``
 ```
 void U8GLIB::setFontRefHeightAll(void)
 void U8GLIB::setFontRefExtendedHeightText(void)
 void U8GLIB::setFontRefHeightText(void)
 ```
-  * C Prototype
+  * **C:** ``
 ```
 void u8g_SetFontRefHeightAll(u8g_t *u8g)
 void u8g_SetFontRefHeightExtendedText(u8g_t *u8g)
@@ -1449,11 +1443,11 @@ void u8g_SetFontRefHeightText(u8g_t *u8g)
   * See also: [setFontPosBaseline](userreference#setfontposbaseline) [getFontAscent](userreference#getfontascent)
 
 ## setHardwareBackup
-  * C++ Prototype
+  * **C++/Arduino:** ``
 ```
 void U8GLIB::setHardwareBackup(u8g_state_cb backup_cb)
 ```
-  * C Prototype
+  * **C:** ``
 ```
 void u8g_SetHardwareBackup(u8g_t *u8g, u8g_state_cb backup_cb);
 ```
@@ -1500,11 +1494,11 @@ void setup()  {
   * See also:
 
 ## setPrintPos
-  * C++ Prototype
+  * **C++/Arduino:** ``
 ```
 void U8GLIB::setPrintPos(u8g_uint_t x, u8g_uint_t y) 
 ```
-  * C Prototype
+  * **C:** ``
 
   * Description
 > > Assignes the (x,y) position for the next call of the [print](userreference#print) procedure.
@@ -1523,11 +1517,11 @@ void U8GLIB::setPrintPos(u8g_uint_t x, u8g_uint_t y)
   * See also: [print](userreference#print)
 
 ## setRGB
-  * C++ Prototype
+  * **C++/Arduino:** ``
 ```
 void U8GLIB::setRGB(uint8_t r, uint8_t g, uint8_t b)
 ```
-  * C Prototype
+  * **C:** ``
 ```
  void u8g_SetRGB(u8g_t *u8g, uint8_t r, uint8_t g, uint8_t b)
 ```
@@ -1556,13 +1550,13 @@ void U8GLIB::setRGB(uint8_t r, uint8_t g, uint8_t b)
 ## `setRot90`
 ## `setRot180`
 ## `setRot270`
-  * C++ Prototype
+  * **C++/Arduino:** ``
 ```
 void U8GLIB::setRot90()
 void U8GLIB::setRot180()
 void U8GLIB::setRot270()
 ```
-  * C Prototype
+  * **C:** ``
 ```
 void u8g_SetRot90(u8g_t *u8g)
 void u8g_SetRot180(u8g_t *u8g)
@@ -1589,11 +1583,11 @@ void u8g_SetRot270(u8g_t *u8g)
   * See also: [undoRotation](userreference#undorotation)
 
 ## `setScale2x2`
-  * C++ Prototype
+  * **C++/Arduino:** ``
 ```
 void U8GLIB::setScale2x2()
 ```
-  * C Prototype
+  * **C:** ``
 ```
 void u8g_SetScale2x2(u8g_t *u8g)
 ```
@@ -1633,12 +1627,12 @@ void draw(void) {
 ## sleepOn
 ## sleepOff
 
-  * C++ Prototype
+  * **C++/Arduino:** ``
 ```
 void U8GLIB::sleepOn(void)
 void U8GLIB::sleepOff(void)
 ```
-  * C Prototype
+  * **C:** ``
 ```
 void u8g_SleepOn(u8g_t *u8g)
 void u8g_SleepOff(u8g_t *u8g)
@@ -1662,11 +1656,11 @@ void u8g_SleepOff(u8g_t *u8g)
 
 
 ## `undoRotation`
-  * C++ Prototype
+  * **C++/Arduino:** ``
 ```
 void U8GLIB::undoRotation()
 ```
-  * C Prototype
+  * **C:** ``
 ```
 void u8g_UndoRotation(u8g_t *u8g)
 ```
@@ -1686,11 +1680,11 @@ void u8g_UndoRotation(u8g_t *u8g)
   * See also: [setRot90](userreference#setrot90)
 
 ## `undoScale`
-  * C++ Prototype
+  * **C++/Arduino:** ``
 ```
 void U8GLIB::undoScale()
 ```
-  * C Prototype
+  * **C:** ``
 ```
 void u8g_UndoScale(u8g_t *u8g)
 ```
@@ -1710,7 +1704,7 @@ void u8g_UndoScale(u8g_t *u8g)
 
 
 ## U8GLIB
-  * C++ Prototype
+  * **C++/Arduino:** ``
 ```
 void U8GLIB::U8GLIB(u8g_dev_t *dev)
 void U8GLIB::U8GLIB(u8g_dev_t *dev, uint8_t sck, uint8_t mosi, uint8_t cs, uint8_t a0, uint8_t reset)
