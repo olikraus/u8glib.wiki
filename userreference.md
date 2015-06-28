@@ -3,14 +3,8 @@
 # User Reference Manual
 
 ## begin
-  * **C++ Prototype:** `uint8_t U8GLIB::begin(void)`
-```
-uint8_t U8GLIB::begin(void)
-```
-  * **C Prototype**
-```
-uint8_t u8g_Begin(u8g_t *u8g)
-```
+  * **C++/Arduino:** `uint8_t U8GLIB::begin(void)`
+  * **C:** `uint8_t u8g_Begin(u8g_t *u8g)`
   * **Description:** Reset display and put it into default state.
   * **Arguments:**
     * `u8g` : Pointer to the `u8g` structure (C interface only).
