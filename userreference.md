@@ -3,7 +3,7 @@
 # User Reference Manual
 
 ## begin
-  * **C++ Prototype: ** `uint8_t U8GLIB::begin(void)`
+  * **C++ Prototype:** `uint8_t U8GLIB::begin(void)`
 ```
 uint8_t U8GLIB::begin(void)
 ```
