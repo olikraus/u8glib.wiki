@@ -508,26 +508,14 @@ u8g.drawXBMP( 0, 0, u8g_logo_width, u8g_logo_height, u8g_logo_bits);
   * **See also:** [setFont](userreference#setfont) [getFontDescent](userreference#getfontdescent) [setFontRefHeightAll](userreference#setfontrefheightall)
 
 ## getFontDescent
-  * **C++/Arduino:** ``
-```
-u8g_int_t U8GLIB::getFontDescent(void)
-```
-  * **C:** ``
-```
-u8g_int_t u8g_GetFontDescent(u8g_t *u8g)
-```
+  * **C++/Arduino:** `u8g_int_t U8GLIB::getFontDescent(void)`
+  * **C:** `u8g_int_t u8g_GetFontDescent(u8g_t *u8g)`
   * **Description:** Returns the reference height of the glyphs below the baseline (descent).
-
   * **Arguments:**
     * `u8g` : Pointer to the `u8g` structure (C interface only).
-
   * **Returns:**The descent of the current font.
-
   * **Use:** Inside and outside picture loop.
-
   * **Note:**
-
-
   * **Example:**For `u8g_font_10x20` the descent is -4.
 ```
   u8g_SetFont(u8g, u8g_font_10x20);
@@ -535,113 +523,64 @@ u8g_int_t u8g_GetFontDescent(u8g_t *u8g)
   d = u8g_GetFontDescent(u8g);
 ```
 ![descpic/descent.png](descpic/descent.png)
-
-
-> The dotted line shows the baseline of the string. The string itself is above the baseline. The reference point for the string (5, 20) is exactly on the baseline. The ascent is the number of pixels of the highest glyph above baseline. To calculate the y position which is below the glyph with the highest descent, use `baseline_y_pos-u8g_GetFontDescent(u8g)`.
+ The dotted line shows the baseline of the string. The string itself is above the baseline. The reference point for the string (5, 20) is exactly on the baseline. The ascent is the number of pixels of the highest glyph above baseline. To calculate the y position which is below the glyph with the highest descent, use `baseline_y_pos-u8g_GetFontDescent(u8g)`.
 
   * **See also:** [setFont](userreference#setfont) [getFontAscent](userreference#getfontascent)
 
 ## getFontLineSpacing
-  * **C++/Arduino:** ``
-```
-u8g_int_t U8GLIB::getFontLineSpacing(void)
-```
-  * **C:** ``
-```
-u8g_int_t u8g_getFontLineSpacing(u8g_t *u8g)
-```
+  * **C++/Arduino:** `u8g_int_t U8GLIB::getFontLineSpacing(void)`
+  * **C:** `u8g_int_t u8g_getFontLineSpacing(u8g_t *u8g)`
   * **Description:** Returns the vertical distance of two lines of text, written with the current font. This value is derived from the ascent and descent value and multiplied with the current `LineSpacingFactor`. The returned value is influenced by the current font, the "Reference Height" and the `LineSpacingFactor`.
-
   * **Arguments:**
     * `u8g` : Pointer to the `u8g` structure (C interface only).
-
   * **Returns:**The distance of two lines (pixel).
-
   * **Use:** Inside and outside picture loop.
-
   * **Note:**
-
   * **See also:** [setFont](userreference#setfont) [getFontAscent](userreference#getfontascent) [getFontDescent](userreference#getfontdescent) [setFontRefHeightAll](userreference#setfontrefheightall) [setLineSpacingFactor](userreference#setlinespacingfactor)
 
-
 ## getHeight
-  * **C++/Arduino:** ``
-```
-u8g_uint_t U8GLIB::getHeight(void)
-```
-  * **C:** ``
-```
-u8g_uint_t u8g_GetHeight(u8g_t *u8g)
-```
+  * **C++/Arduino:** `u8g_uint_t U8GLIB::getHeight(void)`
+  * **C:** `u8g_uint_t u8g_GetHeight(u8g_t *u8g)`
   * **Description:** Returns the height of the display.
-
   * **Arguments:**
     * `u8g` : Pointer to the `u8g` structure (C interface only).
-
   * **Returns:**The height of the display.
-
   * **Use:** Inside and outside picture loop.
-
   * **Note:**
-
   * **Example:**
-
   * **See also:** [getWidth](userreference#getwidth)
 
 ## getMode
-  * **C++/Arduino:** ``
-```
-uint8_t U8GLIB::getMode(void)
-```
-  * **C:** ``
-```
-uint8_t u8g_GetMode(u8g_t *u8g)
-```
+  * **C++/Arduino:** `uint8_t U8GLIB::getMode(void)`
+  * **C:** `uint8_t u8g_GetMode(u8g_t *u8g)`
   * **Description:** Returns information about the display (display mode).The result of this procedure can be used to extract the number of bits per pixel:
 ```
 U8G_MODE_GET_BITS_PER_PIXEL(mode)
 ```Predefined modes are:
     * `U8G_MODE_BW`: black/white monochrome mode with 1 bit per pixel
     * `U8G_MODE_GRAY2BIT`: Graylevel mode with 2 bit per pixel
-
   * **Arguments:**
     * `u8g` : Pointer to the `u8g` structure (C interface only).
-
   * **Returns:**The current display mode.
-
   * **Use:** Inside and outside picture loop.
-
   * **Note:**
-
   * **Example:**
-
   * **See also:**
 
 ## getWidth
-  * **C++/Arduino:** ``
-```
-u8g_uint_t U8GLIB::getWidth(void)
-```
-  * **C:** ``
-```
-u8g_uint_t u8g_GetWidth(u8g_t *u8g)
-```
+  * **C++/Arduino:** `u8g_uint_t U8GLIB::getWidth(void)`
+  * **C:** `u8g_uint_t u8g_GetWidth(u8g_t *u8g)`
   * **Description:** Returns the width of the display.
-
   * **Arguments:**
     * `u8g` : Pointer to the `u8g` structure (C interface only).
-
   * **Returns:**The width of the display.
-
   * **Use:** Inside and outside picture loop.
-
   * **Note:**
-
   * **Example:**This procedure will return 128 for an attached display with the dimensions 128x64.
   ![descpic/display.png](descpic/display.png)
 
   * **See also:** [getHeight](userreference#getheight)
-
+  
 ## getStrWidth
   * **C++/Arduino:** ``
 ```
@@ -654,19 +593,13 @@ u8g_uint_t u8g_GetStrWidth(u8g_t *u8g, const char *s)
 u8g_uint_t u8g_GetStrWidthP(u8g_t *u8g, const u8g_pgm_uint8_t *s)
 ```
   * **Description:** Returns the width of the string "s", based on the current font.
-
   * **Arguments:**
     * `u8g` : Pointer to the `u8g` structure (C interface only).
     * `s` : Pointer to a string.
-
   * **Returns:**The width of the string.
-
   * **Use:** Inside the picture loop.
-
   * **Note:**
-
   * **Example:** See [Tutorial Font and String Handling](tstring)
-
   * **See also:** [setFont](userreference#setfont)
 
 ## `InitSPI`, `InitHWSPI`, `Init8Bit` `InitComFn`
