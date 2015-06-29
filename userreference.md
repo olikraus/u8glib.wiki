@@ -554,9 +554,7 @@ u8g.drawXBMP( 0, 0, u8g_logo_width, u8g_logo_height, u8g_logo_bits);
   * **C++/Arduino:** `uint8_t U8GLIB::getMode(void)`
   * **C:** `uint8_t u8g_GetMode(u8g_t *u8g)`
   * **Description:** Returns information about the display (display mode).The result of this procedure can be used to extract the number of bits per pixel:
-```
-U8G_MODE_GET_BITS_PER_PIXEL(mode)
-```Predefined modes are:
+`U8G_MODE_GET_BITS_PER_PIXEL(mode)`. Predefined modes are:
     * `U8G_MODE_BW`: black/white monochrome mode with 1 bit per pixel
     * `U8G_MODE_GRAY2BIT`: Graylevel mode with 2 bit per pixel
   * **Arguments:**
