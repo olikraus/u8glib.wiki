@@ -612,68 +612,38 @@ uint8_t u8g_Init8Bit(u8g_t *u8g, u8g_dev_t *dev, uint8_t d0, uint8_t d1, uint8_t
 uint8_t u8g_InitComFn(u8g_t *u8g, u8g_dev_t *dev, u8g_com_fnptr com_fn);	
 ```
   * **Description:** For the C-Interface only: Create a new interface to a graphics display. This procedure must be called before calling any other C-procedure.The `dev` argument describes the type of the display. See [here](device) for a complete list of available devices. `u8g_InitComFn` will be the defaultinit precedure for the ARM plattfrom. It requires a specific low level procedure for the ARM controller. An examples for this procedure is[here](http://code.google.com/p/u8glib/source/browse/sys/arm/lpc1114/common/u8g_arm.c) for the LPC1114 (end of u8g\_arm.c). A more detailed **Description:** of the communication procedure can be found here: [INSTALL](http://code.google.com/p/u8glib/source/browse/tools/release/arm/INSTALL)
-
   * **Arguments:**
     * `dev`:  A pointer to a device structure.
     * Arduino pins: Required pins to connect the display depending on the communication interface.
     * `reset`: The reset pin is optional and can be `U8G_PIN_NONE`
     * `com_fn`: A procedure that handles low level access to the display.
-
   * **Returns:**
-
   * **Use:** Outside picture loop.
-
   * **Note:** `u8g_InitComFn` is avialble with v1.14.
-
   * **Example:**
-
   * **See also:** [List of supported devices](device), [U8GLIB C++ Constructor](userreference#u8glib)
 
-
 ## nextPage
-  * **C++/Arduino:** ``
-```
-uint8_t U8GLIB::nextPage(void)
-```
-  * **C:** ``
-```
-uint8_t u8g_NextPage(u8g_t *u8g)
-```
+  * **C++/Arduino:** `uint8_t U8GLIB::nextPage(void)`
+  * **C:** `uint8_t u8g_NextPage(u8g_t *u8g)`
   * **Description:** A call to this procedure, marks the end of the body of the picture loop.
-
   * **Arguments:**
-
-  * **Returns:**0, if the picture loop has been finished, 1 if another redraw of the picture is required.
-
+  * **Returns:** 0, if the picture loop has been finished, 1 if another redraw of the picture is required.
   * **Use:** This procedure call marks the body of the picture loop, it can not be used inside the picture loop (Picture loops can not be nested).
-
   * **Note:**This procedure will not reset or modify any internal values (like the draw color or the current font). The font settings and draw properties at the end of the body of the picture loop are still the same when the body of the picture loop is started again. Usually it is a good idea to set such properties at the beginning of the body of the picture loop.
-
   * **Example:**
-
   * **See also:** [firstPage](userreference#firstpage) [Picture Loop](tpictureloop)
 
 ## print
-  * **C++/Arduino:** ``
-```
-U8GLIB::print(...)
-```
-  * **C:** ``
-
+  * **C++/Arduino:** `U8GLIB::print(...)`
+  * **C:** 
   * **Description:** A call to the print procedure of the `Print` base class. See the documentation on the Arduino web page: http://arduino.cc/en/Serial/Print.`print()` behaves similar to `drawStr`. All font settings also apply to this procedure. All strings and values passed to the `print` procedureare written to the "print position". The "print position" can be set via [setPrintPos](userreference#setprintpos).
-
   * **Arguments:** See http://arduino.cc/en/Serial/Print
-
   * **Returns:** See http://arduino.cc/en/Serial/Print
-
   * **Use:** Inside the picture loop.
-
   * **Note:**
-
   * **Example:**
-
   * **See also:** [setPrintPos](userreference#setprintpos) [drawStr](userreference#drawstr)
-
 
 ## setColorIndex
   * **C++/Arduino:** ``
