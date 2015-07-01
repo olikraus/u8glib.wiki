@@ -785,22 +785,18 @@ void u8g_SetDefaultMidColor(u8g_t *u8g)
   * **C++/Arduino:** `void U8GLIB::setFontLineSpacingFactor(uint8_t factor)`
   * **C:** `void u8g_SetFontLineSpacingFactor(u8g_t *u8g,uint8_t factor)`
   * **Description:** Assign the factor for the `LineSpacing` calclation.
+  
 | Line stretch | 0.5 | 0.8 | 1.0 | 1.2 | 1.5 | 2.0 |
-|:-------------|:----|:----|:----|:----|:----|:----|
+|-------------|----|----|----|----|----|----|
 | factor       | 32  | 51  | 64  | 77  | 96  | 128 |
 
   * **Arguments:**
     * `u8g` : Pointer to the `u8g` structure (C interface only).
     * `factor`: See above.
-
   * **Returns:**
-
   * **Use:** Inside and outside picture loop.
-
   * **Note:**
-
-  * **See also:** [getFontLineSpacing](userreference#getfontlinespacing)
-
+  * **See also:** [getFontLineSpacing](userreference#getfontlinespacing)S
 
 ## setFontPosBaseline
 ## setFontPosBottom
