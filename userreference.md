@@ -796,7 +796,7 @@ void u8g_SetDefaultMidColor(u8g_t *u8g)
   * **Returns:**
   * **Use:** Inside and outside picture loop.
   * **Note:**
-  * **See also:** [getFontLineSpacing](userreference#getfontlinespacing)S
+  * **See also:** [getFontLineSpacing](userreference#getfontlinespacing)
 
 ## setFontPosBaseline
 ## setFontPosBottom
@@ -823,16 +823,11 @@ void u8g_SetFontPosTop(u8g_t *u8g);
     * `setFontPosBottom`: Reference position is `getFontDescent()` below baseline.
     * `setFontPosTop`: Reference position is `getFontAscent()+1` above baseline (one pixel above the highest refrence character).
     * `setFontPosCenter`: Reference position centered with respect to `getFontAscent()` and `getFontDescent()`.
-
   * **Arguments:**
     * `u8g` : Pointer to the `u8g` structure (C interface only).
-
   * **Returns:**
-
   * **Use:** Inside and outside picture loop.
-
   * **Note:**
-
   * **Example:**`setFontPosTop` will move  the reference point (0,20) for the origin of the text string to the upper left corner of the string.
 ```
 U8GLIB u8g(...)
@@ -864,28 +859,22 @@ void u8g_SetFontRefHeightText(u8g_t *u8g)
     * `setFontRefHeightAll`: Ascent will be the highest ascent of all glyphs of the current font. Descent will be the highest descent of all glyphs of the current font.
     * `setFontRefHeightExtendedText`: Ascent will be the largest ascent of "A", "1" or "(" of the current font. Descent will be the descent of "g" or "(" of the current font (this is the default after startup).
     * `setFontRefHeightText`: Ascent will be the ascent of "A" or "1" of the current font. Descent will be the descent "g" of the current font.
-
   * **Arguments:**
     * `u8g` : Pointer to the `u8g` structure (C interface only).
-
   * **Returns:**
-
   * **Use:** Inside and outside picture loop.
-
   * **Note:**
-
   * **Example:**`setFontRefHeightText`: Ascent value of `u8g_font_gdr25` is 25.
 
+![descpic/height_text.png](descpic/height_text.png)
 
-> ![descpic/height_text.png](descpic/height_text.png)
+`setFontRefHeightExtendedText`: Ascent value of `u8g_font_gdr25` is 31.
 
-> `setFontRefHeightExtendedText`: Ascent value of `u8g_font_gdr25` is 31.
+![descpic/height_ex_text.png](descpic/height_ex_text.png)
 
-> ![descpic/height_ex_text.png](descpic/height_ex_text.png)
+`setFontRefHeightAll`: Ascent value of `u8g_font_gdr25` is 35.
 
-> `setFontRefHeightAll`: Ascent value of `u8g_font_gdr25` is 35.
-
-> ![descpic/height_all.png](descpic/height_all.png)
+![descpic/height_all.png](descpic/height_all.png)
 
 
   * **See also:** [setFontPosBaseline](userreference#setfontposbaseline) [getFontAscent](userreference#getfontascent)
