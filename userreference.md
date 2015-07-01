@@ -816,10 +816,8 @@ void u8g_SetFontPosBottom(u8g_t *u8g);
 void u8g_SetFontPosCenter(u8g_t *u8g);
 void u8g_SetFontPosTop(u8g_t *u8g);
 ```
-  * **Description:** Set the reference position for the character and string draw procedure. In the following command
-```
-  u8g_DrawStr(u8g, 5, 20, "ABCdefg");  
-```
+  * **Description:** Set the reference position for the character and string draw procedure. In the command
+  `u8g_DrawStr(u8g, 5, 20, "ABCdefg");`
   the string is placed at (5,20), where (5,20) defines the left start of the baseline if `setFontPosBaseline` has been called (which also is the default).
     * `setFontPosBottom`: Reference position is `getFontDescent()` below baseline.
     * `setFontPosTop`: Reference position is `getFontAscent()+1` above baseline (one pixel above the highest refrence character).
