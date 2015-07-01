@@ -716,58 +716,33 @@ u8g.drawPixel(28, 14);          // clear pixel at (28, 14)
   * **See also:** [setCursorStyle](userreference#setcursorstyle), [enableCursor](userreference#enablecursor)
 
 ## setCursorPos
-  * **C++/Arduino:** ``
-```
-void U8GLIB::setCursorPos(uint8_t x, uint8_t y)
-```
-  * **C:** ``
-```
-void u8g_SetCursorPos(u8g_t *u8g, uint8_t x, uint8_t y)
-```
+  * **C++/Arduino:** `void U8GLIB::setCursorPos(uint8_t x, uint8_t y)`
+  * **C:** `void u8g_SetCursorPos(u8g_t *u8g, uint8_t x, uint8_t y)`
   * **Description:** Draw the enabled cursor at the specified x/y position.
-
   * **Arguments:**
     * `u8g` : Pointer to the `u8g` structure (C interface only).
     * `x`:  X-position.
     * `y`:  Y-position.
-
   * **Returns:**
-
   * **Use:** Outside picture loop.
-
   * **Note:**
-
   * **Example:**
-
   * **See also:** [enableCursor](userreference#enablecursor)
 
-
 ## setCursorStyle
-  * **C++/Arduino:** ``
-```
-void U8GLIB::setCursorStyle(uint8_t encoding)
-```
-  * **C:** ``
-```
-void u8g_SetCursorStyle(u8g_t *u8g, uint8_t encoding)
-```
+  * **C++/Arduino:** `void U8GLIB::setCursorStyle(uint8_t encoding)`
+  * **C:** `void u8g_SetCursorStyle(u8g_t *u8g, uint8_t encoding)`
   * **Description:** Set the cursor shape. The cursor shape is defined by two bitmaps of a cursor font. The encoding 32 will select the bitmaps 32 and 33 of a cursor font.In the font `u8g_font_cursor`, this would select the x cursor in the upper left edge:
 
-
-> ![fontpic/u8g_font_cursor.png](fontpic/u8g_font_cursor.png)
+ ![fontpic/u8g_font_cursor.png](fontpic/u8g_font_cursor.png)
 
   * **Arguments:**
     * `u8g` : Pointer to the `u8g` structure (C interface only).
     * `encoding`:  A character position within the cursor font.
-
   * **Returns:**
-
   * **Use:** Outside picture loop.
-
   * **Note:**
-
   * **Example:**
-
   * **See also:** [setCursorFont](userreference#setcursorfont), [enableCursor](userreference#enablecursor)
 
 ## setDefaultBackgroundColor
@@ -786,43 +761,25 @@ void u8g_SetDefaultForegroundColor(u8g_t *u8g)
 void u8g_SetDefaultMidColor(u8g_t *u8g)
 ```
   * **Description:** Assign one of the default colors as current color index. On a monochrom display, `setDefaultBackgroundColor` will assign 0 to the current color indexand `setDefaultForegroundColor` will assign 1 to the current color index. For all display types, it is ensured, that `setDefaultBackgroundColor` and`setDefaultForegroundColor` will assign different values.
-
   * **Arguments:**
     * `u8g` : Pointer to the `u8g` structure (C interface only).
-
   * **Returns:**
-
   * **Use:** Inside and outside picture loop.
-
   * **Note:**
-
   * **Example:**
-
   * **See also:** [setColorIndex](userreference#setcolorindex)
-
+  
 ## setFont
-  * **C++/Arduino:** ``
-```
-void U8GLIB::setFont(const u8g_fntpgm_uint8_t *font)
-```
-  * **C:** ``
-```
-void u8g_SetFont(u8g_t *u8g, const u8g_pgm_uint8_t *font)
-```
+  * **C++/Arduino:** `void U8GLIB::setFont(const u8g_fntpgm_uint8_t *font)`
+  * **C:** `void u8g_SetFont(u8g_t *u8g, const u8g_pgm_uint8_t *font)`
   * **Description:** Set the current font and reset the font reference position to "Baseline" ([setFontPosBaseline](userreference#setfontposbaseline)). This font will be used for any further font and draw procedures. U8glib has a lot of built-in fonts which can be used as argument. See [here](fontgroup) for an overview.
-
   * **Arguments:**
     * `u8g` : Pointer to the `u8g` structure (C interface only).
     * `font`:  A pointer to the font data.
-
   * **Returns:**
-
   * **Use:** Inside and outside picture loop. It is a good practice to use this procedure at the beginning of the body of the picture loop.
-
   * **Note:**The fonts are loaded into memory as needed.  The more fonts you use, the larger your program will be.
-
   * **Example:**
-
   * **See also:** [drawStr](userreference#drawstr) [setFontPosBaseline](userreference#setfontposbaseline)
 
 ## setFontLineSpacingFactor
