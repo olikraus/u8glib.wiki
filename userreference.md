@@ -644,26 +644,15 @@ uint8_t u8g_InitComFn(u8g_t *u8g, u8g_dev_t *dev, u8g_com_fnptr com_fn);
   * **See also:** [setPrintPos](userreference#setprintpos) [drawStr](userreference#drawstr)
 
 ## setColorIndex
-  * **C++/Arduino:** ``
-```
-void U8GLIB::setColorIndex(uint8_t color_index)
-```
-  * **C:** ``
-```
-void u8g_SetColorIndex(u8g_t *u8g, uint8_t color_index)
-```
+  * **C++/Arduino:** `void U8GLIB::setColorIndex(uint8_t color_index)`
+  * **C:** `void u8g_SetColorIndex(u8g_t *u8g, uint8_t color_index)`
   * **Description:** The current "color index" is used by all "draw" procedures to set a pixel value on the display.For a monochrome display, the color index 0 will usually clear a pixel and the color index 1 will set a pixel.For a display which supports gray levels, this procedure sets the gray level for drawing.
-
   * **Arguments:**
     * `u8g` : Pointer to the `u8g` structure (C interface only).
     * `color_index`:  Value, which is used by the "draw" procedures as a pixel value.
-
   * **Returns:**
-
   * **Use:** Inside and outside picture loop. It is a good practice to use this procedure at the beginning of the body of the picture loop.
-
   * **Note:**
-
   * **Example:**
 ```
 U8GLIB u8g(...)
@@ -678,89 +667,52 @@ u8g.drawPixel(28, 14);          // clear pixel at (28, 14)
   * **See also:** [drawPixel](userreference#drawpixel) [getColorIndex](userreference#getcolorindex) [setDefaultBackgroundColor](userreference#setdefaultbackgroundcolor)
 
 ## setContrast
-  * **C++/Arduino:** ``
-```
-uint8_t U8GLIB::setContrast(uint8_t contast)
-```
-  * **C:** ``
-```
-uint8_t u8g_SetContrast(u8g_t *u8g, uint8_t contast)
-```
+  * **C++/Arduino:** `uint8_t U8GLIB::setContrast(uint8_t contast)`
+  * **C:** `uint8_t u8g_SetContrast(u8g_t *u8g, uint8_t contast)`
   * **Description:** Assigns a new contrast value (0..255) to the display. Not all displays or driver support the setting of the contrast value (see devices table).
-
   * **Arguments:**
     * `u8g` : Pointer to the `u8g` structure (C interface only).
     * `contrast`:  New contrast value (0..255).
-
   * **Returns:**The value 1, if the contrast value has been assigned.
-
   * **Use:** Inside and outside picture loop. It is a good practice to use this procedure not inside the picture loop.
-
   * **Note:** Available with v1.02
-
   * **Example:**
-
   * **See also:** [Device Table](device)
 
-
 ## setCursorColor
-  * **C++/Arduino:** ``
-```
-void U8GLIB::setCursorColor(uint8_t fg, uint8_t bg)
-```
-  * **C:** ``
-```
-void u8g_SetCursorColor(u8g_t *u8g, uint8_t fg, uint8_t bg)
-```
+  * **C++/Arduino:** `void U8GLIB::setCursorColor(uint8_t fg, uint8_t bg)`
+  * **C:** `void u8g_SetCursorColor(u8g_t *u8g, uint8_t fg, uint8_t bg)`
   * **Description:** Assign the foreground and background color index for the cursor.
-
   * **Arguments:**
     * `u8g` : Pointer to the `u8g` structure (C interface only).
     * `fg`:  Foreground color index.
     * `bg`:  Background color index.
-
   * **Returns:**
-
   * **Use:** Outside picture loop.
-
   * **Note:**
-
   * **Example:**
-
   * **See also:** [enableCursor](userreference#enablecursor)
 
 ## setCursorFont
-  * **C++/Arduino:** ``
-```
-void U8GLIB::setCursorFont(const u8g_pgm_uint8_t *font)
-```
-  * **C:** ``
-```
-void u8g_SetCursorFont(u8g_t *u8g, const u8g_pgm_uint8_t *font)
-```
+  * **C++/Arduino:** `void U8GLIB::setCursorFont(const u8g_pgm_uint8_t *font)`
+  * **C:** `void u8g_SetCursorFont(u8g_t *u8g, const u8g_pgm_uint8_t *font)`
   * **Description:** Set the cursor font (see note below). The cursor shape can be selected from this font.
-
   * **Arguments:**
     * `u8g` : Pointer to the `u8g` structure (C interface only).
     * `font`:  A pointer to the font data with cursor shapes.
-
   * **Returns:**
-
   * **Use:** Outside picture loop.
-
   * **Note:**The following cursor fonts are available:
 
+  `u8g_font_cursor`
 
-> `u8g_font_cursor`
+  ![fontpic/u8g_font_cursor.png](fontpic/u8g_font_cursor.png)
 
-> ![fontpic/u8g_font_cursor.png](fontpic/u8g_font_cursor.png)
+  `u8g_font_cursorr`, reduced number of cursor shapes, uses less memory.
 
-> `u8g_font_cursorr`, reduced number of cursor shapes, uses less memory.
-
-> ![fontpic/u8g_font_cursorr.png](fontpic/u8g_font_cursorr.png)
+  ![fontpic/u8g_font_cursorr.png](fontpic/u8g_font_cursorr.png)
 
   * **Example:**
-
   * **See also:** [setCursorStyle](userreference#setcursorstyle), [enableCursor](userreference#enablecursor)
 
 ## setCursorPos
