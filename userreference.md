@@ -712,7 +712,6 @@ u8g.drawPixel(28, 14);          // clear pixel at (28, 14)
 
   ![fontpic/u8g_font_cursorr.png](fontpic/u8g_font_cursorr.png)
 
-  * **Example:**
   * **See also:** [setCursorStyle](userreference#setcursorstyle), [enableCursor](userreference#enablecursor)
 
 ## setCursorPos
