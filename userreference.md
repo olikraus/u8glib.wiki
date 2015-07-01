@@ -404,12 +404,12 @@ u8g.drawTriangle(14,55, 45,33, 9,43);
 
 ## drawXBM
 ## drawXBMP
-  * **C++/Arduino:** ``
+  * **C++/Arduino:**
 ```
 void U8GLIB::drawXBM(u8g_uint_t x, u8g_uint_t y, u8g_uint_t w, u8g_uint_t h, const uint8_t *bitmap)
 void U8GLIB::drawXBMP(u8g_uint_t x, u8g_uint_t y, u8g_uint_t w, u8g_uint_t h, const u8g_pgm_uint8_t *bitmap)
 ```
-  * **C:** ``
+  * **C:**
 ```
 void u8g_DrawXBM(u8g_t *u8g, u8g_uint_t x, u8g_uint_t y, u8g_uint_t w, u8g_uint_t h, const uint8_t *bitmap)
 void u8g_DrawXBMP(u8g_t *u8g, u8g_uint_t x, u8g_uint_t y, u8g_uint_t w, u8g_uint_t h, const u8g_pgm_uint8_t *bitmap)
@@ -580,12 +580,12 @@ u8g.drawXBMP( 0, 0, u8g_logo_width, u8g_logo_height, u8g_logo_bits);
   * **See also:** [getHeight](userreference#getheight)
   
 ## getStrWidth
-  * **C++/Arduino:** ``
+  * **C++/Arduino:**
 ```
 u8g_uint_t U8GLIB::getStrWidth(const char *s)
 u8g_uint_t U8GLIB::getStrWidthP(const u8g_pgm_uint8_t *s)
 ```
-  * **C:** ``
+  * **C:**
 ```
 u8g_uint_t u8g_GetStrWidth(u8g_t *u8g, const char *s)
 u8g_uint_t u8g_GetStrWidthP(u8g_t *u8g, const u8g_pgm_uint8_t *s)
@@ -601,7 +601,7 @@ u8g_uint_t u8g_GetStrWidthP(u8g_t *u8g, const u8g_pgm_uint8_t *s)
   * **See also:** [setFont](userreference#setfont)
 
 ## `InitSPI`, `InitHWSPI`, `Init8Bit` `InitComFn`
-  * **C:** ``
+  * **C:**
 ```
 uint8_t u8g_InitSPI(u8g_t *u8g, u8g_dev_t *dev, uint8_t sck, uint8_t mosi, uint8_t cs, uint8_t a0, uint8_t reset);
 uint8_t u8g_InitHWSPI(u8g_t *u8g, u8g_dev_t *dev, uint8_t cs, uint8_t a0, uint8_t reset);
@@ -747,13 +747,13 @@ u8g.drawPixel(28, 14);          // clear pixel at (28, 14)
 ## setDefaultBackgroundColor
 ## setDefaultForegroundColor
 ## setDefaultMidColor
-  * **C++/Arduino:** ``
+  * **C++/Arduino:**
 ```
 void U8GLIB::setDefaultBackgroundColor(void)
 void U8GLIB::setDefaultForegroundColor(void)
 void U8GLIB::setDefaultMidColor(void)
 ```
-  * **C:** ``
+  * **C:**
 ```
 void u8g_SetDefaultBackgroundColor(u8g_t *u8g)
 void u8g_SetDefaultForegroundColor(u8g_t *u8g)
@@ -802,14 +802,14 @@ void u8g_SetDefaultMidColor(u8g_t *u8g)
 ## setFontPosBottom
 ## setFontPosCenter
 ## setFontPosTop
-  * **C++/Arduino:** ``
+  * **C++/Arduino:**
 ```
 void U8GLIB::setFontPosBaseline(void)
 void U8GLIB::setFontPosBottom(void)
 void U8GLIB::setFontPosCenter(void)
 void U8GLIB::setFontPosTop(void)
 ```
-  * **C:** ``
+  * **C:** 
 ```
 void u8g_SetFontPosBaseline(u8g_t *u8g);
 void u8g_SetFontPosBottom(u8g_t *u8g);
@@ -873,31 +873,19 @@ void u8g_SetFontRefHeightText(u8g_t *u8g)
 
 ![descpic/height_all.png](descpic/height_all.png)
 
-
   * **See also:** [setFontPosBaseline](userreference#setfontposbaseline) [getFontAscent](userreference#getfontascent)
 
 ## setHardwareBackup
-  * **C++/Arduino:** ``
-```
-void U8GLIB::setHardwareBackup(u8g_state_cb backup_cb)
-```
-  * **C:** ``
-```
-void u8g_SetHardwareBackup(u8g_t *u8g, u8g_state_cb backup_cb);
-```
+  * **C++/Arduino:** `void U8GLIB::setHardwareBackup(u8g_state_cb backup_cb)`
+  * **C:** `void u8g_SetHardwareBackup(u8g_t *u8g, u8g_state_cb backup_cb)`
   * **Description:** The display can be connected to I/O pins which are also shared with other external devices. Examples are SPI, TWI or UART interfaces. **Example:** SD card and SPI displayshare Clock and Data pins (but have different chip select lines). The SD Card software uses the SPI hardware of the microcontroller to access the SD card, but U8glibshould use a software SPI mode. In such a case, the hardware state of the microcontroller SPI subsystem must be modified before access to SD card and display.This modification is activated by this procedure. Usage is: (1) Init u8glib, (2) call this procedure and (3) init other libraries.Available backup procedures:
     * `u8g_backup_avr_spi`: Backup SPI hardware state of an AVR microcontroller.
-
   * **Arguments:**
     * `u8g` : Pointer to the `u8g` structure (C interface only).
     * `backup_cb`: Hardware state backup procedure (specific to controller and hardware subsystem).
-
   * **Returns:**
-
   * **Use:** Outside picture loop.
-
   * **Note:** Available in v1.05.
-
   * **Example:**U8glib uses software SPI and SD library hardware SPI:
 ```
 U8GLIB_DOGM128 u8g(7, 5, 1, 2);                    // SPI Com: SCK = 7, MOSI = 5, CS = 1, A0 = 2
@@ -916,8 +904,6 @@ void setup()  {
 }
 
 ```
-
-
   * **See also:**
 
 ## setPrintPos
