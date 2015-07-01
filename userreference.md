@@ -820,7 +820,7 @@ void u8g_SetFontPosTop(u8g_t *u8g);
 ```
   u8g_DrawStr(u8g, 5, 20, "ABCdefg");  
 ```
-the string is placed at (5,20), where (5,20) defines the left start of the baseline if `setFontPosBaseline` has been called (which also is the default).
+  the string is placed at (5,20), where (5,20) defines the left start of the baseline if `setFontPosBaseline` has been called (which also is the default).
     * `setFontPosBottom`: Reference position is `getFontDescent()` below baseline.
     * `setFontPosTop`: Reference position is `getFontAscent()+1` above baseline (one pixel above the highest refrence character).
     * `setFontPosCenter`: Reference position centered with respect to `getFontAscent()` and `getFontDescent()`.
