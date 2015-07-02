@@ -907,106 +907,67 @@ void setup()  {
   * **See also:**
 
 ## setPrintPos
-  * **C++/Arduino:** ``
-```
-void U8GLIB::setPrintPos(u8g_uint_t x, u8g_uint_t y) 
-```
-  * **C:** ``
-
+  * **C++/Arduino:** `void U8GLIB::setPrintPos(u8g_uint_t x, u8g_uint_t y)`
+  * **C:** 
   * **Description:** Assignes the (x,y) position for the next call of the [print](userreference#print) procedure.
-
   * **Arguments:**
     * `x`:  X-position.
     * `y`:  Y-position.
-
   * **Returns:**
-
   * **Use:** Inside picture loop.
-
   * **Example:**
-
   * **See also:** [print](userreference#print)
 
 ## setRGB
-  * **C++/Arduino:** ``
-```
-void U8GLIB::setRGB(uint8_t r, uint8_t g, uint8_t b)
-```
-  * **C:** ``
-```
- void u8g_SetRGB(u8g_t *u8g, uint8_t r, uint8_t g, uint8_t b)
-```
-
+  * **C++/Arduino:** `void U8GLIB::setRGB(uint8_t r, uint8_t g, uint8_t b)`
+  * **C:** `void u8g_SetRGB(u8g_t *u8g, uint8_t r, uint8_t g, uint8_t b)`
   * **Description:** Assignes RGB color for one of the color devices.
-
   * **Arguments:**
     * `u8g` : Pointer to the `u8g` structure (C interface only).
     * `r`:  Red part of the color, range: 0..255.
     * `g`:  Green part of the color, range: 0..255.
     * `b`:  Blue part of the color, range: 0..255.
-
   * **Returns:**
-
   * **Note:** Available with v1.13
-
   * **Use:** Inside picture loop.
-
   * **Example:**
-
   * **See also:** [setColorIndex](userreference#setcolorindex)
-
 
 ## `setRot90`
 ## `setRot180`
 ## `setRot270`
-  * **C++/Arduino:** ``
+  * **C++/Arduino:**
 ```
 void U8GLIB::setRot90()
 void U8GLIB::setRot180()
 void U8GLIB::setRot270()
 ```
-  * **C:** ``
+  * **C:**
 ```
 void u8g_SetRot90(u8g_t *u8g)
 void u8g_SetRot180(u8g_t *u8g)
 void u8g_SetRot270(u8g_t *u8g)
 ```
   * **Description:** Clockwise rotates the display screen by 90, 180 or 270 degree. For most display devices, landscape view is the default mode.Rotation by 90 or 270 degree will put the display into portrait mode.
-
   * **Arguments:**
     * `u8g` : Pointer to the `u8g` structure (C interface only).
-
   * **Returns:**
-
   * **Use:** Outside picture loop. Arduino environment: It is a good practice to use this procedure in the `setup()` procedure.
-
   * **Example:**Left: Default landscape mode. Right: Portrait mode with `setRot90`.
 
-
-> ![descpic/rot0.png](descpic/rot0.png)    ![descpic/rot90.png](descpic/rot90.png)
+  ![descpic/rot0.png](descpic/rot0.png)    ![descpic/rot90.png](descpic/rot90.png)
 
   * **See also:** [undoRotation](userreference#undorotation)
 
 ## `setScale2x2`
-  * **C++/Arduino:** ``
-```
-void U8GLIB::setScale2x2()
-```
-  * **C:** ``
-```
-void u8g_SetScale2x2(u8g_t *u8g)
-```
+  * **C++/Arduino:** `void U8GLIB::setScale2x2()`
+  * **C:** `void u8g_SetScale2x2(u8g_t *u8g)`
   * **Description:** This command halfs x and y dimension of the display. After calling this command, graphics commands outputblocks of size 2x2 pixel until a call to `u8g:undoScale()`.`getHeight()` and `getWidth()` only return half of the original display values.All graphic commands between "u8g::setScale2x2()" and "u8g:undoScale()" are scaled up (line draw, pixel set, font, bitmaps, ...).
-
   * **Arguments:**
     * `u8g` : Pointer to the `u8g` structure (C interface only).
-
   * **Returns:**
-
   * **Note:** Available with v1.09
-
   * **Use:** Outside or inside picture loop. If used inside the picture loop, also call `u8g:undoScale()` inside the picture loop.
-
   * **Example:**
 ```
 void draw(void) {
@@ -1038,63 +999,34 @@ void u8g_SleepOn(u8g_t *u8g)
 void u8g_SleepOff(u8g_t *u8g)
 ```
   * **Description:** Enable/disable sleep mode for the display (if possible).
-
   * **Arguments:**
     * `u8g` : Pointer to the `u8g` structure (C interface only).
-
-  * **Returns:** -
-
+  * **Returns:** 
   * **Use:** Outside picture loop.
-
   * **Note:**Available with v1.11.Supported for ST7565 and SSD13xx controller.
-
   * **Example:**
-
 
 ## `undoRotation`
-  * **C++/Arduino:** ``
-```
-void U8GLIB::undoRotation()
-```
-  * **C:** ``
-```
-void u8g_UndoRotation(u8g_t *u8g)
-```
+  * **C++/Arduino:** `void U8GLIB::undoRotation()`
+  * **C:** `void u8g_UndoRotation(u8g_t *u8g)`
   * **Description:** Remove an applied rotation done by the "setRotXY" commands. After calling this command, the display will have its default orientation. Nothing happens if the display has default orientation.
-
   * **Arguments:**
     * `u8g` : Pointer to the `u8g` structure (C interface only).
-
   * **Returns:**
-
   * **Use:** Outside picture loop.
-
   * **Example:**
-
   * **See also:** [setRot90](userreference#setrot90)
 
 ## `undoScale`
-  * **C++/Arduino:** ``
-```
-void U8GLIB::undoScale()
-```
-  * **C:** ``
-```
-void u8g_UndoScale(u8g_t *u8g)
-```
+  * **C++/Arduino:** `void U8GLIB::undoScale()`
+  * **C:** `void u8g_UndoScale(u8g_t *u8g)`
   * **Description:** Remove an applied scaling. If the scaling has been applied within the body of the picture loop, then this command should be called within the body of the picture loop.
-
   * **Arguments:**
     * `u8g` : Pointer to the `u8g` structure (C interface only).
-
   * **Returns:**
-
   * **Note:** Available with v1.09
-
   * **Example:**
-
   * **See also:** [setScale2x2](userreference#setscale2x2)
-
 
 ## U8GLIB
   * **C++/Arduino:** ``
@@ -1105,18 +1037,12 @@ void U8GLIB::U8GLIB(u8g_dev_t *dev, uint8_t d0, uint8_t d1, uint8_t d2, uint8_t 
         uint8_t en, uint8_t cs1, uint8_t cs2, uint8_t di, uint8_t rw, uint8_t reset) 
 ```
   * **Description:** Create a new interface to a graphics display. The `dev` argument describes the type of the display. See [here](device) for a complete list of available devices.Usually this constructor is not called directly. Instead there are drived classes for each available device. See also the last column of the [device list](device)for a complete list of available constructor calls.
-
   * **Arguments:**
     * `dev`:  A pointer to a device structure.
     * Arduino pins: Required pins to connect the display depending on the communication interface.
     * `reset`: The reset pin is optional and can be `U8G_PIN_NONE`
-
   * **Returns:**
-
   * **Use:** Outside picture loop.
-
   * **Note:**
-
   * **Example:**
-
   * **See also:** [List of supported devices](device)
