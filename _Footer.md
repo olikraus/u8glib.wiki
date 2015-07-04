@@ -1,3 +1,3 @@
-(Wiki Home)[Home]
-(Reference Manual)[userreference]
-(Fonts)[fontsize]
+  * [Wiki Home](Home)
+  * [Reference Manual](userreference)
+  * [Fonts](fontsize)
