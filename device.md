@@ -68,6 +68,37 @@
   | SW SPI, gray | u8g_dev_ssd1322_nhd31oled_gr_sw_spi |
   | HW SPI, gray | u8g_dev_ssd1322_nhd31oled_gr_hw_spi |
   
+## SSD1306, 128x64
+  * Tested displays: Various OLEDs from trading platforms, Adafruit OLED (user reports)
+  * Arduino C++ Interface
+  
+  | Description | U8glib Constructor |
+  |---|---|
+  | SW SPI | U8GLIB_SSD1306_128X64(sck, mosi, cs, a0 [, reset]) |
+  | SW SPI |  U8GLIB_SSD1306_ADAFRUIT_128X64(sck, mosi, cs, a0 [, reset]) |
+  | HW SPI | U8GLIB_SSD1306_128X64(cs, a0 [, reset]) |
+  | HW SPI | U8GLIB_SSD1306_ADAFRUIT_128X64(cs, a0 [, reset]) |
+  | I2C | U8GLIB_SSD1306_128X64(options) |
+  | SW SPI, double RAM | U8GLIB_SSD1306_128X64_2X(sck, mosi, cs, a0 [, reset]) |
+  | HW SPI, double RAM | U8GLIB_SSD1306_128X64_2X(cs, a0 [, reset]) |
+  | I2C, double RAM | U8GLIB_SSD1306_128X64_2X(options) |
+  
+  * C-Interface
+  
+  | Description | U8glib Device Name |
+  |---|---|
+  | SW SPI | u8g_dev_ssd1306_128x64_sw_spi |
+  | SW SPI | u8g_dev_ssd1306_adafruit_128x64_sw_spi |
+  | HW SPI | u8g_dev_ssd1306_128x64_hw_spi |
+  | HW SPI | u8g_dev_ssd1306_adafruit_128x64_hw_spi |
+  | I2C | u8g_dev_ssd1306_128x64_i2c |
+  | SW SPI, double RAM | u8g_dev_ssd1306_128x64_2x_sw_spi |
+  | HW SPI, double RAM | u8g_dev_ssd1306_128x64_2x_hw_spi |
+  | I2C, double RAM | u8g_dev_ssd1306_128x64_2x_i2c |
+  
+
+  * Tested displays: Adafruit 128x64 OLED (user reports)
+
 
 <table border='1' cellspacing='0'>
 <tr>
