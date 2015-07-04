@@ -10,10 +10,10 @@
   | HW SPI, b&w | U8GLIB_NHD27OLED_BW(cs, a0 [, reset]) |
   | SW SPI, b&w, double RAM | U8GLIB_NHD27OLED_2X_BW(sck, mosi, cs, a0 [, reset]) |
   | HW SPI, b&w, double RAM |  	U8GLIB_NHD27OLED_2X_BW(cs, a0 [, reset])  |
-  | SW SPI, grey | U8GLIB_NHD27OLED_GR(sck, mosi, cs, a0 [, reset]) |
-  | HW SPI, grey | U8GLIB_NHD27OLED_GR(cs, a0 [, reset]) |
-  | SW SPI, grey, double RAM | U8GLIB_NHD27OLED_2X_GR(sck, mosi, cs, a0 [, reset]) |
-  | HW SPI, grey, double RAM | U8GLIB_NHD27OLED_2X_GR(cs, a0 [, reset]) |
+  | SW SPI, gray | U8GLIB_NHD27OLED_GR(sck, mosi, cs, a0 [, reset]) |
+  | HW SPI, gray | U8GLIB_NHD27OLED_GR(cs, a0 [, reset]) |
+  | SW SPI, gray, double RAM | U8GLIB_NHD27OLED_2X_GR(sck, mosi, cs, a0 [, reset]) |
+  | HW SPI, gray, double RAM | U8GLIB_NHD27OLED_2X_GR(cs, a0 [, reset]) |
   
   * C-Interface
   
@@ -23,10 +23,10 @@
   | HW SPI, b&w | u8g_dev_ssd1325_nhd27oled_bw_hw_spi |
   | SW SPI, b&w, double RAM | u8g_dev_ssd1325_nhd27oled_2x_bw_sw_spi |
   | HW SPI, b&w, double RAM | u8g_dev_ssd1325_nhd27oled_2x_bw_hw_spi |
-  | SW SPI, grey | u8g_dev_ssd1325_nhd27oled_gr_sw_spi |
-  | HW SPI, grey | u8g_dev_ssd1325_nhd27oled_gr_hw_spi |
-  | SW SPI, grey, double RAM | u8g_dev_ssd1325_nhd27oled_2x_gr_sw_spi |
-  | HW SPI, grey, double RAM | u8g_dev_ssd1325_nhd27oled_2x_gr_hw_spi |
+  | SW SPI, gray | u8g_dev_ssd1325_nhd27oled_gr_sw_spi |
+  | HW SPI, gray | u8g_dev_ssd1325_nhd27oled_gr_hw_spi |
+  | SW SPI, gray, double RAM | u8g_dev_ssd1325_nhd27oled_2x_gr_sw_spi |
+  | HW SPI, gray, double RAM | u8g_dev_ssd1325_nhd27oled_2x_gr_hw_spi |
 
 ## SSD1327, 96x96
   * Tested displays: Seeedstudio 96x96 OLED
@@ -34,24 +34,39 @@
   
   | Description | U8glib Constructor |
   |---|---|
-  | SW SPI, grey | U8GLIB_SSD1327_96X96_GR(sck, mosi, cs, a0 [, reset]) |
-  | HW SPI, grey | U8GLIB_SSD1327_96X96_GR(cs, a0 [, reset]) |
-  | I2C, grey | U8GLIB_SSD1327_96X96_GR(options) |
-  | SW SPI, grey, double RAM | U8GLIB_SSD1327_96X96_2X_GR(sck, mosi, cs, a0 [, reset])|
-  | HW SPI, grey, double RAM | U8GLIB_SSD1327_96X96_2X_GR(cs, a0 [, reset]) |
-  | I2C, grey, double RAM | U8GLIB_SSD1327_96X96_2X_GR(options) |
+  | SW SPI, gray | U8GLIB_SSD1327_96X96_GR(sck, mosi, cs, a0 [, reset]) |
+  | HW SPI, gray | U8GLIB_SSD1327_96X96_GR(cs, a0 [, reset]) |
+  | I2C, gray | U8GLIB_SSD1327_96X96_GR(options) |
+  | SW SPI, gray, double RAM | U8GLIB_SSD1327_96X96_2X_GR(sck, mosi, cs, a0 [, reset])|
+  | HW SPI, gray, double RAM | U8GLIB_SSD1327_96X96_2X_GR(cs, a0 [, reset]) |
+  | I2C, gray, double RAM | U8GLIB_SSD1327_96X96_2X_GR(options) |
 
   * C-Interface
   
   | Description | U8glib Device Name |
   |---|---|
-  | SW SPI, grey | u8g_dev_ssd1327_96x96_gr_sw_spi|
-  | HW SPI, grey | u8g_dev_ssd1327_96x96_gr_hw_spi |
-  | I2C, grey | u8g_dev_ssd1327_96x96_gr_i2c |
-  | SW SPI, grey, double RAM | u8g_dev_ssd1327_96x96_2x_gr_sw_spi|
-  | HW SPI, grey, double RAM | u8g_dev_ssd1327_96x96_2x_gr_hw_spi |
-  | I2C, grey, double RAM | u8g_dev_ssd1327_96x96_2x_gr_i2c |
+  | SW SPI, gray | u8g_dev_ssd1327_96x96_gr_sw_spi|
+  | HW SPI, gray | u8g_dev_ssd1327_96x96_gr_hw_spi |
+  | I2C, gray | u8g_dev_ssd1327_96x96_gr_i2c |
+  | SW SPI, gray, double RAM | u8g_dev_ssd1327_96x96_2x_gr_sw_spi|
+  | HW SPI, gray, double RAM | u8g_dev_ssd1327_96x96_2x_gr_hw_spi |
+  | I2C, gray, double RAM | u8g_dev_ssd1327_96x96_2x_gr_i2c |
   
+## SSD1322, 256x64
+  * Tested displays: NHD-3.12-25664 (user reports)
+  * Arduino C++ Interface
+  
+  | Description | U8glib Constructor |
+  |---|---|
+  | SW SPI, gray | U8GLIB_NHD31OLED_GR(sck, mosi, cs, a0 [, reset]) |
+  | HW SPI, gray | U8GLIB_NHD31OLED_GR(cs, a0 [, reset]) |
+
+  * C-Interface
+  
+  | Description | U8glib Device Name |
+  |---|---|
+  | SW SPI, gray | u8g_dev_ssd1322_nhd31oled_gr_sw_spi |
+  | HW SPI, gray | u8g_dev_ssd1322_nhd31oled_gr_hw_spi |
   
 
 <table border='1' cellspacing='0'>
