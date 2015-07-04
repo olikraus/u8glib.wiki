@@ -2,11 +2,9 @@
 
 ## SSD1325, 128x64
   * U8glib devices (C-Interface)
-  
 | SW SPI | u8g_dev_ssd1325_nhd27oled_bw_sw_spi |
 |---|---|
 | HW SPI | u8g_dev_ssd1325_nhd27oled_bw_hw_spi |
-
  * Tested displays: NHD-27-12864
 
 
