@@ -33,6 +33,7 @@
   * Arduino C++ Interface
   
   | Description | U8glib Constructor |
+  |---|---|
   | SW SPI, grey | U8GLIB_SSD1327_96X96_GR(sck, mosi, cs, a0 [, reset]) |
   | HW SPI, grey | U8GLIB_SSD1327_96X96_GR(cs, a0 [, reset]) |
   | I2C, grey | U8GLIB_SSD1327_96X96_GR(options) |
