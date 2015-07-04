@@ -1,6 +1,20 @@
 # Supported Devices
 
 ## SSD1325, 128x64
+  * Tested displays: NHD-27-12864
+  * Arduino C++ Interface
+  
+  | Description | U8glib Device Name |
+  |---|---|
+  | SW SPI, b&w | U8GLIB_NHD27OLED_BW(sck, mosi, cs, a0 [, reset]) |
+  | HW SPI, b&w | U8GLIB_NHD27OLED_BW(cs, a0 [, reset]) |
+  | SW SPI, b&w, double RAM | U8GLIB_NHD27OLED_2X_BW(sck, mosi, cs, a0 [, reset]) |
+  | HW SPI, b&w, double RAM |  	U8GLIB_NHD27OLED_2X_BW(cs, a0 [, reset])  |
+  | SW SPI, grey | U8GLIB_NHD27OLED_GR(sck, mosi, cs, a0 [, reset]) |
+  | HW SPI, grey | U8GLIB_NHD27OLED_GR(cs, a0 [, reset]) |
+  | SW SPI, grey, double RAM | U8GLIB_NHD27OLED_2X_GR(sck, mosi, cs, a0 [, reset]) |
+  | HW SPI, grey, double RAM | U8GLIB_NHD27OLED_2X_GR(cs, a0 [, reset]) |
+  
   * C-Interface
   
   | Description | U8glib Device Name |
@@ -14,7 +28,6 @@
   | SW SPI, grey, double RAM | u8g_dev_ssd1325_nhd27oled_2x_gr_sw_spi |
   | HW SPI, grey, double RAM | u8g_dev_ssd1325_nhd27oled_2x_gr_hw_spi |
 
-* Tested displays: NHD-27-12864
 
 
 
