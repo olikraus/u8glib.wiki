@@ -1,12 +1,18 @@
 # Supported Devices
 
 ## SSD1325, 128x64
-  * U8glib devices (C-Interface)
+  * C-Interface
   
   | Description | U8glib Device Name |
   |---|---|
-  | SW SPI | u8g_dev_ssd1325_nhd27oled_bw_sw_spi |
-  | HW SPI | u8g_dev_ssd1325_nhd27oled_bw_hw_spi |
+  | SW SPI, b&w | u8g_dev_ssd1325_nhd27oled_bw_sw_spi |
+  | HW SPI, b&w | u8g_dev_ssd1325_nhd27oled_bw_hw_spi |
+  | SW SPI, b&w, double RAM | u8g_dev_ssd1325_nhd27oled_2x_bw_sw_spi |
+  | HW SPI, b&w, double RAM | u8g_dev_ssd1325_nhd27oled_2x_bw_hw_spi |
+  | SW SPI, grey | u8g_dev_ssd1325_nhd27oled_gr_sw_spi |
+  | HW SPI, grey | u8g_dev_ssd1325_nhd27oled_gr_hw_spi |
+  | SW SPI, grey, double RAM | u8g_dev_ssd1325_nhd27oled_2x_gr_sw_spi |
+  | HW SPI, grey, double RAM | u8g_dev_ssd1325_nhd27oled_2x_gr_hw_spi |
 
 * Tested displays: NHD-27-12864
 
