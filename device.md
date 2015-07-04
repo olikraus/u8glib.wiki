@@ -4,7 +4,7 @@
   * Tested displays: NHD-27-12864
   * Arduino C++ Interface
   
-  | Description | U8glib Device Name |
+  | Description | U8glib Constructor |
   |---|---|
   | SW SPI, b&w | U8GLIB_NHD27OLED_BW(sck, mosi, cs, a0 [, reset]) |
   | HW SPI, b&w | U8GLIB_NHD27OLED_BW(cs, a0 [, reset]) |
@@ -28,8 +28,30 @@
   | SW SPI, grey, double RAM | u8g_dev_ssd1325_nhd27oled_2x_gr_sw_spi |
   | HW SPI, grey, double RAM | u8g_dev_ssd1325_nhd27oled_2x_gr_hw_spi |
 
+## SSD1327, 96x96
+  * Tested displays: Seeedstudio 96x96 OLED
+  * Arduino C++ Interface
+  
+  | Description | U8glib Constructor |
+  | SW SPI, grey | U8GLIB_SSD1327_96X96_GR(sck, mosi, cs, a0 [, reset]) |
+  | HW SPI, grey | U8GLIB_SSD1327_96X96_GR(cs, a0 [, reset]) |
+  | I2C, grey | U8GLIB_SSD1327_96X96_GR(options) |
+  | SW SPI, grey, double RAM | U8GLIB_SSD1327_96X96_2X_GR(sck, mosi, cs, a0 [, reset])|
+  | HW SPI, grey, double RAM | U8GLIB_SSD1327_96X96_2X_GR(cs, a0 [, reset]) |
+  | I2C, grey, double RAM | U8GLIB_SSD1327_96X96_2X_GR(options) |
 
-
+  * C-Interface
+  
+  | Description | U8glib Device Name |
+  |---|---|
+  | SW SPI, grey | u8g_dev_ssd1327_96x96_gr_sw_spi|
+  | HW SPI, grey | u8g_dev_ssd1327_96x96_gr_hw_spi |
+  | I2C, grey | u8g_dev_ssd1327_96x96_gr_i2c |
+  | SW SPI, grey, double RAM | u8g_dev_ssd1327_96x96_2x_gr_sw_spi|
+  | HW SPI, grey, double RAM | u8g_dev_ssd1327_96x96_2x_gr_hw_spi |
+  | I2C, grey, double RAM | u8g_dev_ssd1327_96x96_2x_gr_i2c |
+  
+  
 
 <table border='1' cellspacing='0'>
 <tr>
