@@ -70,6 +70,7 @@
   
 ## SSD1306, 128x64
   * Tested displays: Various OLEDs from trading platforms, Adafruit OLED (user reports)
+  * Note: In the description for some 128x64 OLEDs, the SSD1306 is mentioned as controller. However there had been cases where actially the SH1106 is build into to OLED.
   * Arduino C++ Interface
   
   | Description | U8glib Constructor |
