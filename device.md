@@ -220,6 +220,26 @@
   | SW SPI, double RAM | u8g_dev_uc1701_dogs102_2x_bw_sw_spi |
   | HW SPI, double RAM | u8g_dev_uc1701_dogs102_2x_bw_hw_spi |
 
+## UC1701, 128x64
+  * Tested displays: MINI12864 (user reports)
+  * Arduino C++ Interface
+  
+  | Description | U8glib Constructor |
+  |---|---|
+  | SW SPI |  U8GLIB_MINI12864(sck, mosi, cs, a0 [, reset]) |
+  | HW SPI |  U8GLIB_MINI12864(cs, a0 [, reset]) |
+  | SW SPI, double RAM |  U8GLIB_MINI12864_2X_BW(sck, mosi, cs, a0 [, reset]) |
+  | HW SPI, double RAM |  U8GLIB_MINI12864_2X_BW(cs, a0 [, reset])  |
+  
+  * C-Interface
+  
+  | Description | U8glib Device Name |
+  |---|---|
+  | SW SPI | u8g_dev_uc1701_mini12864_sw_spi |
+  | HW SPI | u8g_dev_uc1701_mini12864_hw_spi |
+  | SW SPI, double RAM | u8g_dev_uc1701_mini12864_2x_bw_sw_spi |
+  | HW SPI, double RAM | u8g_dev_uc1701_mini12864_2x_bw_hw_spi |
+
 <table border='1' cellspacing='0'>
 <tr>
 <td>
