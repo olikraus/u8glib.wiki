@@ -200,6 +200,26 @@
   | HW SPI | u8g_dev_uc1611_dogxl240_hw_spi |
   | I2C | u8g_dev_uc1611_dogxl240_i2c |
 
+## UC1701, 102x64
+  * Tested displays: DOGS102
+  * Arduino C++ Interface
+  
+  | Description | U8glib Constructor |
+  |---|---|
+  | SW SPI |  U8GLIB_DOGS102(sck, mosi, cs, a0 [, reset]) |
+  | HW SPI |  U8GLIB_DOGS102(cs, a0 [, reset]) |
+  | SW SPI, double RAM |  U8GLIB_DOGS102_2X_BW(sck, mosi, cs, a0 [, reset]) |
+  | HW SPI, double RAM |  U8GLIB_DOGS102_2X_BW(cs, a0 [, reset])  |
+  
+  * C-Interface
+  
+  | Description | U8glib Device Name |
+  |---|---|
+  | SW SPI | u8g_dev_uc1701_dogs102_sw_spi |
+  | HW SPI | u8g_dev_uc1701_dogs102_hw_spi |
+  | SW SPI, double RAM | u8g_dev_uc1701_dogs102_2x_bw_sw_spi |
+  | HW SPI, double RAM | u8g_dev_uc1701_dogs102_2x_bw_hw_spi |
+
 <table border='1' cellspacing='0'>
 <tr>
 <td>
