@@ -280,6 +280,36 @@
   | SW SPI, double RAM | u8g_dev_uc1608_240x64_sw_spi |
   | HW SPI, double RAM | u8g_dev_uc1608_240x64_hw_spi |
 
+## ST7565, 128x64
+  * Tested displays: DOGM128, LM6059
+  * Arduino C++ Interface
+  
+  | Description | U8glib Constructor |
+  |---|---|
+  | SW SPI |  U8GLIB_DOGM128(sck, mosi, cs, a0 [, reset]) |
+  | HW SPI |  U8GLIB_DOGM128(cs, a0 [, reset]) |
+  | SW SPI, double RAM |  U8GLIB_DOGM128_2X(sck, mosi, cs, a0 [, reset]) |
+  | HW SPI, double RAM |  U8GLIB_DOGM128_2X(cs, a0 [, reset])  |
+  | SW SPI |  U8GLIB_LM6059(sck, mosi, cs, a0 [, reset]) |
+  | HW SPI |  U8GLIB_LM6059(cs, a0 [, reset]) |
+  | SW SPI, double RAM |  U8GLIB_LM6059_2X(sck, mosi, cs, a0 [, reset]) |
+  | HW SPI, double RAM |  U8GLIB_LM6059_2X(cs, a0 [, reset])  |
+
+  
+  
+  * C-Interface
+  
+  | Description | U8glib Device Name |
+  |---|---|
+  | SW SPI | u8g_dev_st7565_dogm128_sw_spi |
+  | HW SPI | u8g_dev_st7565_dogm128_hw_spi |
+  | SW SPI, double RAM | u8g_dev_st7565_dogm128_sw_spi |
+  | HW SPI, double RAM | u8g_dev_st7565_dogm128_hw_spi |
+  | SW SPI | u8g_dev_st7565_lm6059_sw_spi |
+  | HW SPI | u8g_dev_st7565_lm6059_hw_spi |
+  | SW SPI, double RAM | u8g_dev_st7565_lm6059_sw_spi |
+  | HW SPI, double RAM | u8g_dev_st7565_lm6059_hw_spi |
+
 
 <table border='1' cellspacing='0'>
 <tr>
