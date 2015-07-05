@@ -122,6 +122,23 @@
   | HW SPI, double RAM | u8g_dev_ssd1306_128x32_2x_hw_spi |
   | I2C, double RAM | u8g_dev_ssd1306_128x32_2x_i2c |
 
+## SSD1309, 128x64
+  * Tested displays: Unknown
+  * Arduino C++ Interface
+  
+  | Description | U8glib Constructor |
+  |---|---|
+  | SW SPI | U8GLIB_SSD1309_128X64(sck, mosi, cs, a0 [, reset]) |
+  | HW SPI | U8GLIB_SSD1309_128X64(cs, a0 [, reset]) |
+  | I2C | U8GLIB_SSD1309_128X64(options) |
+
+  * C-Interface
+  
+  | Description | U8glib Device Name |
+  |---|---|
+  | SW SPI | u8g_dev_ssd1309_128x64_sw_spi |
+  | HW SPI | u8g_dev_ssd1309_128x64_hw_spi |
+  | I2C | u8g_dev_ssd1309_128x64_i2c |
 
 <table border='1' cellspacing='0'>
 <tr>
