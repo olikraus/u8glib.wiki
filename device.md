@@ -122,6 +122,30 @@
   | HW SPI, double RAM | u8g_dev_ssd1306_128x32_2x_hw_spi |
   | I2C, double RAM | u8g_dev_ssd1306_128x32_2x_i2c |
 
+## SH1106, 128x64
+  * Tested displays: Noname
+  * Arduino C++ Interface
+  
+  | Description | U8glib Constructor |
+  |---|---|
+  | SW SPI | U8GLIB_SH1106_128x64(sck, mosi, cs, a0 [, reset]) |
+  | HW SPI | U8GLIB_SH1106_128x64(cs, a0 [, reset]) |
+  | I2C | U8GLIB_SH1106_128x64(options) |
+  | SW SPI, double RAM | U8GLIB_SH1106_128x64_2X(sck, mosi, cs, a0 [, reset]) |
+  | HW SPI, double RAM | U8GLIB_SH1106_128x64_2X(cs, a0 [, reset]) |
+  | I2C, double RAM | U8GLIB_SH1106_128x64_2X(options) |
+  
+  * C-Interface
+  
+  | Description | U8glib Device Name |
+  |---|---|
+  | SW SPI | u8g_dev_sh1106_128x64_sw_spi |
+  | HW SPI | u8g_dev_sh1106_128x64_hw_spi |
+  | I2C | u8g_dev_sh1106_128x64_i2c |
+  | SW SPI, double RAM | u8g_dev_sh1106_128x64_2x_sw_spi |
+  | HW SPI, double RAM | u8g_dev_sh1106_128x64_2x_hw_spi |
+  | I2C, double RAM | u8g_dev_sh1106_128x64_2x_i2c |
+
 ## SSD1309, 128x64
   * Tested displays: Unknown
   * Arduino C++ Interface
@@ -139,6 +163,42 @@
   | SW SPI | u8g_dev_ssd1309_128x64_sw_spi |
   | HW SPI | u8g_dev_ssd1309_128x64_hw_spi |
   | I2C | u8g_dev_ssd1309_128x64_i2c |
+
+## UC1611, 240x64
+  * Tested displays: DOGM240, user report
+  * Arduino C++ Interface
+  
+  | Description | U8glib Constructor |
+  |---|---|
+  | SW SPI | U8GLIB_UC1611_DOGM240(sck, mosi, cs, a0 [, reset]) |
+  | HW SPI | U8GLIB_UC1611_DOGM240(cs, a0 [, reset]) |
+  | I2C | U8GLIB_UC1611_DOGM240(options) |
+
+  * C-Interface
+  
+  | Description | U8glib Device Name |
+  |---|---|
+  | SW SPI | u8g_dev_uc1611_dogm240_sw_spi |
+  | HW SPI | u8g_dev_uc1611_dogm240_hw_spi |
+  | I2C | u8g_dev_uc1611_dogm240_i2c |
+
+## UC1611, 240x128
+  * Tested displays: DOGXL240, user report
+  * Arduino C++ Interface
+  
+  | Description | U8glib Constructor |
+  |---|---|
+  | SW SPI | U8GLIB_UC1611_DOGXL240(sck, mosi, cs, a0 [, reset]) |
+  | HW SPI | U8GLIB_UC1611_DOGXL240(cs, a0 [, reset]) |
+  | I2C | U8GLIB_UC1611_DOGXL240(options) |
+
+  * C-Interface
+  
+  | Description | U8glib Device Name |
+  |---|---|
+  | SW SPI | u8g_dev_uc1611_dogxl240_sw_spi |
+  | HW SPI | u8g_dev_uc1611_dogxl240_hw_spi |
+  | I2C | u8g_dev_uc1611_dogxl240_i2c |
 
 <table border='1' cellspacing='0'>
 <tr>
