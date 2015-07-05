@@ -228,8 +228,8 @@
   |---|---|
   | SW SPI |  U8GLIB_MINI12864(sck, mosi, cs, a0 [, reset]) |
   | HW SPI |  U8GLIB_MINI12864(cs, a0 [, reset]) |
-  | SW SPI, double RAM |  U8GLIB_MINI12864_2X_BW(sck, mosi, cs, a0 [, reset]) |
-  | HW SPI, double RAM |  U8GLIB_MINI12864_2X_BW(cs, a0 [, reset])  |
+  | SW SPI, double RAM |  U8GLIB_MINI12864_2X(sck, mosi, cs, a0 [, reset]) |
+  | HW SPI, double RAM |  U8GLIB_MINI12864_2X(cs, a0 [, reset])  |
   
   * C-Interface
   
@@ -237,8 +237,49 @@
   |---|---|
   | SW SPI | u8g_dev_uc1701_mini12864_sw_spi |
   | HW SPI | u8g_dev_uc1701_mini12864_hw_spi |
-  | SW SPI, double RAM | u8g_dev_uc1701_mini12864_2x_bw_sw_spi |
-  | HW SPI, double RAM | u8g_dev_uc1701_mini12864_2x_bw_hw_spi |
+  | SW SPI, double RAM | u8g_dev_uc1701_mini12864_2x_sw_spi |
+  | HW SPI, double RAM | u8g_dev_uc1701_mini12864_2x_hw_spi |
+
+## UC1601, 128x32
+  * Tested displays: c128032 (user report)
+  * Arduino C++ Interface
+  
+  | Description | U8glib Constructor |
+  |---|---|
+  | SW SPI |  U8GLIB_UC1601_C128032(sck, mosi, cs, a0 [, reset]) |
+  | HW SPI |  U8GLIB_UC1601_C128032(cs, a0 [, reset]) |
+  | SW SPI, double RAM |  U8GLIB_UC1601_C128032_2X(sck, mosi, cs, a0 [, reset]) |
+  | HW SPI, double RAM |  U8GLIB_UC1601_C128032_2X(cs, a0 [, reset])  |
+  
+  * C-Interface
+  
+  | Description | U8glib Device Name |
+  |---|---|
+  | SW SPI | u8g_dev_uc1601_c128032_sw_spi |
+  | HW SPI | u8g_dev_uc1601_c128032_hw_spi |
+  | SW SPI, double RAM | u8g_dev_uc1601_c128032_sw_spi |
+  | HW SPI, double RAM | u8g_dev_uc1601_c128032_hw_spi |
+
+## UC1608, 240x64
+  * Tested displays: 240x64 GLCD from buydisplay.com
+  * Arduino C++ Interface
+  
+  | Description | U8glib Constructor |
+  |---|---|
+  | SW SPI |  U8GLIB_UC1608_240X64(sck, mosi, cs, a0 [, reset]) |
+  | HW SPI |  U8GLIB_UC1608_240X64(cs, a0 [, reset]) |
+  | SW SPI, double RAM |  U8GLIB_UC1608_240X64_2X(sck, mosi, cs, a0 [, reset]) |
+  | HW SPI, double RAM |  U8GLIB_UC1608_240X64_2X(cs, a0 [, reset])  |
+  
+  * C-Interface
+  
+  | Description | U8glib Device Name |
+  |---|---|
+  | SW SPI | u8g_dev_uc1608_240x64_sw_spi |
+  | HW SPI | u8g_dev_uc1608_240x64_hw_spi |
+  | SW SPI, double RAM | u8g_dev_uc1608_240x64_sw_spi |
+  | HW SPI, double RAM | u8g_dev_uc1608_240x64_hw_spi |
+
 
 <table border='1' cellspacing='0'>
 <tr>
