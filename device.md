@@ -294,6 +294,18 @@
   | HW SPI |  U8GLIB_LM6059(cs, a0 [, reset]) |
   | SW SPI, double RAM |  U8GLIB_LM6059_2X(sck, mosi, cs, a0 [, reset]) |
   | HW SPI, double RAM |  U8GLIB_LM6059_2X(cs, a0 [, reset])  |
+  | SW SPI |  U8GLIB_LM6063(sck, mosi, cs, a0 [, reset]) |
+  | HW SPI |  U8GLIB_LM6063(cs, a0 [, reset]) |
+  | SW SPI, double RAM |  U8GLIB_LM6063_2X(sck, mosi, cs, a0 [, reset]) |
+  | HW SPI, double RAM |  U8GLIB_LM6063_2X(cs, a0 [, reset])  |
+  | SW SPI |  U8GLIB_NHD_C12864(sck, mosi, cs, a0 [, reset]) |
+  | HW SPI |  U8GLIB_NHD_C12864(cs, a0 [, reset]) |
+  | SW SPI, double RAM |  U8GLIB_NHD_C12864_2X(sck, mosi, cs, a0 [, reset]) |
+  | HW SPI, double RAM |  U8GLIB_NHD_C12864_2X(cs, a0 [, reset])  |
+  | SW SPI |  U8GLIB_64128N(sck, mosi, cs, a0 [, reset]) |
+  | HW SPI |  U8GLIB_64128N(cs, a0 [, reset]) |
+  | SW SPI, double RAM |  U8GLIB_64128N_2X(sck, mosi, cs, a0 [, reset]) |
+  | HW SPI, double RAM |  U8GLIB_64128N_2X(cs, a0 [, reset])  |
 
   
   
@@ -309,6 +321,18 @@
   | HW SPI | u8g_dev_st7565_lm6059_hw_spi |
   | SW SPI, double RAM | u8g_dev_st7565_lm6059_sw_spi |
   | HW SPI, double RAM | u8g_dev_st7565_lm6059_hw_spi |
+  | SW SPI | u8g_dev_st7565_lm6063_sw_spi |
+  | HW SPI | u8g_dev_st7565_lm6063_hw_spi |
+  | SW SPI, double RAM | u8g_dev_st7565_lm6063_sw_spi |
+  | HW SPI, double RAM | u8g_dev_st7565_lm6063_hw_spi |
+  | SW SPI | u8g_dev_st7565_nhd_c12864_sw_spi |
+  | HW SPI | u8g_dev_st7565_nhd_c12864_hw_spi |
+  | SW SPI, double RAM | u8g_dev_st7565_nhd_c12864_sw_spi |
+  | HW SPI, double RAM | u8g_dev_st7565_nhd_c12864_hw_spi |
+  | SW SPI | u8g_dev_st7565_64128n_sw_spi |
+  | HW SPI | u8g_dev_st7565_64128n_hw_spi |
+  | SW SPI, double RAM | u8g_dev_st7565_64128n_sw_spi |
+  | HW SPI, double RAM | u8g_dev_st7565_64128n_hw_spi |
 
 
 <table border='1' cellspacing='0'>
