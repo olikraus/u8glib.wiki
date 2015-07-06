@@ -355,7 +355,7 @@
   | HW SPI | u8g_dev_st7565_nhd_c12832_hw_spi |
 
 ## ST7920, 128x64
-  * Tested displays: No name displays from various sources
+  * Tested displays: Noname displays from various sources
   * Arduino C++ Interface
   
   | Description | U8glib Constructor |
