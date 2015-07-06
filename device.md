@@ -354,6 +354,30 @@
   | SW SPI | u8g_dev_st7565_nhd_c12832_sw_spi |
   | HW SPI | u8g_dev_st7565_nhd_c12832_hw_spi |
 
+## ST7920, 128x64
+  * Tested displays: No name displays from various sources
+  * Arduino C++ Interface
+  
+  | Description | U8glib Constructor |
+  |---|---|
+  | SW SPI |  U8GLIB_ST7920_128X64_1X(sck, mosi, cs [, reset]) |
+  | HW SPI |  U8GLIB_ST7920_128X64_1X(cs [, reset]) |
+  | 8 Bit |  U8GLIB_ST7920_128X64_1X(d0, d1, d2, d3, d4, d5, d6, d7, en, di, rw [, reset]) |
+  | SW SPI, quad RAM |  U8GLIB_ST7920_128X64_4X(sck, mosi, cs [, reset]) |
+  | HW SPI, quad RAM |  U8GLIB_ST7920_128X64_4X(cs [, reset]) |
+  | 8 Bit, quad RAM |  U8GLIB_ST7920_128X64_4X(d0, d1, d2, d3, d4, d5, d6, d7, en, di, rw [, reset]) |
+
+  * C-Interface
+
+  | Description | U8glib Device Name |
+  |---|---|
+  | SW SPI |  u8g_dev_st7920_128x64_sw_spi |
+  | HW SPI |  u8g_dev_st7920_128x64_hw_spi |
+  | 8 Bit |  u8g_dev_st7920_128x64_8bit |
+  | SW SPI, quad RAM | u8g_dev_st7920_128x64_4x_sw_spi |
+  | HW SPI, quad RAM | u8g_dev_st7920_128x64_4x_hw_spi |
+  | 8 Bit, quad RAM | u8g_dev_st7920_128x64_4x_8bit |
+
 <table border='1' cellspacing='0'>
 <tr>
 <td>
