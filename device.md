@@ -379,7 +379,7 @@
   | 8 Bit, quad RAM | u8g_dev_st7920_128x64_4x_8bit |
 
 ## ST7920, 192x32
-  * Tested displays: Noname display
+  * Tested displays: NHD display?
   * Arduino C++ Interface
   
   | Description | U8glib Constructor |
