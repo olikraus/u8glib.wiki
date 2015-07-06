@@ -281,7 +281,7 @@
   | HW SPI, double RAM | u8g_dev_uc1608_240x64_hw_spi |
 
 ## ST7565, 128x64
-  * Tested displays: DOGM128, LM6059
+  * Tested displays: DOGM128, LM6059, LM6063, Displaytech 64128n, NHD C12864
   * Arduino C++ Interface
   
   | Description | U8glib Constructor |
@@ -334,6 +334,25 @@
   | SW SPI, double RAM | u8g_dev_st7565_64128n_sw_spi |
   | HW SPI, double RAM | u8g_dev_st7565_64128n_hw_spi |
 
+## ST7565, 128x32
+  * Tested displays: DOGM132, NHD C12832
+  * Arduino C++ Interface
+  
+  | Description | U8glib Constructor |
+  |---|---|
+  | SW SPI |  U8GLIB_DOGM132(sck, mosi, cs, a0 [, reset]) |
+  | HW SPI |  U8GLIB_DOGM132(cs, a0 [, reset]) |
+  | SW SPI |  U8GLIB_NHD_C12832(sck, mosi, cs, a0 [, reset]) |
+  | HW SPI |  U8GLIB_NHD_C12832(cs, a0 [, reset]) |
+
+  * C-Interface
+  
+  | Description | U8glib Device Name |
+  |---|---|
+  | SW SPI | u8g_dev_st7565_dogm132_sw_spi |
+  | HW SPI | u8g_dev_st7565_dogm132_hw_spi |
+  | SW SPI | u8g_dev_st7565_nhd_c12832_sw_spi |
+  | HW SPI | u8g_dev_st7565_nhd_c12832_hw_spi |
 
 <table border='1' cellspacing='0'>
 <tr>
