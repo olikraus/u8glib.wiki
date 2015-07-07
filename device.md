@@ -426,6 +426,36 @@
   | HW SPI, quad RAM | u8g_dev_st7920_202x32_4x_hw_spi |
   | 8 Bit, quad RAM | u8g_dev_st7920_202x32_4x_8bit |
 
+## UC1610, 160x104
+  * Tested displays: DOGXL160
+  * Arduino C++ Interface
+  
+  | Description | U8glib Constructor |
+  |---|---|
+  | SW SPI, b&w | U8GLIB_DOGXL160_BW(sck, mosi, cs, a0 [, reset]) |
+  | HW SPI, b&w | U8GLIB_DOGXL160_BW(cs, a0 [, reset]) |
+  | SW SPI, b&w, double RAM | U8GLIB_DOGXL160_2X_BW(sck, mosi, cs, a0 [, reset]) |
+  | HW SPI, b&w, double RAM | U8GLIB_DOGXL160_2X_BW(cs, a0 [, reset])  |
+  | SW SPI, gray | U8GLIB_DOGXL160_GR(sck, mosi, cs, a0 [, reset]) |
+  | HW SPI, gray | U8GLIB_DOGXL160_GR(cs, a0 [, reset]) |
+  | SW SPI, gray, double RAM | U8GLIB_DOGXL160_2X_GR(sck, mosi, cs, a0 [, reset]) |
+  | HW SPI, gray, double RAM | U8GLIB_DOGXL160_2X_GR(cs, a0 [, reset]) |
+  
+  * C-Interface
+  
+  | Description | U8glib Device Name |
+  |---|---|
+  | SW SPI, b&w | u8g_dev_uc1610_dogxl160_bw_sw_spi |
+  | HW SPI, b&w | u8g_dev_uc1610_dogxl160_bw_hw_spi |
+  | SW SPI, b&w, double RAM | u8g_dev_uc1610_dogxl160_2x_bw_sw_spi |
+  | HW SPI, b&w, double RAM | u8g_dev_uc1610_dogxl160_2x_bw_hw_spi |
+  | SW SPI, gray | u8g_dev_uc1610_dogxl160_gr_sw_spi |
+  | HW SPI, gray | u8g_dev_uc1610_dogxl160_gr_hw_spi |
+  | SW SPI, gray, double RAM | u8g_dev_uc1610_dogxl160_2x_gr_sw_spi |
+  | HW SPI, gray, double RAM | u8g_dev_uc1610_dogxl160_2x_gr_hw_spi |
+
+
+
 <table border='1' cellspacing='0'>
 <tr>
 <td>
