@@ -384,23 +384,47 @@
   
   | Description | U8glib Constructor |
   |---|---|
-  | SW SPI |  U8GLIB_ST7920_128X32_1X(sck, mosi, cs [, reset]) |
-  | HW SPI |  U8GLIB_ST7920_128X32_1X(cs [, reset]) |
-  | 8 Bit |  U8GLIB_ST7920_128X32_1X(d0, d1, d2, d3, d4, d5, d6, d7, en, di, rw [, reset]) |
-  | SW SPI, quad RAM |  U8GLIB_ST7920_128X32_4X(sck, mosi, cs [, reset]) |
-  | HW SPI, quad RAM |  U8GLIB_ST7920_128X32_4X(cs [, reset]) |
-  | 8 Bit, quad RAM |  U8GLIB_ST7920_128X32_4X(d0, d1, d2, d3, d4, d5, d6, d7, en, di, rw [, reset]) |
+  | SW SPI |  U8GLIB_ST7920_192X32_1X(sck, mosi, cs [, reset]) |
+  | HW SPI |  U8GLIB_ST7920_192X32_1X(cs [, reset]) |
+  | 8 Bit |  U8GLIB_ST7920_192X32_1X(d0, d1, d2, d3, d4, d5, d6, d7, en, di, rw [, reset]) |
+  | SW SPI, quad RAM |  U8GLIB_ST7920_192X32_4X(sck, mosi, cs [, reset]) |
+  | HW SPI, quad RAM |  U8GLIB_ST7920_192X32_4X(cs [, reset]) |
+  | 8 Bit, quad RAM |  U8GLIB_ST7920_192X32_4X(d0, d1, d2, d3, d4, d5, d6, d7, en, di, rw [, reset]) |
 
   * C-Interface
 
   | Description | U8glib Device Name |
   |---|---|
-  | SW SPI |  u8g_dev_st7920_128x32_sw_spi |
-  | HW SPI |  u8g_dev_st7920_128x32_hw_spi |
-  | 8 Bit |  u8g_dev_st7920_128x32_8bit |
-  | SW SPI, quad RAM | u8g_dev_st7920_128x32_4x_sw_spi |
-  | HW SPI, quad RAM | u8g_dev_st7920_128x32_4x_hw_spi |
-  | 8 Bit, quad RAM | u8g_dev_st7920_128x32_4x_8bit |
+  | SW SPI |  u8g_dev_st7920_192x32_sw_spi |
+  | HW SPI |  u8g_dev_st7920_192x32_hw_spi |
+  | 8 Bit |  u8g_dev_st7920_192x32_8bit |
+  | SW SPI, quad RAM | u8g_dev_st7920_192x32_4x_sw_spi |
+  | HW SPI, quad RAM | u8g_dev_st7920_192x32_4x_hw_spi |
+  | 8 Bit, quad RAM | u8g_dev_st7920_192x32_4x_8bit |
+
+## ST7920, 202x32
+  * Tested displays: User report
+  * Arduino C++ Interface
+  
+  | Description | U8glib Constructor |
+  |---|---|
+  | SW SPI |  U8GLIB_ST7920_202X32_1X(sck, mosi, cs [, reset]) |
+  | HW SPI |  U8GLIB_ST7920_202X32_1X(cs [, reset]) |
+  | 8 Bit |  U8GLIB_ST7920_202X32_1X(d0, d1, d2, d3, d4, d5, d6, d7, en, di, rw [, reset]) |
+  | SW SPI, quad RAM |  U8GLIB_ST7920_202X32_4X(sck, mosi, cs [, reset]) |
+  | HW SPI, quad RAM |  U8GLIB_ST7920_202X32_4X(cs [, reset]) |
+  | 8 Bit, quad RAM |  U8GLIB_ST7920_202X32_4X(d0, d1, d2, d3, d4, d5, d6, d7, en, di, rw [, reset]) |
+
+  * C-Interface
+
+  | Description | U8glib Device Name |
+  |---|---|
+  | SW SPI |  u8g_dev_st7920_202x32_sw_spi |
+  | HW SPI |  u8g_dev_st7920_202x32_hw_spi |
+  | 8 Bit |  u8g_dev_st7920_202x32_8bit |
+  | SW SPI, quad RAM | u8g_dev_st7920_202x32_4x_sw_spi |
+  | HW SPI, quad RAM | u8g_dev_st7920_202x32_4x_hw_spi |
+  | 8 Bit, quad RAM | u8g_dev_st7920_202x32_4x_8bit |
 
 <table border='1' cellspacing='0'>
 <tr>
