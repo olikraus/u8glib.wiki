@@ -470,6 +470,22 @@
   | SW SPI | u8g_dev_ld7032_60x32_sw_spi |
   | HW SPI | u8g_dev_ld7032_60x32_hw_spi |
 
+## PCD8544, 84x48
+  * Tested displays: Nokia display
+  * Arduino C++ Interface
+  
+  | Description | U8glib Constructor |
+  |---|---|
+  | SW SPI | U8GLIB_PCD8544(sck, mosi, cs, a0 [, reset]) |
+  | HW SPI | U8GLIB_PCD8544(cs, a0 [, reset]) |
+
+  * C-Interface
+  
+  | Description | U8glib Device Name |
+  |---|---|
+  | SW SPI | u8g_dev_pcd8544_84x48_sw_spi |
+  | HW SPI | u8g_dev_pcd8544_84x48_hw_spi |
+
 
 
 <table border='1' cellspacing='0'>
