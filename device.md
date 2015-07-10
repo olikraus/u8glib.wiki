@@ -486,7 +486,36 @@
   | SW SPI | u8g_dev_pcd8544_84x48_sw_spi |
   | HW SPI | u8g_dev_pcd8544_84x48_hw_spi |
 
+##  TLS8204 , 84x48
+  * Tested displays: Not tested
+  * Arduino C++ Interface
+  
+  | Description | U8glib Constructor |
+  |---|---|
+  | SW SPI | U8GLIB_TLS8204_84X48(sck, mosi, cs, a0 [, reset]) |
 
+  * C-Interface
+  
+  | Description | U8glib Device Name |
+  |---|---|
+  | SW SPI | u8g_dev_tls8204_84x48_sw_spi |
+
+
+## PCF8812 , 96x65 
+  * Tested displays: Nokia display
+  * Arduino C++ Interface
+  
+  | Description | U8glib Constructor |
+  |---|---|
+  | SW SPI | U8GLIB_PCF8812(sck, mosi, cs, a0 [, reset]) |
+  | HW SPI | U8GLIB_PCF8812(cs, a0 [, reset]) |
+
+  * C-Interface
+  
+  | Description | U8glib Device Name |
+  |---|---|
+  | SW SPI | u8g_dev_pcf8812_96x65_sw_spi |
+  | HW SPI | u8g_dev_pcf8812_96x65_hw_spi |
 
 <table border='1' cellspacing='0'>
 <tr>
