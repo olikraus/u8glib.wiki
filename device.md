@@ -454,6 +454,22 @@
   | SW SPI, gray, double RAM | u8g_dev_uc1610_dogxl160_2x_gr_sw_spi |
   | HW SPI, gray, double RAM | u8g_dev_uc1610_dogxl160_2x_gr_hw_spi |
 
+## LD7032, 60x32
+  * Tested displays: Seeed Studio 0.5 inch OLED display Arduino shield
+  * Arduino C++ Interface
+  
+  | Description | U8glib Constructor |
+  |---|---|
+  | SW SPI | U8GLIB_LD7032_60x32(sck, mosi, cs, a0 [, reset]) |
+  | HW SPI | U8GLIB_LD7032_60x32(cs, a0 [, reset]) |
+
+  * C-Interface
+  
+  | Description | U8glib Device Name |
+  |---|---|
+  | SW SPI | u8g_dev_ld7032_60x32_sw_spi |
+  | HW SPI | u8g_dev_ld7032_60x32_hw_spi |
+
 
 
 <table border='1' cellspacing='0'>
