@@ -588,6 +588,77 @@
   |---|---|
   | 8 Bit |  	u8g_dev_t6963_240x128_8bit |
 
+## SBN1661, 122x32 
+  * Tested displays: User report
+  * Arduino C++ Interface
+  
+  | Description | U8glib Constructor |
+  |---|---|
+  | 8 Bit | U8GLIB_SBN1661_122X32(d0, d1, d2, d3, d4, d5, d6, d7, cs1, cs2, di, rw [, reset]) |
+
+  * C-Interface
+  
+  | Description | U8glib Device Name |
+  |---|---|
+  | 8 Bit |  	u8g_dev_sbn1661_122x32 |
+
+## LC7981, 160x80 
+  * Tested displays: User report
+  * Arduino C++ Interface
+  
+  | Description | U8glib Constructor |
+  |---|---|
+  | 8 Bit | U8GLIB_LC7981_160X80(d0, d1, d2, d3, d4, d5, d6, d7, en, cs1, di [, rw [, reset]]) |
+
+  * C-Interface
+  
+  | Description | U8glib Device Name |
+  |---|---|
+  | 8 Bit |  	u8g_dev_lc7981_160x80_8bit |
+
+## LC7981, 240x64 
+  * Tested displays: User report
+  * Arduino C++ Interface
+  
+  | Description | U8glib Constructor |
+  |---|---|
+  | 8 Bit | U8GLIB_LC7981_240X64(d0, d1, d2, d3, d4, d5, d6, d7, en, cs1, di [, rw [, reset]]) |
+
+  * C-Interface
+  
+  | Description | U8glib Device Name |
+  |---|---|
+  | 8 Bit |  	u8g_dev_lc7981_240x64_8bit |
+
+## LC7981, 240x128
+  * Tested displays: User report
+  * Arduino C++ Interface
+  
+  | Description | U8glib Constructor |
+  |---|---|
+  | 8 Bit | U8GLIB_LC7981_240X128(d0, d1, d2, d3, d4, d5, d6, d7, en, cs1, di [, rw [, reset]]) |
+
+  * C-Interface
+  
+  | Description | U8glib Device Name |
+  |---|---|
+  | 8 Bit |  	u8g_dev_lc7981_240x128_8bit |
+
+## LC7981, 320x64
+  * Tested displays: User report
+  * Arduino C++ Interface
+  
+  | Description | U8glib Constructor |
+  |---|---|
+  | 8 Bit | U8GLIB_LC7981_320x64(d0, d1, d2, d3, d4, d5, d6, d7, en, cs1, di [, rw [, reset]]) |
+
+  * C-Interface
+  
+  | Description | U8glib Device Name |
+  |---|---|
+  | 8 Bit |  	u8g_dev_lc7981_320x64_8bit |
+
+
 <table border='1' cellspacing='0'>
 <tr>
 <td>
