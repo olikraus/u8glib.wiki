@@ -517,6 +517,77 @@
   | SW SPI | u8g_dev_pcf8812_96x65_sw_spi |
   | HW SPI | u8g_dev_pcf8812_96x65_hw_spi |
 
+## KS0108 , 128x64 
+  * Tested displays: Noname KS0108 display
+  * Arduino C++ Interface
+  
+  | Description | U8glib Constructor |
+  |---|---|
+  | 8 Bit | U8GLIB_KS0108_128(d0, d1, d2, d3, d4, d5, d6, d7, en, cs1, cs2, di, rw [, reset]) |
+
+  * C-Interface
+  
+  | Description | U8glib Device Name |
+  |---|---|
+  | 8 Bit | u8g_dev_ks0108_128x64_fast|
+
+## T6963, 128x64 
+  * Tested displays: User report
+  * Arduino C++ Interface
+  
+  | Description | U8glib Constructor |
+  |---|---|
+  | 8 Bit | U8GLIB_T6963_128X64(d0, d1, d2, d3, d4, d5, d6, d7, cs, a0, wr, rd [, reset]) |
+
+  * C-Interface
+  
+  | Description | U8glib Device Name |
+  |---|---|
+  | 8 Bit |  	u8g_dev_t6963_128x64_8bit |
+
+## T6963, 128x128 
+  * Tested displays: Not tested
+  * Arduino C++ Interface
+  
+  | Description | U8glib Constructor |
+  |---|---|
+  | 8 Bit | U8GLIB_T6963_128X128(d0, d1, d2, d3, d4, d5, d6, d7, cs, a0, wr, rd [, reset]) |
+
+  * C-Interface
+  
+  | Description | U8glib Device Name |
+  |---|---|
+  | 8 Bit |  	u8g_dev_t6963_128x128_8bit |
+
+## T6963, 240x64
+  * Tested displays: Not tested
+  * Arduino C++ Interface
+  
+  | Description | U8glib Constructor |
+  |---|---|
+  | 8 Bit | U8GLIB_T6963_240X64(d0, d1, d2, d3, d4, d5, d6, d7, cs, a0, wr, rd [, reset]) |
+
+  * C-Interface
+  
+  | Description | U8glib Device Name |
+  |---|---|
+  | 8 Bit |  	u8g_dev_t6963_240x64_8bit |
+
+
+## T6963, 240x128 
+  * Tested displays: Varitronix GLCD
+  * Arduino C++ Interface
+  
+  | Description | U8glib Constructor |
+  |---|---|
+  | 8 Bit | U8GLIB_T6963_240X128(d0, d1, d2, d3, d4, d5, d6, d7, cs, a0, wr, rd [, reset]) |
+
+  * C-Interface
+  
+  | Description | U8glib Device Name |
+  |---|---|
+  | 8 Bit |  	u8g_dev_t6963_240x128_8bit |
+
 <table border='1' cellspacing='0'>
 <tr>
 <td>
