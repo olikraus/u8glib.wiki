@@ -646,6 +646,7 @@
 
 ## LC7981, 320x64
   * Tested displays: User report
+  * Note: U8glib 16 Bit mode must be enabled.
   * Arduino C++ Interface
   
   | Description | U8glib Constructor |
@@ -658,6 +659,22 @@
   |---|---|
   | 8 Bit |  	u8g_dev_lc7981_320x64_8bit |
 
+##  SSD1351
+  * True color displays are no longer supported by U8glib. Please use "Ucglib".
+
+## HT1632, 24x16 
+  * Tested displays: User report
+  * Arduino C++ Interface
+  
+  | Description | U8glib Constructor |
+  |---|---|
+  | SW SPI | U8GLIB_HT1632_24X16(wr/sck, data/mosi, cs)  |
+
+  * C-Interface
+  
+  | Description | U8glib Device Name |
+  |---|---|
+  | SW SPI |  	u8g_dev_ht1632_24x16 |
 
 <table border='1' cellspacing='0'>
 <tr>
