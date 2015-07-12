@@ -1,3 +1,13 @@
+# 0.66" OLED with SSD1306
+
+![otherpic/ssd1306_64x48.jpg](otherpic/ssd1306_64x48.jpg)
+
+This I2C OLED is very small and only has 64x48 pixel. The constructor will be available with v1.18 of U8glib:
+
+```
+U8GLIB_SSD1306_64X48 u8g(U8G_I2C_OPT_NONE);	// I2C / TWI 
+```
+
 # Blue and White SPI 128x64 OLEDs
 
 ![otherpic/new_haltec_sh1106_blue_oled.jpg](otherpic/new_haltec_sh1106_blue_oled.jpg)
