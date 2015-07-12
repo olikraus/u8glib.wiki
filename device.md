@@ -1,73 +1,47 @@
+
+  * [Supported Devices](#supported-devices)
+    * [SSD1306, 128x64](#ssd1306-128x64)
+    * [SSD1306, 128x32](#ssd1306-128x32)
+    * [SSD1306, 64x48](#ssd1306-64x48)
+    * [SSD1309, 128x64](#ssd1309-128x64)
+    * [SSD1322, 256x64](#ssd1322-256x64)
+    * [SSD1325, 128x64](#ssd1325-128x64)
+    * [SSD1327, 96x96](#ssd1327-96x96)
+    * [SH1106, 128x64](#sh1106-128x64)
+    * [UC1601, 128x32](#uc1601-128x32)
+    * [UC1608, 240x64](#uc1608-240x64)
+    * [UC1610, 160x104](#uc1610-160x104)
+    * [UC1611, 240x64](#uc1611-240x64)
+    * [UC1611, 240x128](#uc1611-240x128)
+    * [UC1701, 128x64](#uc1701-128x64)
+    * [UC1701, 102x64](#uc1701-102x64)
+    * [ST7565, 128x64](#st7565-128x64)
+    * [ST7565, 128x32](#st7565-128x32)
+    * [ST7920, 128x64](#st7920-128x64)
+    * [ST7920, 192x32](#st7920-192x32)
+    * [ST7920, 202x32](#st7920-202x32)
+    * [LD7032, 60x32](#ld7032-60x32)
+    * [PCD8544, 84x48](#pcd8544-84x48)
+    * [TLS8204 , 84x48](#tls8204--84x48)
+    * [PCF8812 , 96x65](#pcf8812--96x65)
+    * [KS0108 , 128x64](#ks0108--128x64)
+    * [T6963, 128x64](#t6963-128x64)
+    * [T6963, 128x128](#t6963-128x128)
+    * [T6963, 240x64](#t6963-240x64)
+    * [T6963, 240x128](#t6963-240x128)
+    * [SBN1661, 122x32](#sbn1661-122x32)
+    * [LC7981, 160x80](#lc7981-160x80)
+    * [LC7981, 240x64](#lc7981-240x64)
+    * [LC7981, 240x128](#lc7981-240x128)
+    * [LC7981, 320x64](#lc7981-320x64)
+    * [SSD1351](#ssd1351)
+    * [HT1632, 24x16](#ht1632-24x16)
+    * [Flipdisk, 28x14](#flipdisk-28x14)
+    * [Virtual Screen Device](#virtual-screen-device)
+  * [Additional Information](#additional-information)
+
 # Supported Devices
 
-## SSD1325, 128x64
-  * Tested displays: NHD-27-12864
-  * Arduino C++ Interface
-  
-  | Description | U8glib Constructor |
-  |---|---|
-  | SW SPI, b&w | U8GLIB_NHD27OLED_BW(sck, mosi, cs, a0 [, reset]) |
-  | HW SPI, b&w | U8GLIB_NHD27OLED_BW(cs, a0 [, reset]) |
-  | SW SPI, b&w, double RAM | U8GLIB_NHD27OLED_2X_BW(sck, mosi, cs, a0 [, reset]) |
-  | HW SPI, b&w, double RAM |  	U8GLIB_NHD27OLED_2X_BW(cs, a0 [, reset])  |
-  | SW SPI, gray | U8GLIB_NHD27OLED_GR(sck, mosi, cs, a0 [, reset]) |
-  | HW SPI, gray | U8GLIB_NHD27OLED_GR(cs, a0 [, reset]) |
-  | SW SPI, gray, double RAM | U8GLIB_NHD27OLED_2X_GR(sck, mosi, cs, a0 [, reset]) |
-  | HW SPI, gray, double RAM | U8GLIB_NHD27OLED_2X_GR(cs, a0 [, reset]) |
-  
-  * C-Interface
-  
-  | Description | U8glib Device Name |
-  |---|---|
-  | SW SPI, b&w | u8g_dev_ssd1325_nhd27oled_bw_sw_spi |
-  | HW SPI, b&w | u8g_dev_ssd1325_nhd27oled_bw_hw_spi |
-  | SW SPI, b&w, double RAM | u8g_dev_ssd1325_nhd27oled_2x_bw_sw_spi |
-  | HW SPI, b&w, double RAM | u8g_dev_ssd1325_nhd27oled_2x_bw_hw_spi |
-  | SW SPI, gray | u8g_dev_ssd1325_nhd27oled_gr_sw_spi |
-  | HW SPI, gray | u8g_dev_ssd1325_nhd27oled_gr_hw_spi |
-  | SW SPI, gray, double RAM | u8g_dev_ssd1325_nhd27oled_2x_gr_sw_spi |
-  | HW SPI, gray, double RAM | u8g_dev_ssd1325_nhd27oled_2x_gr_hw_spi |
-
-## SSD1327, 96x96
-  * Tested displays: Seeedstudio 96x96 OLED
-  * Arduino C++ Interface
-  
-  | Description | U8glib Constructor |
-  |---|---|
-  | SW SPI, gray | U8GLIB_SSD1327_96X96_GR(sck, mosi, cs, a0 [, reset]) |
-  | HW SPI, gray | U8GLIB_SSD1327_96X96_GR(cs, a0 [, reset]) |
-  | I2C, gray | U8GLIB_SSD1327_96X96_GR(options) |
-  | SW SPI, gray, double RAM | U8GLIB_SSD1327_96X96_2X_GR(sck, mosi, cs, a0 [, reset])|
-  | HW SPI, gray, double RAM | U8GLIB_SSD1327_96X96_2X_GR(cs, a0 [, reset]) |
-  | I2C, gray, double RAM | U8GLIB_SSD1327_96X96_2X_GR(options) |
-
-  * C-Interface
-  
-  | Description | U8glib Device Name |
-  |---|---|
-  | SW SPI, gray | u8g_dev_ssd1327_96x96_gr_sw_spi|
-  | HW SPI, gray | u8g_dev_ssd1327_96x96_gr_hw_spi |
-  | I2C, gray | u8g_dev_ssd1327_96x96_gr_i2c |
-  | SW SPI, gray, double RAM | u8g_dev_ssd1327_96x96_2x_gr_sw_spi|
-  | HW SPI, gray, double RAM | u8g_dev_ssd1327_96x96_2x_gr_hw_spi |
-  | I2C, gray, double RAM | u8g_dev_ssd1327_96x96_2x_gr_i2c |
-  
-## SSD1322, 256x64
-  * Tested displays: NHD-3.12-25664 (user reports)
-  * Arduino C++ Interface
-  
-  | Description | U8glib Constructor |
-  |---|---|
-  | SW SPI, gray | U8GLIB_NHD31OLED_GR(sck, mosi, cs, a0 [, reset]) |
-  | HW SPI, gray | U8GLIB_NHD31OLED_GR(cs, a0 [, reset]) |
-
-  * C-Interface
-  
-  | Description | U8glib Device Name |
-  |---|---|
-  | SW SPI, gray | u8g_dev_ssd1322_nhd31oled_gr_sw_spi |
-  | HW SPI, gray | u8g_dev_ssd1322_nhd31oled_gr_hw_spi |
-  
 ## SSD1306, 128x64
   * Tested displays: Various OLEDs from trading platforms, Adafruit OLED (user reports)
   * Note: In the description for some 128x64 OLEDs, the SSD1306 is mentioned as controller. However there had been cases where actially the SH1106 is build into to OLED.
@@ -122,6 +96,116 @@
   | HW SPI, double RAM | u8g_dev_ssd1306_128x32_2x_hw_spi |
   | I2C, double RAM | u8g_dev_ssd1306_128x32_2x_i2c |
 
+## SSD1306, 64x48
+  * Tested displays: Unknown
+  * Arduino C++ Interface
+  
+  | Description | U8glib Constructor |
+  |---|---|
+  | SW SPI | U8GLIB_SSD1306_64X48(sck, mosi, cs, a0 [, reset]) |
+  | HW SPI | U8GLIB_SSD1306_64X48(cs, a0 [, reset]) |
+  | I2C | U8GLIB_SSD1306_64X48(options) |
+  | SW SPI, double RAM | U8GLIB_SSD1306_64X48_2X(sck, mosi, cs, a0 [, reset]) |
+  | HW SPI, double RAM | U8GLIB_SSD1306_64X48_2X(cs, a0 [, reset]) |
+  | I2C, double RAM | U8GLIB_SSD1306_64X48_2X(options) |
+  
+  * C-Interface
+  
+  | Description | U8glib Device Name |
+  |---|---|
+  | SW SPI | u8g_dev_ssd1306_64x48_sw_spi |
+  | HW SPI | u8g_dev_ssd1306_64x48_hw_spi |
+  | I2C | u8g_dev_ssd1306_64x48_i2c |
+  | SW SPI, double RAM | u8g_dev_ssd1306_64x48_2x_sw_spi |
+  | HW SPI, double RAM | u8g_dev_ssd1306_64x48_2x_hw_spi |
+  | I2C, double RAM | u8g_dev_ssd1306_64x48_2x_i2c |
+
+## SSD1309, 128x64
+  * Tested displays: Unknown
+  * Arduino C++ Interface
+  
+  | Description | U8glib Constructor |
+  |---|---|
+  | SW SPI | U8GLIB_SSD1309_128X64(sck, mosi, cs, a0 [, reset]) |
+  | HW SPI | U8GLIB_SSD1309_128X64(cs, a0 [, reset]) |
+  | I2C | U8GLIB_SSD1309_128X64(options) |
+
+  * C-Interface
+  
+  | Description | U8glib Device Name |
+  |---|---|
+  | SW SPI | u8g_dev_ssd1309_128x64_sw_spi |
+  | HW SPI | u8g_dev_ssd1309_128x64_hw_spi |
+  | I2C | u8g_dev_ssd1309_128x64_i2c |
+
+## SSD1322, 256x64
+  * Tested displays: NHD-3.12-25664 (user reports)
+  * Arduino C++ Interface
+  
+  | Description | U8glib Constructor |
+  |---|---|
+  | SW SPI, gray | U8GLIB_NHD31OLED_GR(sck, mosi, cs, a0 [, reset]) |
+  | HW SPI, gray | U8GLIB_NHD31OLED_GR(cs, a0 [, reset]) |
+
+  * C-Interface
+  
+  | Description | U8glib Device Name |
+  |---|---|
+  | SW SPI, gray | u8g_dev_ssd1322_nhd31oled_gr_sw_spi |
+  | HW SPI, gray | u8g_dev_ssd1322_nhd31oled_gr_hw_spi |
+  
+## SSD1325, 128x64
+  * Tested displays: NHD-27-12864
+  * Arduino C++ Interface
+  
+  | Description | U8glib Constructor |
+  |---|---|
+  | SW SPI, b&w | U8GLIB_NHD27OLED_BW(sck, mosi, cs, a0 [, reset]) |
+  | HW SPI, b&w | U8GLIB_NHD27OLED_BW(cs, a0 [, reset]) |
+  | SW SPI, b&w, double RAM | U8GLIB_NHD27OLED_2X_BW(sck, mosi, cs, a0 [, reset]) |
+  | HW SPI, b&w, double RAM |  	U8GLIB_NHD27OLED_2X_BW(cs, a0 [, reset])  |
+  | SW SPI, gray | U8GLIB_NHD27OLED_GR(sck, mosi, cs, a0 [, reset]) |
+  | HW SPI, gray | U8GLIB_NHD27OLED_GR(cs, a0 [, reset]) |
+  | SW SPI, gray, double RAM | U8GLIB_NHD27OLED_2X_GR(sck, mosi, cs, a0 [, reset]) |
+  | HW SPI, gray, double RAM | U8GLIB_NHD27OLED_2X_GR(cs, a0 [, reset]) |
+  
+  * C-Interface
+  
+  | Description | U8glib Device Name |
+  |---|---|
+  | SW SPI, b&w | u8g_dev_ssd1325_nhd27oled_bw_sw_spi |
+  | HW SPI, b&w | u8g_dev_ssd1325_nhd27oled_bw_hw_spi |
+  | SW SPI, b&w, double RAM | u8g_dev_ssd1325_nhd27oled_2x_bw_sw_spi |
+  | HW SPI, b&w, double RAM | u8g_dev_ssd1325_nhd27oled_2x_bw_hw_spi |
+  | SW SPI, gray | u8g_dev_ssd1325_nhd27oled_gr_sw_spi |
+  | HW SPI, gray | u8g_dev_ssd1325_nhd27oled_gr_hw_spi |
+  | SW SPI, gray, double RAM | u8g_dev_ssd1325_nhd27oled_2x_gr_sw_spi |
+  | HW SPI, gray, double RAM | u8g_dev_ssd1325_nhd27oled_2x_gr_hw_spi |
+
+## SSD1327, 96x96
+  * Tested displays: Seeedstudio 96x96 OLED
+  * Arduino C++ Interface
+  
+  | Description | U8glib Constructor |
+  |---|---|
+  | SW SPI, gray | U8GLIB_SSD1327_96X96_GR(sck, mosi, cs, a0 [, reset]) |
+  | HW SPI, gray | U8GLIB_SSD1327_96X96_GR(cs, a0 [, reset]) |
+  | I2C, gray | U8GLIB_SSD1327_96X96_GR(options) |
+  | SW SPI, gray, double RAM | U8GLIB_SSD1327_96X96_2X_GR(sck, mosi, cs, a0 [, reset])|
+  | HW SPI, gray, double RAM | U8GLIB_SSD1327_96X96_2X_GR(cs, a0 [, reset]) |
+  | I2C, gray, double RAM | U8GLIB_SSD1327_96X96_2X_GR(options) |
+
+  * C-Interface
+  
+  | Description | U8glib Device Name |
+  |---|---|
+  | SW SPI, gray | u8g_dev_ssd1327_96x96_gr_sw_spi|
+  | HW SPI, gray | u8g_dev_ssd1327_96x96_gr_hw_spi |
+  | I2C, gray | u8g_dev_ssd1327_96x96_gr_i2c |
+  | SW SPI, gray, double RAM | u8g_dev_ssd1327_96x96_2x_gr_sw_spi|
+  | HW SPI, gray, double RAM | u8g_dev_ssd1327_96x96_2x_gr_hw_spi |
+  | I2C, gray, double RAM | u8g_dev_ssd1327_96x96_2x_gr_i2c |
+  
 ## SH1106, 128x64
   * Tested displays: Noname
   * Arduino C++ Interface
@@ -145,100 +229,6 @@
   | SW SPI, double RAM | u8g_dev_sh1106_128x64_2x_sw_spi |
   | HW SPI, double RAM | u8g_dev_sh1106_128x64_2x_hw_spi |
   | I2C, double RAM | u8g_dev_sh1106_128x64_2x_i2c |
-
-## SSD1309, 128x64
-  * Tested displays: Unknown
-  * Arduino C++ Interface
-  
-  | Description | U8glib Constructor |
-  |---|---|
-  | SW SPI | U8GLIB_SSD1309_128X64(sck, mosi, cs, a0 [, reset]) |
-  | HW SPI | U8GLIB_SSD1309_128X64(cs, a0 [, reset]) |
-  | I2C | U8GLIB_SSD1309_128X64(options) |
-
-  * C-Interface
-  
-  | Description | U8glib Device Name |
-  |---|---|
-  | SW SPI | u8g_dev_ssd1309_128x64_sw_spi |
-  | HW SPI | u8g_dev_ssd1309_128x64_hw_spi |
-  | I2C | u8g_dev_ssd1309_128x64_i2c |
-
-## UC1611, 240x64
-  * Tested displays: DOGM240, user report
-  * Arduino C++ Interface
-  
-  | Description | U8glib Constructor |
-  |---|---|
-  | SW SPI | U8GLIB_UC1611_DOGM240(sck, mosi, cs, a0 [, reset]) |
-  | HW SPI | U8GLIB_UC1611_DOGM240(cs, a0 [, reset]) |
-  | I2C | U8GLIB_UC1611_DOGM240(options) |
-
-  * C-Interface
-  
-  | Description | U8glib Device Name |
-  |---|---|
-  | SW SPI | u8g_dev_uc1611_dogm240_sw_spi |
-  | HW SPI | u8g_dev_uc1611_dogm240_hw_spi |
-  | I2C | u8g_dev_uc1611_dogm240_i2c |
-
-## UC1611, 240x128
-  * Tested displays: DOGXL240, user report
-  * Arduino C++ Interface
-  
-  | Description | U8glib Constructor |
-  |---|---|
-  | SW SPI | U8GLIB_UC1611_DOGXL240(sck, mosi, cs, a0 [, reset]) |
-  | HW SPI | U8GLIB_UC1611_DOGXL240(cs, a0 [, reset]) |
-  | I2C | U8GLIB_UC1611_DOGXL240(options) |
-
-  * C-Interface
-  
-  | Description | U8glib Device Name |
-  |---|---|
-  | SW SPI | u8g_dev_uc1611_dogxl240_sw_spi |
-  | HW SPI | u8g_dev_uc1611_dogxl240_hw_spi |
-  | I2C | u8g_dev_uc1611_dogxl240_i2c |
-
-## UC1701, 102x64
-  * Tested displays: DOGS102
-  * Arduino C++ Interface
-  
-  | Description | U8glib Constructor |
-  |---|---|
-  | SW SPI |  U8GLIB_DOGS102(sck, mosi, cs, a0 [, reset]) |
-  | HW SPI |  U8GLIB_DOGS102(cs, a0 [, reset]) |
-  | SW SPI, double RAM |  U8GLIB_DOGS102_2X_BW(sck, mosi, cs, a0 [, reset]) |
-  | HW SPI, double RAM |  U8GLIB_DOGS102_2X_BW(cs, a0 [, reset])  |
-  
-  * C-Interface
-  
-  | Description | U8glib Device Name |
-  |---|---|
-  | SW SPI | u8g_dev_uc1701_dogs102_sw_spi |
-  | HW SPI | u8g_dev_uc1701_dogs102_hw_spi |
-  | SW SPI, double RAM | u8g_dev_uc1701_dogs102_2x_bw_sw_spi |
-  | HW SPI, double RAM | u8g_dev_uc1701_dogs102_2x_bw_hw_spi |
-
-## UC1701, 128x64
-  * Tested displays: MINI12864 (user reports)
-  * Arduino C++ Interface
-  
-  | Description | U8glib Constructor |
-  |---|---|
-  | SW SPI |  U8GLIB_MINI12864(sck, mosi, cs, a0 [, reset]) |
-  | HW SPI |  U8GLIB_MINI12864(cs, a0 [, reset]) |
-  | SW SPI, double RAM |  U8GLIB_MINI12864_2X(sck, mosi, cs, a0 [, reset]) |
-  | HW SPI, double RAM |  U8GLIB_MINI12864_2X(cs, a0 [, reset])  |
-  
-  * C-Interface
-  
-  | Description | U8glib Device Name |
-  |---|---|
-  | SW SPI | u8g_dev_uc1701_mini12864_sw_spi |
-  | HW SPI | u8g_dev_uc1701_mini12864_hw_spi |
-  | SW SPI, double RAM | u8g_dev_uc1701_mini12864_2x_sw_spi |
-  | HW SPI, double RAM | u8g_dev_uc1701_mini12864_2x_hw_spi |
 
 ## UC1601, 128x32
   * Tested displays: c128032 (user report)
@@ -279,6 +269,110 @@
   | HW SPI | u8g_dev_uc1608_240x64_hw_spi |
   | SW SPI, double RAM | u8g_dev_uc1608_240x64_sw_spi |
   | HW SPI, double RAM | u8g_dev_uc1608_240x64_hw_spi |
+
+## UC1610, 160x104
+  * Tested displays: DOGXL160
+  * Arduino C++ Interface
+  
+  | Description | U8glib Constructor |
+  |---|---|
+  | SW SPI, b&w | U8GLIB_DOGXL160_BW(sck, mosi, cs, a0 [, reset]) |
+  | HW SPI, b&w | U8GLIB_DOGXL160_BW(cs, a0 [, reset]) |
+  | SW SPI, b&w, double RAM | U8GLIB_DOGXL160_2X_BW(sck, mosi, cs, a0 [, reset]) |
+  | HW SPI, b&w, double RAM | U8GLIB_DOGXL160_2X_BW(cs, a0 [, reset])  |
+  | SW SPI, gray | U8GLIB_DOGXL160_GR(sck, mosi, cs, a0 [, reset]) |
+  | HW SPI, gray | U8GLIB_DOGXL160_GR(cs, a0 [, reset]) |
+  | SW SPI, gray, double RAM | U8GLIB_DOGXL160_2X_GR(sck, mosi, cs, a0 [, reset]) |
+  | HW SPI, gray, double RAM | U8GLIB_DOGXL160_2X_GR(cs, a0 [, reset]) |
+  
+  * C-Interface
+  
+  | Description | U8glib Device Name |
+  |---|---|
+  | SW SPI, b&w | u8g_dev_uc1610_dogxl160_bw_sw_spi |
+  | HW SPI, b&w | u8g_dev_uc1610_dogxl160_bw_hw_spi |
+  | SW SPI, b&w, double RAM | u8g_dev_uc1610_dogxl160_2x_bw_sw_spi |
+  | HW SPI, b&w, double RAM | u8g_dev_uc1610_dogxl160_2x_bw_hw_spi |
+  | SW SPI, gray | u8g_dev_uc1610_dogxl160_gr_sw_spi |
+  | HW SPI, gray | u8g_dev_uc1610_dogxl160_gr_hw_spi |
+  | SW SPI, gray, double RAM | u8g_dev_uc1610_dogxl160_2x_gr_sw_spi |
+  | HW SPI, gray, double RAM | u8g_dev_uc1610_dogxl160_2x_gr_hw_spi |
+
+## UC1611, 240x64
+  * Tested displays: DOGM240, user report
+  * Arduino C++ Interface
+  
+  | Description | U8glib Constructor |
+  |---|---|
+  | SW SPI | U8GLIB_UC1611_DOGM240(sck, mosi, cs, a0 [, reset]) |
+  | HW SPI | U8GLIB_UC1611_DOGM240(cs, a0 [, reset]) |
+  | I2C | U8GLIB_UC1611_DOGM240(options) |
+
+  * C-Interface
+  
+  | Description | U8glib Device Name |
+  |---|---|
+  | SW SPI | u8g_dev_uc1611_dogm240_sw_spi |
+  | HW SPI | u8g_dev_uc1611_dogm240_hw_spi |
+  | I2C | u8g_dev_uc1611_dogm240_i2c |
+
+## UC1611, 240x128
+  * Tested displays: DOGXL240, user report
+  * Arduino C++ Interface
+  
+  | Description | U8glib Constructor |
+  |---|---|
+  | SW SPI | U8GLIB_UC1611_DOGXL240(sck, mosi, cs, a0 [, reset]) |
+  | HW SPI | U8GLIB_UC1611_DOGXL240(cs, a0 [, reset]) |
+  | I2C | U8GLIB_UC1611_DOGXL240(options) |
+
+  * C-Interface
+  
+  | Description | U8glib Device Name |
+  |---|---|
+  | SW SPI | u8g_dev_uc1611_dogxl240_sw_spi |
+  | HW SPI | u8g_dev_uc1611_dogxl240_hw_spi |
+  | I2C | u8g_dev_uc1611_dogxl240_i2c |
+
+## UC1701, 128x64
+  * Tested displays: MINI12864 (user reports)
+  * Arduino C++ Interface
+  
+  | Description | U8glib Constructor |
+  |---|---|
+  | SW SPI |  U8GLIB_MINI12864(sck, mosi, cs, a0 [, reset]) |
+  | HW SPI |  U8GLIB_MINI12864(cs, a0 [, reset]) |
+  | SW SPI, double RAM |  U8GLIB_MINI12864_2X(sck, mosi, cs, a0 [, reset]) |
+  | HW SPI, double RAM |  U8GLIB_MINI12864_2X(cs, a0 [, reset])  |
+  
+  * C-Interface
+  
+  | Description | U8glib Device Name |
+  |---|---|
+  | SW SPI | u8g_dev_uc1701_mini12864_sw_spi |
+  | HW SPI | u8g_dev_uc1701_mini12864_hw_spi |
+  | SW SPI, double RAM | u8g_dev_uc1701_mini12864_2x_sw_spi |
+  | HW SPI, double RAM | u8g_dev_uc1701_mini12864_2x_hw_spi |
+
+## UC1701, 102x64
+  * Tested displays: DOGS102
+  * Arduino C++ Interface
+  
+  | Description | U8glib Constructor |
+  |---|---|
+  | SW SPI |  U8GLIB_DOGS102(sck, mosi, cs, a0 [, reset]) |
+  | HW SPI |  U8GLIB_DOGS102(cs, a0 [, reset]) |
+  | SW SPI, double RAM |  U8GLIB_DOGS102_2X_BW(sck, mosi, cs, a0 [, reset]) |
+  | HW SPI, double RAM |  U8GLIB_DOGS102_2X_BW(cs, a0 [, reset])  |
+  
+  * C-Interface
+  
+  | Description | U8glib Device Name |
+  |---|---|
+  | SW SPI | u8g_dev_uc1701_dogs102_sw_spi |
+  | HW SPI | u8g_dev_uc1701_dogs102_hw_spi |
+  | SW SPI, double RAM | u8g_dev_uc1701_dogs102_2x_bw_sw_spi |
+  | HW SPI, double RAM | u8g_dev_uc1701_dogs102_2x_bw_hw_spi |
 
 ## ST7565, 128x64
   * Tested displays: DOGM128, LM6059, LM6063, Displaytech 64128n, NHD C12864
@@ -425,34 +519,6 @@
   | SW SPI, quad RAM | u8g_dev_st7920_202x32_4x_sw_spi |
   | HW SPI, quad RAM | u8g_dev_st7920_202x32_4x_hw_spi |
   | 8 Bit, quad RAM | u8g_dev_st7920_202x32_4x_8bit |
-
-## UC1610, 160x104
-  * Tested displays: DOGXL160
-  * Arduino C++ Interface
-  
-  | Description | U8glib Constructor |
-  |---|---|
-  | SW SPI, b&w | U8GLIB_DOGXL160_BW(sck, mosi, cs, a0 [, reset]) |
-  | HW SPI, b&w | U8GLIB_DOGXL160_BW(cs, a0 [, reset]) |
-  | SW SPI, b&w, double RAM | U8GLIB_DOGXL160_2X_BW(sck, mosi, cs, a0 [, reset]) |
-  | HW SPI, b&w, double RAM | U8GLIB_DOGXL160_2X_BW(cs, a0 [, reset])  |
-  | SW SPI, gray | U8GLIB_DOGXL160_GR(sck, mosi, cs, a0 [, reset]) |
-  | HW SPI, gray | U8GLIB_DOGXL160_GR(cs, a0 [, reset]) |
-  | SW SPI, gray, double RAM | U8GLIB_DOGXL160_2X_GR(sck, mosi, cs, a0 [, reset]) |
-  | HW SPI, gray, double RAM | U8GLIB_DOGXL160_2X_GR(cs, a0 [, reset]) |
-  
-  * C-Interface
-  
-  | Description | U8glib Device Name |
-  |---|---|
-  | SW SPI, b&w | u8g_dev_uc1610_dogxl160_bw_sw_spi |
-  | HW SPI, b&w | u8g_dev_uc1610_dogxl160_bw_hw_spi |
-  | SW SPI, b&w, double RAM | u8g_dev_uc1610_dogxl160_2x_bw_sw_spi |
-  | HW SPI, b&w, double RAM | u8g_dev_uc1610_dogxl160_2x_bw_hw_spi |
-  | SW SPI, gray | u8g_dev_uc1610_dogxl160_gr_sw_spi |
-  | HW SPI, gray | u8g_dev_uc1610_dogxl160_gr_hw_spi |
-  | SW SPI, gray, double RAM | u8g_dev_uc1610_dogxl160_2x_gr_sw_spi |
-  | HW SPI, gray, double RAM | u8g_dev_uc1610_dogxl160_2x_gr_hw_spi |
 
 ## LD7032, 60x32
   * Tested displays: Seeed Studio 0.5 inch OLED display Arduino shield
