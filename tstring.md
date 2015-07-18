@@ -36,7 +36,7 @@ line_spacing = ((ascent - descent)*factor) / 64
 ```
 The `factor` allows to strech the line. A factor of 128 means double line spacing:
 | factor | 64 | 77 | 128 |
-|:-------|:---|:---|:----|
+|-------|---|---|----|
 | line height | single | 1.2x | double |
 
 The line spacing factor can be set with [setFontLineSpacingFactor](userreference#setfontlinespacingfactor).
