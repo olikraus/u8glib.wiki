@@ -22,8 +22,13 @@ stty -F /dev/ttyACM0 speed 1200 cs8 -cstopb -parenb
   * `__XC8` MPLAB XC8 Compiler (Microchip)
   * `__PIC18` MPLAB XC8 Compiler with selected PIC18 device
   * `__arm__`: GCC ARM (Arduino Due)
-  * `__SAM3X8E__`: Arduino Due
+  * `__SAM3X8E__`: Arduino Due 
   * `__AVR_ARCH__`: Values 2 and 25 are ATTiny
+  * `__XTENSA__`, `__xtensa__`: gcc predefined for xtensa architecture (ESP8266)
+  * `ARDUINO_ARCH_ESP8266`, `ESP8266`: Defined by the esp8266 Arduino board file
+
+
+
 
 
 ## Communication Macros
