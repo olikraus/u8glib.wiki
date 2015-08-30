@@ -26,6 +26,7 @@ for the design.
 Important rules like
   * castling and
   * en passant
+
 are supported. Current limitations are
   * no minor pawn conversion (pawn is always converted to queen),
   * no detection of threefold repetition and
