@@ -38,7 +38,6 @@ The game engine is very simple:
   * Material based evaluation with some position weight
 
 ## User Interface
-  * Buttons of the DOGS102 and DOGM128 are supported
   * Only valid moves are allowd
   * Some "undo" is possible
 
@@ -49,8 +48,3 @@ The game engine is very simple:
 
 ![chess/dogs102_shield_chess_512.jpg](chess/dogs102_shield_chess_512.jpg)
 
-# Links
-
-  * [Wiki](dogm128)
-  * [Project Home](http://code.google.com/p/dogm128/)
-  * [Browse Source](http://code.google.com/p/dogm128/source/browse/)
