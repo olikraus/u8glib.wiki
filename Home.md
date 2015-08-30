@@ -27,6 +27,7 @@
 
 # Background
   * [Gallery](gallery)
+  * [Little Rook Chess Example Project](little_rook_chess)
   * [bdf2u8g: Convert bdf fonts for u8glib](bdf2u8g)
   * Details on the [Picture Loop](tpictureloop)
   * [How to develop new devices...](devicedesign)
