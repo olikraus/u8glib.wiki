@@ -3,7 +3,7 @@
 
 # Little Rook Chess
 
-Little Rook Chess is available as an example file with version v1.09 of the library. This page will
+Little Rook Chess is available as an example file with U8glib. This page will
 describe details of the chess engine and implementation for the Arduino Environment.
 
 ## Development Goals
@@ -41,10 +41,13 @@ The game engine is very simple:
   * Only valid moves are allowd
   * Some "undo" is possible
 
-## Little Rook Chess with the DOGM128 Shield
+## Pictures
+Pictures below are created with the dogm128 library. Little Rook Chess has been taken over from dogm128 library.
+
+### Little Rook Chess with the DOGM128 Shield
 ![chess/dogm128_shield_chess_640.jpg](chess/dogm128_shield_chess_640.jpg)
 
-## Little Rook Chess with the DOGS102 Shield
+### Little Rook Chess with the DOGS102 Shield
 
 ![chess/dogs102_shield_chess_512.jpg](chess/dogs102_shield_chess_512.jpg)
 
