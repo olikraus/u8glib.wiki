@@ -14,7 +14,7 @@ Currently U8glib supports parallel (6800) and serial (SPI) interfaces. If both a
 Some graphics boards only use 3.3 volt. The digital ports of such a graphics board must not be connected directly to the Arduino Board. Use a level translation (e.g. 74HC4050) between Arduino Board and graphics display.
 
 As an example, here is a simplified picture from the dogm128 project:
-![http://wiki.dogm128.googlecode.com/hg/dogm_block.jpg](http://wiki.dogm128.googlecode.com/hg/dogm_block.jpg)
+![dogm_block.jpg](http://wiki.dogm128.googlecode.com/hg/dogm_block.jpg)
 
 ## Example: SPI Interface
 
