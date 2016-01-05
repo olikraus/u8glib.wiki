@@ -1,6 +1,6 @@
 
 
-# freedoomr10n
+# freedoomr10r
 
 ## Reference
 
