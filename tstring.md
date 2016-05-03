@@ -115,7 +115,7 @@ This is the code for drawing a text together with a frame:
 u8g.setFontRefHeightExtendedText();
 u8g.setFontPosTop();
 ...
-h = u8g.getFontAscent()-u8g.getFontDescent(u8g);
+h = u8g.getFontAscent()-u8g.getFontDescent();
 w = u8g.getStrWidth("(AgI)");
 u8g.drawStr(3, 10, "(AgI)");
 u8g.drawFrame(3-1, 10, w+2, h+2) ;
