@@ -22,7 +22,7 @@ Once the display is physically connected to an Arduino Board three steps are req
 There is not only a single constructor for U8glib. Instead please select a specific constructor for display or display controller (see [here](device)). In some cases a display, which is not listed, might also work if just the controller matches.
 For example
 ```
-U8GLIB_DOGM128(sck, mosi, cs, a0 [, reset])
+U8GLIB_DOGM128 u8g(sck, mosi, cs, a0 [, reset])
 ```
 might also work for other displays than the dogm128 display, if the controller (ST7565) matches.
 
