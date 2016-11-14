@@ -1,3 +1,5 @@
+Note: There will be no more development for U8glib. Please use [u8g2](https://github.com/olikraus/u8glib).
+
 # Download
 [Download Latest Version from Bintray](https://bintray.com/olikraus/u8glib)
 
