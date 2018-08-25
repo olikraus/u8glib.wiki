@@ -119,6 +119,7 @@ The good news is, that there is no flickering, because the display memory is nev
 
   * U8glib allows the use of read-only display devices also with little additional ram.
   * Although the screen is rendered several times with the same content, the refresh rate is fully acceptable. Frame-rates of more than 20 are possible on an ATMEGA system.
+  * And finally, despite making it look like there might be discussion of the theory of a picture loop, how to use a picture loop, or what a "picture loop" even is, it seem sthis page fails to give even the most basic explanation of the meaning of the term "Picture Loop" or what its purpose is.  
 
 # Links
   * [U8glib Wiki](u8glib)
