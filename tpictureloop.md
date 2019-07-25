@@ -58,6 +58,7 @@ the draw procedure twice. This means that the following procedure will not make 
   1. execute draw()
   1. execute draw()
   1. transfer local frame buffer to display memory
+
 Of course it takes some longer time to render the picture. And indeed the additional call to the draw procedure does not make sense at the moment.
 
 ### Half Frame Buffer
