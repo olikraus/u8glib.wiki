@@ -1,1 +1,0 @@
-I do have a gallauent font that I have been keeped it my own software for about 12 years. There is  no deaf hands like finger spell with font around the world in mainframe fonts system. It would be neat if I put finger spells on oled at above. Thanks
