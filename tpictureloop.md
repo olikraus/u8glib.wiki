@@ -106,13 +106,11 @@ The good news is, that there is no flickering, because the display memory is nev
 
 ### Programming Restrictions
 
-  * The display memory can not be updated
-> It is not possible to do this:
+  * The display memory can not be updated. It is not possible to do this, because writing only 'B' on the display will erase 'A'. So it is required to draw 'A' and 'B' in the third step.
     1. Draw 'A' on the display
     1. Wait
-    1. Draw 'B' on the display
-> Writing only 'B' on the display will erase 'A'. So it is required to draw 'A' and 'B' in the third step.
-  * In general the value of a pixel must not depend on any other pixel values: Only information about pixel in the current page is available. As a consequence, it is not possible to copy regions within the display memory or to do scrolling.
+    1. Additionally draw 'B' on the display
+  * In general the value of a pixel must not depend on any other pixel values: Only information about pixel in the current page is available. As a consequence, it is not possible to copy regions within the display memory or to do scrolling by moving memory areas.
   * The same graphics commands must be repeated until the picture loop terminates. This is a consequence of the discussion above.
   * Internal variables are not reset at the beginning of the body of the picture loop. It is a good programming style to set all required variables like the draw color or the font at the beginning of the body of the picture loop.
 
